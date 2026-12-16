@@ -1,0 +1,440 @@
+{
+  "route": "/banquet-menu",
+  "slug": "banquet-menu",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+  "wpId": 796,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-11T05:43:24",
+  "modifiedAt": "2026-12-11T09:48:19",
+  "wpTitle": "Banquet Menu",
+  "seo": {
+    "title": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Our Menu Banquet Menu The Bluginger Feast $55 pp Minimum 2 Guests Classic Indian sharing banquet Starters Angara Chicken Tikka […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-11T09:48:19+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+            "name": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-11T05:43:24+00:00",
+            "dateModified": "2026-12-11T09:48:19+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Banquet Menu"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Our Menu Banquet Menu The Bluginger Feast $55 pp Minimum 2 Guests Classic Indian sharing banquet Starters Angara Chicken Tikka [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-11T09:48:19+00:00",
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "2 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+            "name": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-11T05:43:24+00:00",
+            "dateModified": "2026-12-11T09:48:19+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Banquet Menu"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Our Menu"
+    },
+    {
+      "level": "h1",
+      "text": "Banquet Menu"
+    },
+    {
+      "level": "h2",
+      "text": "The Great Indian Banquet"
+    },
+    {
+      "level": "h2",
+      "text": "$99.90 per person · minimum 4 guests"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://www.facebook.com/blugingerindianrestaurant/",
+      "resolvedUrl": "https://www.facebook.com/blugingerindianrestaurant/",
+      "text": "Facebook",
+      "category": "external",
+      "target": "_blank"
+    },
+    {
+      "href": "https://www.instagram.com/blugingercanberra/",
+      "resolvedUrl": "https://www.instagram.com/blugingercanberra/",
+      "text": "Instagram",
+      "category": "external",
+      "target": "_blank"
+    },
+    {
+      "href": "https://www.tiktok.com/@bluginger0?_r=1&_t=ZS-9BV44Auaa9q",
+      "resolvedUrl": "https://www.tiktok.com/@bluginger0?_r=1&_t=ZS-9BV44Auaa9q",
+      "text": "",
+      "category": "external",
+      "target": "_blank"
+    },
+    {
+      "href": "https://www.google.com/maps?q=Blu+Ginger+Canberra",
+      "resolvedUrl": "https://www.google.com/maps?q=Blu+Ginger+Canberra",
+      "text": "",
+      "category": "external",
+      "target": "_blank"
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/home/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/home/",
+      "text": "Home",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+      "text": "About Us",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "text": "Our Menu",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://giftcards.nowbookit.com/cards/card-selection?accountid=792fe260-5d75-47e7-800b-df422eb39a9b&venueid=11709&theme=light&accent=0,149,135",
+      "resolvedUrl": "https://giftcards.nowbookit.com/cards/card-selection?accountid=792fe260-5d75-47e7-800b-df422eb39a9b&venueid=11709&theme=light&accent=0,149,135",
+      "text": "Gift Card",
+      "category": "external",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "text": "Contact Us",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://flymediatech.com/",
+      "resolvedUrl": "https://flymediatech.com/",
+      "text": "Flymedia Technology",
+      "category": "external",
+      "target": "_blank"
+    },
+    {
+      "href": "https://orderonline-bluginger.twirll.com/order-online/menu",
+      "resolvedUrl": "https://orderonline-bluginger.twirll.com/order-online/menu",
+      "text": "",
+      "category": "external",
+      "target": null
+    }
+  ],
+  "images": [
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png",
+      "alt": "",
+      "title": "",
+      "width": 1600,
+      "height": 555,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png 1600w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-300x104.png 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-1024x355.png 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-768x266.png 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-1536x533.png 1536w",
+      "localPath": "media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png"
+    }
+  ],
+  "videos": [],
+  "mediaUrlsOnPage": [
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png",
+      "localPath": "media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-300x104.png",
+      "localPath": "media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-300x104.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-1024x355.png",
+      "localPath": "media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-1024x355.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-768x266.png",
+      "localPath": "media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-768x266.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-1536x533.png",
+      "localPath": "media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-1536x533.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/16638110730.webp",
+      "localPath": "media/2026/12/16638110730.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/modern-diwali-party-with-hightech-lighting-wallpaper_1270829-80137.jpg",
+      "localPath": "media/2026/12/modern-diwali-party-with-hightech-lighting-wallpaper_1270829-80137.jpg"
+    }
+  ],
+  "iframes": [],
+  "forms": [],
+  "textLines": [
+    "## Our Menu",
+    "# Banquet Menu",
+    "- The Bluginger Feast $55 pp",
+    "Minimum 2 Guests",
+    "Classic Indian sharing banquet",
+    "Starters",
+    "Angara Chicken Tikka",
+    "Lamb Seekh Kebab",
+    "Kurkuri Bhindi",
+    "Mains",
+    "Steamed Butter Chicken",
+    "Lamb Rogan Josh",
+    "Dal Makhani",
+    "Basmati Rice ·",
+    "Assorted Naan ·",
+    "Boondi Raita",
+    "DESSERT",
+    "·",
+    "Gulab Jamun",
+    "- The Signature Feast $69 pp",
+    "Minimum 4 Guests",
+    "A contemporary journey through our signature creations",
+    "Starters",
+    "Kale Patta Chaat",
+    "Lamb Keema Tacos",
+    "Coriander Malai Chicken Tikka",
+    "Grilled Mango Prawns",
+    "Mains",
+    "Zaffrani Malai Kofta",
+    "Smoky Butter Chicken",
+    "Awadhi Chicken Korma",
+    "Langan Ka Jheenga",
+    "Green Peas Pulao ·",
+    "Assorted Naan ·",
+    "Boondi Raita",
+    "DESSERT",
+    "·",
+    "Mango Kesar Kulfi",
+    "- The Vegetarian Feast $69 pp",
+    "Minimum 2 Guests",
+    "A celebration of regional Indian vegetarian cuisine",
+    "Starters",
+    "Makhana & Avocado Bhel",
+    "Malai Chaap",
+    "Tushe Paneer Tikka",
+    "Mains",
+    "Paneer Lababdar",
+    "Roasted Pumpkin & Coconut Curry",
+    "Dal Makhani",
+    "Green Peas Pulao ·",
+    "Assorted Naan ·",
+    "Boondi Raita",
+    "DESSERT",
+    "·",
+    "Mango Kesar Kulfi",
+    "## The Great Indian Banquet",
+    "## $99.90 per person · minimum 4 guests",
+    "Course 1",
+    "Amuse-Bouche",
+    "A little surprise from the chef to awaken your palate.",
+    "Pairing",
+    "Champagne Brut, South Australia",
+    "Course 2",
+    "Chaat",
+    "Chef's selection of chaat.",
+    "Pairing",
+    "Riesling, Wynns Coonawarra, SA",
+    "Course 3",
+    "Grills",
+    "Non-vegetarian: Chicken Tikka / Seekh Kebab / Amritsari Fish",
+    "Vegetarian: Paneer Tikka Shashlik / Chilli Paneer / Malai Soya Chaap",
+    "Pairing",
+    "Pinot Noir, Marrumbateman, NSW",
+    "Course 4",
+    "Mains",
+    "Choice of three main dishes from our menu.",
+    "Lamb, goat + beef curry + Seafood curry",
+    "Pairing",
+    "Cabernet Sauvignon, South Australia",
+    "Course 5",
+    "Dessert · Moong Dal Halwa",
+    "Slow-cooked moong lentils with saffron, cardamom and pistachio.",
+    "Accompaniments",
+    "Dal makhani ·",
+    "Saffron basmati rice ·",
+    "Naan ·",
+    "Raita ·",
+    "Papadum ·",
+    "Mango chutney",
+    "All dishes are served sharing style. The selected feast must be ordered by the entire table.",
+    "All prices include GST.",
+    "Corkage: $5 per person.",
+    "10% surcharge applies on public holidays.",
+    "Our kitchen is Halal certified. Please advise our team of any allergies or dietary requirements.",
+    "[Facebook](https://www.facebook.com/blugingerindianrestaurant/)",
+    "[Instagram](https://www.instagram.com/blugingercanberra/)",
+    "- Home",
+    "- About Us",
+    "- Our Menu",
+    "- Gift Card",
+    "- Contact Us",
+    "© 2026 Blu Ginger Indian Restaurant . All Rights Reserved. | Designed & Developed by [Flymedia Technology](https://flymediatech.com/)"
+  ],
+  "markdownBody": "## Our Menu\n\n# Banquet Menu\n\n- The Bluginger Feast $55 pp\n\nMinimum 2 Guests\n\nClassic Indian sharing banquet\n\nStarters\n\nAngara Chicken Tikka\n\nLamb Seekh Kebab\n\nKurkuri Bhindi\n\nMains\n\nSteamed Butter Chicken\n\nLamb Rogan Josh\n\nDal Makhani\n\nBasmati Rice ·\nAssorted Naan ·\nBoondi Raita\n\nDESSERT\n·\nGulab Jamun\n\n- The Signature Feast $69 pp\n\nMinimum 4 Guests\n\nA contemporary journey through our signature creations\n\nStarters\n\nKale Patta Chaat\n\nLamb Keema Tacos\n\nCoriander Malai Chicken Tikka\n\nGrilled Mango Prawns\n\nMains\n\nZaffrani Malai Kofta\n\nSmoky Butter Chicken\n\nAwadhi Chicken Korma\n\nLangan Ka Jheenga\n\nGreen Peas Pulao ·\nAssorted Naan ·\nBoondi Raita\n\nDESSERT\n·\nMango Kesar Kulfi\n\n- The Vegetarian Feast $69 pp\n\nMinimum 2 Guests\n\nA celebration of regional Indian vegetarian cuisine\n\nStarters\n\nMakhana & Avocado Bhel\n\nMalai Chaap\n\nTushe Paneer Tikka\n\nMains\n\nPaneer Lababdar\n\nRoasted Pumpkin & Coconut Curry\n\nDal Makhani\n\nGreen Peas Pulao ·\nAssorted Naan ·\nBoondi Raita\n\nDESSERT\n·\nMango Kesar Kulfi\n\n## The Great Indian Banquet\n\n## $99.90 per person · minimum 4 guests\n\nCourse 1\n\nAmuse-Bouche\n\nA little surprise from the chef to awaken your palate.\n\nPairing\n\nChampagne Brut, South Australia\n\nCourse 2\n\nChaat\n\nChef's selection of chaat.\n\nPairing\n\nRiesling, Wynns Coonawarra, SA\n\nCourse 3\n\nGrills\n\nNon-vegetarian: Chicken Tikka / Seekh Kebab / Amritsari Fish\n\nVegetarian: Paneer Tikka Shashlik / Chilli Paneer / Malai Soya Chaap\n\nPairing\n\nPinot Noir, Marrumbateman, NSW\n\nCourse 4\n\nMains\n\nChoice of three main dishes from our menu.\n\nLamb, goat + beef curry + Seafood curry\n\nPairing\n\nCabernet Sauvignon, South Australia\n\nCourse 5\n\nDessert · Moong Dal Halwa\n\nSlow-cooked moong lentils with saffron, cardamom and pistachio.\n\nAccompaniments\n\nDal makhani ·\nSaffron basmati rice ·\nNaan ·\nRaita ·\nPapadum ·\nMango chutney\n\nAll dishes are served sharing style. The selected feast must be ordered by the entire table.\n\nAll prices include GST.\n\nCorkage: $5 per person.\n\n10% surcharge applies on public holidays.\n\nOur kitchen is Halal certified. Please advise our team of any allergies or dietary requirements.\n\n[Facebook](https://www.facebook.com/blugingerindianrestaurant/)\n\n[Instagram](https://www.instagram.com/blugingercanberra/)\n\n- Home\n\n- About Us\n\n- Our Menu\n\n- Gift Card\n\n- Contact Us\n\n© 2026 Blu Ginger Indian Restaurant . All Rights Reserved. | Designed & Developed by [Flymedia Technology](https://flymediatech.com/)",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"796\" class=\"elementor elementor-796\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-acb627e e-flex e-con-boxed e-con e-parent\" data-id=\"acb627e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-233019f elementor-widget elementor-widget-heading\" data-id=\"233019f\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Our Menu</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c903bd8 elementor-widget elementor-widget-heading\" data-id=\"c903bd8\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">Banquet Menu</h1>\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-5db93bb e-flex e-con-boxed e-con e-parent\" data-id=\"5db93bb\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-9de5a7a e-con-full e-flex e-con e-child\" data-id=\"9de5a7a\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-1ef6ced e-con-full e-flex e-con e-child\" data-id=\"1ef6ced\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-26b9b2a e-con-full e-flex e-con e-child\" data-id=\"26b9b2a\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-1ba11f3 elementor-widget elementor-widget-price-list\" data-id=\"1ba11f3\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tThe Bluginger Feast\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$55 pp</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-2b9c42b elementor-widget elementor-widget-html\" data-id=\"2b9c42b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t\n<style>\n.sharing-menu {\n    width: 100%;\n    max-width: 700px;\n    margin: 0 auto;\n    background: transparent;\n    color: #B4B4B4;\n    font-family: 'DM Sans', sans-serif;\n    text-align: center;\n}\n\n/* Top heading */\n.sharing-menu .menu-top-title {\n    color: #F6A704;\n    font-size: 20px;\n    font-weight: 600;\n    letter-spacing: 3px;\n    text-transform: uppercase;\n    margin-bottom: 2px;\n}\n\n.sharing-menu .menu-subtitle {\n    color: #B4B4B4;\n    font-size: 16px;\n    font-style: italic;\n    margin-bottom: 22px;\n}\n\n/* Menu columns */\n.sharing-menu .menu-columns {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 25px;\n    max-width: 650px;\n    margin: 0 auto;\n}\n\n.sharing-menu .menu-section-title {\n    color: #F6A704;\n    font-size: 20px;\n    font-weight: 600;\n    letter-spacing: 2px;\n    text-transform: uppercase;\n    margin-bottom: 8px;\n}\n\n.sharing-menu .menu-items {\n    color: #B4B4B4;\n    font-size: 20px;\n    line-height: 1.6;\n}\n\n/* Extras */\n.sharing-menu .menu-extras {\n    color: #F6A704;\n    font-size: 16px;\n    margin-top: 15px;\n    line-height: 1.6;\n}\n\n.sharing-menu .menu-dessert {\n    color: #B4B4B4;\n    font-size: 18px;\n    margin-top: 2px;\n}\n\n.sharing-menu .menu-dessert strong {\n    color: #F6A704;\n    font-weight: 600;\n    letter-spacing: 1px;\n}\n\n/* Mobile */\n@media (max-width: 600px) {\n    .sharing-menu .menu-columns {\n        gap: 12px;\n    }\n\n    .sharing-menu .menu-items {\n        font-size: 15px;\n    }\n\n    .sharing-menu .menu-section-title {\n        font-size: 16px;\n    }\n\n    .sharing-menu .menu-top-title {\n        font-size: 16px;\n    }\n\n    .sharing-menu .menu-subtitle {\n        font-size: 14px;\n    }\n\n    .sharing-menu .menu-extras {\n        font-size: 13px;\n    }\n\n    .sharing-menu .menu-dessert {\n        font-size: 15px;\n    }\n}\n</style>\n\n<div class=\"sharing-menu\">\n\n    <div class=\"menu-top-title\">\n        Minimum 2 Guests\n    </div>\n\n    <div class=\"menu-subtitle\">\n        Classic Indian sharing banquet\n    </div>\n\n    <div class=\"menu-columns\">\n\n        <div class=\"menu-section\">\n            <div class=\"menu-section-title\">Starters</div>\n            <div class=\"menu-items\">\n                Angara Chicken Tikka<br>\n                Lamb Seekh Kebab<br>\n                Kurkuri Bhindi\n            </div>\n        </div>\n\n        <div class=\"menu-section\">\n            <div class=\"menu-section-title\">Mains</div>\n            <div class=\"menu-items\">\n                Steamed Butter Chicken<br>\n                Lamb Rogan Josh<br>\n                Dal Makhani\n            </div>\n        </div>\n\n    </div>\n\n    <div class=\"menu-extras\">\n        Basmati Rice &nbsp;·&nbsp;\n        Assorted Naan &nbsp;·&nbsp;\n        Boondi Raita\n    </div>\n\n    <div class=\"menu-dessert\">\n        <strong>DESSERT</strong>\n        &nbsp;·&nbsp;\n        Gulab Jamun\n    </div>\n\n</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-21373e2 e-con-full e-flex e-con e-child\" data-id=\"21373e2\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-d23a205 e-con-full e-flex e-con e-child\" data-id=\"d23a205\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-c67fe1a e-con-full e-flex e-con e-child\" data-id=\"c67fe1a\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-249d2cd elementor-widget elementor-widget-price-list\" data-id=\"249d2cd\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tThe Signature Feast\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$69 pp</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-41d2798 elementor-widget elementor-widget-html\" data-id=\"41d2798\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t\n<style>\n.sharing-menu-3 {\n    width: 100%;\n    max-width: 700px;\n    margin: 0 auto;\n    background: transparent;\n    color: #B4B4B4;\n    font-family: 'DM Sans', sans-serif;\n    text-align: center;\n}\n\n/* Top heading */\n.sharing-menu-3 .menu-top-title {\n    color: #F6A704;\n    font-size: 20px;\n    font-weight: 600;\n    letter-spacing: 3px;\n    text-transform: uppercase;\n    margin-bottom: 2px;\n}\n\n.sharing-menu-3 .menu-subtitle {\n    color: #B4B4B4;\n    font-size: 16px;\n    font-style: italic;\n    margin-bottom: 22px;\n}\n\n/* Two columns */\n.sharing-menu-3 .menu-columns {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 25px;\n    max-width: 650px;\n    margin: 0 auto;\n}\n\n.sharing-menu-3 .menu-section-title {\n    color: #F6A704;\n    font-size: 20px;\n    font-weight: 600;\n    letter-spacing: 2px;\n    text-transform: uppercase;\n    margin-bottom: 8px;\n}\n\n.sharing-menu-3 .menu-items {\n    color: #B4B4B4;\n    font-size: 20px;\n    line-height: 1.6;\n}\n\n/* Extras */\n.sharing-menu-3 .menu-extras {\n    color: #F6A704;\n    font-size: 16px;\n    margin-top: 15px;\n    line-height: 1.6;\n}\n\n.sharing-menu-3 .menu-dessert {\n    color: #B4B4B4;\n    font-size: 18px;\n    margin-top: 2px;\n}\n\n.sharing-menu-3 .menu-dessert strong {\n    color: #F6A704;\n    font-weight: 600;\n    letter-spacing: 1px;\n}\n\n/* Mobile */\n@media (max-width: 600px) {\n    .sharing-menu-3 .menu-columns {\n        gap: 12px;\n    }\n\n    .sharing-menu-3 .menu-items {\n        font-size: 15px;\n    }\n\n    .sharing-menu-3 .menu-section-title {\n        font-size: 16px;\n    }\n\n    .sharing-menu-3 .menu-top-title {\n        font-size: 16px;\n    }\n\n    .sharing-menu-3 .menu-subtitle {\n        font-size: 14px;\n    }\n\n    .sharing-menu-3 .menu-extras {\n        font-size: 13px;\n    }\n\n    .sharing-menu-3 .menu-dessert {\n        font-size: 15px;\n    }\n}\n</style>\n\n<div class=\"sharing-menu-3\">\n\n    <div class=\"menu-top-title\">\n        Minimum 4 Guests\n    </div>\n\n    <div class=\"menu-subtitle\">\n        A contemporary journey through our signature creations\n    </div>\n\n    <div class=\"menu-columns\">\n\n        <!-- Starters -->\n        <div class=\"menu-section\">\n            <div class=\"menu-section-title\">Starters</div>\n\n            <div class=\"menu-items\">\n                Kale Patta Chaat<br>\n                Lamb Keema Tacos<br>\n                Coriander Malai Chicken Tikka<br>\n                Grilled Mango Prawns\n            </div>\n        </div>\n\n        <!-- Mains -->\n        <div class=\"menu-section\">\n            <div class=\"menu-section-title\">Mains</div>\n\n            <div class=\"menu-items\">\n                Zaffrani Malai Kofta<br>\n                Smoky Butter Chicken<br>\n                Awadhi Chicken Korma<br>\n                Langan Ka Jheenga\n            </div>\n        </div>\n\n    </div>\n\n    <!-- Extras -->\n    <div class=\"menu-extras\">\n        Green Peas Pulao &nbsp;·&nbsp;\n        Assorted Naan &nbsp;·&nbsp;\n        Boondi Raita\n    </div>\n\n    <!-- Dessert -->\n    <div class=\"menu-dessert\">\n        <strong>DESSERT</strong>\n        &nbsp;·&nbsp;\n        Mango Kesar Kulfi\n    </div>\n\n</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-dc7ef74 e-con-full e-flex e-con e-child\" data-id=\"dc7ef74\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-dff12be e-con-full e-flex e-con e-child\" data-id=\"dff12be\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-1cc94bd e-con-full e-flex e-con e-child\" data-id=\"1cc94bd\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-3090b00 elementor-widget elementor-widget-price-list\" data-id=\"3090b00\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tThe Vegetarian Feast \t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$69 pp</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-0afe0d9 elementor-widget elementor-widget-html\" data-id=\"0afe0d9\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t\n<style>\n.sharing-menu-4 {\n    width: 100%;\n    max-width: 700px;\n    margin: 0 auto;\n    background: transparent;\n    color: #B4B4B4;\n    font-family: 'DM Sans', sans-serif;\n    text-align: center;\n}\n\n.sharing-menu-4 .menu-top-title {\n    color: #F6A704;\n    font-size: 20px;\n    font-weight: 600;\n    letter-spacing: 3px;\n    text-transform: uppercase;\n    margin-bottom: 2px;\n}\n\n.sharing-menu-4 .menu-subtitle {\n    color: #B4B4B4;\n    font-size: 16px;\n    font-style: italic;\n    margin-bottom: 22px;\n}\n\n.sharing-menu-4 .menu-columns {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 25px;\n    max-width: 650px;\n    margin: 0 auto;\n}\n\n.sharing-menu-4 .menu-section-title {\n    color: #F6A704;\n    font-size: 20px;\n    font-weight: 600;\n    letter-spacing: 2px;\n    text-transform: uppercase;\n    margin-bottom: 8px;\n}\n\n.sharing-menu-4 .menu-items {\n    color: #B4B4B4;\n    font-size: 20px;\n    line-height: 1.6;\n}\n\n.sharing-menu-4 .menu-extras {\n    color: #F6A704;\n    font-size: 16px;\n    margin-top: 15px;\n    line-height: 1.6;\n}\n\n.sharing-menu-4 .menu-dessert {\n    color: #B4B4B4;\n    font-size: 18px;\n    margin-top: 2px;\n}\n\n.sharing-menu-4 .menu-dessert strong {\n    color: #F6A704;\n    font-weight: 600;\n    letter-spacing: 1px;\n}\n\n/* Mobile Responsive */\n@media (max-width: 600px) {\n    .sharing-menu-4 .menu-columns {\n        gap: 12px;\n    }\n\n    .sharing-menu-4 .menu-items {\n        font-size: 15px;\n    }\n\n    .sharing-menu-4 .menu-section-title {\n        font-size: 16px;\n    }\n\n    .sharing-menu-4 .menu-top-title {\n        font-size: 16px;\n    }\n\n    .sharing-menu-4 .menu-subtitle {\n        font-size: 14px;\n    }\n\n    .sharing-menu-4 .menu-extras {\n        font-size: 13px;\n    }\n\n    .sharing-menu-4 .menu-dessert {\n        font-size: 15px;\n    }\n}\n</style>\n\n<div class=\"sharing-menu-4\">\n\n    <div class=\"menu-top-title\">\n        Minimum 2 Guests\n    </div>\n\n    <div class=\"menu-subtitle\">\n        A celebration of regional Indian vegetarian cuisine\n    </div>\n\n    <div class=\"menu-columns\">\n\n        <!-- Starters -->\n        <div class=\"menu-section\">\n            <div class=\"menu-section-title\">Starters</div>\n\n            <div class=\"menu-items\">\n                Makhana &amp; Avocado Bhel<br>\n                Malai Chaap<br>\n                Tushe Paneer Tikka\n            </div>\n        </div>\n\n        <!-- Mains -->\n        <div class=\"menu-section\">\n            <div class=\"menu-section-title\">Mains</div>\n\n            <div class=\"menu-items\">\n                Paneer Lababdar<br>\n                Roasted Pumpkin &amp; Coconut Curry<br>\n                Dal Makhani\n            </div>\n        </div>\n\n    </div>\n\n    <!-- Extras -->\n    <div class=\"menu-extras\">\n        Green Peas Pulao &nbsp;·&nbsp;\n        Assorted Naan &nbsp;·&nbsp;\n        Boondi Raita\n    </div>\n\n    <!-- Dessert -->\n    <div class=\"menu-dessert\">\n        <strong>DESSERT</strong>\n        &nbsp;·&nbsp;\n        Mango Kesar Kulfi\n    </div>\n\n</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-ad75938 e-flex e-con-boxed e-con e-parent\" data-id=\"ad75938\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-e2998a7 e-con-full e-flex e-con e-child\" data-id=\"e2998a7\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-f00ec65 e-con-full e-flex e-con e-child\" data-id=\"f00ec65\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-50e599e e-con-full e-flex e-con e-child\" data-id=\"50e599e\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-cfbf687 elementor-widget elementor-widget-heading\" data-id=\"cfbf687\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">The Great Indian Banquet\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-91b3aba elementor-widget elementor-widget-heading\" data-id=\"91b3aba\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">$99.90 per person · minimum 4 guests\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-daf3425 elementor-widget elementor-widget-html\" data-id=\"daf3425\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t\n<style>\n.tasting-menu {\n    width: 100%;\n    max-width: 750px;\n    margin: 0 auto;\n    background: transparent;\n    font-family: 'DM Sans', sans-serif;\n    text-align: center;\n    color: #B4B4B4;\n}\n\n/* Course sections */\n.tasting-menu .course {\n    margin-bottom: 13px;\n    padding-bottom: 10px;\n    border-bottom: 1px dashed #F6A704;\n}\n\n/* Course heading */\n.tasting-menu .course-number {\n    color: #F6A704;\n    font-size: 15px;\n    font-weight: 600;\n    letter-spacing: 3px;\n    text-transform: uppercase;\n    margin-bottom: 2px;\n}\n\n.tasting-menu .course-name {\n    color: #B4B4B4;\n    font-family: 'DM Sans', sans-serif;\n    font-size: 27px;\n    font-weight: 400;\n    line-height: 1.3;\n    margin-bottom: 2px;\n}\n\n.tasting-menu .course-description {\n    color: #B4B4B4;\n    font-size: 15px;\n    line-height: 1.5;\n}\n\n/* Wine pairing */\n.tasting-menu .pairing {\n    color: #F6A704;\n    font-size: 15px;\n    letter-spacing: 1px;\n    margin-top: 9px;\n    margin-bottom: 5px;\n}\n\n.tasting-menu .pairing-label {\n    font-weight: 600;\n    text-transform: uppercase;\n    letter-spacing: 2px;\n}\n\n.tasting-menu .pairing-line {\n    display: inline-block;\n    width: 35px;\n    height: 1px;\n    background: #F6A704;\n    vertical-align: middle;\n    margin: 0 10px;\n}\n\n/* Accompaniments */\n.tasting-menu .accompaniments {\n    border-top: 1px solid #F6A704;\n    margin-top: 18px;\n    padding-top: 7px;\n}\n\n.tasting-menu .accomp-title {\n    color: #F6A704;\n    font-size: 15px;\n    font-weight: 600;\n    letter-spacing: 3px;\n    text-transform: uppercase;\n}\n\n.tasting-menu .accomp-items {\n    color: #B4B4B4;\n    font-size: 14px;\n    line-height: 1.8;\n}\n\n/* Menu note */\n.tasting-menu .menu-note {\n    color: #B4B4B4;\n    font-size: 14px;\n    font-style: italic;\n    margin-top: 12px;\n}\n\n/* Footer */\n.tasting-menu .menu-footer {\n    display: grid;\n    grid-template-columns: repeat(4, 1fr);\n    gap: 12px;\n    margin-top: 10px;\n    color: #B4B4B4;\n    font-size: 14px;\n    line-height: 1.5;\n}\n\n/* Mobile responsive */\n@media (max-width: 600px) {\n    .tasting-menu .course {\n        margin-bottom: 10px;\n        padding-bottom: 8px;\n    }\n\n    .tasting-menu .course-name {\n        font-size: 23px;\n    }\n\n    .tasting-menu .course-description {\n        font-size: 13px;\n    }\n\n    .tasting-menu .pairing {\n        font-size: 12px;\n        line-height: 1.8;\n    }\n\n    .tasting-menu .course-number,\n    .tasting-menu .accomp-title {\n        font-size: 13px;\n    }\n\n    .tasting-menu .accomp-items {\n        font-size: 12px;\n    }\n\n    .tasting-menu .menu-footer {\n        grid-template-columns: repeat(2, 1fr);\n        font-size: 10px;\n    }\n\n    .tasting-menu .menu-note {\n        font-size: 11px;\n    }\n}\n</style>\n\n<div class=\"tasting-menu\">\n\n    <!-- Course 1 -->\n    <div class=\"course\">\n        <div class=\"course-number\">Course 1</div>\n        <div class=\"course-name\">Amuse-Bouche</div>\n        <div class=\"course-description\">\n            A little surprise from the chef to awaken your palate.\n        </div>\n\n        <div class=\"pairing\">\n            <span class=\"pairing-label\">Pairing</span>\n            <span class=\"pairing-line\"></span>\n            Champagne Brut, South Australia\n        </div>\n    </div>\n\n    <!-- Course 2 -->\n    <div class=\"course\">\n        <div class=\"course-number\">Course 2</div>\n        <div class=\"course-name\">Chaat</div>\n        <div class=\"course-description\">\n            Chef's selection of chaat.\n        </div>\n\n        <div class=\"pairing\">\n            <span class=\"pairing-label\">Pairing</span>\n            <span class=\"pairing-line\"></span>\n            Riesling, Wynns Coonawarra, SA\n        </div>\n    </div>\n\n    <!-- Course 3 -->\n    <div class=\"course\">\n        <div class=\"course-number\">Course 3</div>\n        <div class=\"course-name\">Grills</div>\n        <div class=\"course-description\">\n            Non-vegetarian: Chicken Tikka / Seekh Kebab / Amritsari Fish<br>\n            Vegetarian: Paneer Tikka Shashlik / Chilli Paneer / Malai Soya Chaap\n        </div>\n\n        <div class=\"pairing\">\n            <span class=\"pairing-label\">Pairing</span>\n            <span class=\"pairing-line\"></span>\n            Pinot Noir, Marrumbateman, NSW\n        </div>\n    </div>\n\n    <!-- Course 4 -->\n    <div class=\"course\">\n        <div class=\"course-number\">Course 4</div>\n        <div class=\"course-name\">Mains</div>\n        <div class=\"course-description\">\n            Choice of three main dishes from our menu.<br>\n            Lamb, goat + beef curry + Seafood curry\n        </div>\n\n        <div class=\"pairing\">\n            <span class=\"pairing-label\">Pairing</span>\n            <span class=\"pairing-line\"></span>\n            Cabernet Sauvignon, South Australia\n        </div>\n    </div>\n\n    <!-- Course 5 -->\n    <div class=\"course\">\n        <div class=\"course-number\">Course 5</div>\n        <div class=\"course-name\">Dessert · Moong Dal Halwa</div>\n        <div class=\"course-description\">\n            Slow-cooked moong lentils with saffron, cardamom and pistachio.\n        </div>\n   \n\n    <!-- Accompaniments -->\n    <div class=\"accompaniments\">\n        <div class=\"accomp-title\">Accompaniments</div>\n\n        <div class=\"accomp-items\">\n            Dal makhani &nbsp;·&nbsp;\n            Saffron basmati rice &nbsp;·&nbsp;\n            Naan &nbsp;·&nbsp;\n            Raita &nbsp;·&nbsp;\n            Papadum &nbsp;·&nbsp;\n            Mango chutney\n        </div>\n    </div>\n\n    <div class=\"menu-note\">\n        All dishes are served sharing style. The selected feast must be ordered by the entire table.\n    </div>\n\n    <!-- Footer notes -->\n    <div class=\"menu-footer\">\n        <div>All prices include GST.</div>\n        <div>Corkage: $5 per person.</div>\n        <div>10% surcharge applies on public holidays.</div>\n        <div>Our kitchen is Halal certified. Please advise our team of any allergies or dietary requirements.</div>\n    </div>\n\n</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div> <!-- ast-container -->\n\t</div><!-- #content -->\n\t\t<footer data-elementor-type=\"footer\" data-elementor-id=\"130\" class=\"elementor elementor-130 elementor-location-footer\" data-elementor-post-type=\"elementor_library\">\n\t\t\t<div class=\"elementor-element elementor-element-f05f7ef e-flex e-con-boxed e-con e-parent\" data-id=\"f05f7ef\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-172d363 e-con-full e-flex e-con e-child\" data-id=\"172d363\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-9d3ad16 e-con-full e-flex e-con e-child\" data-id=\"9d3ad16\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-a9f1bab elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons\" data-id=\"a9f1bab\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"social-icons.default\">\n\t\t\t\t\t\t\t<div class=\"elementor-social-icons-wrapper elementor-grid\" role=\"list\">\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-repeater-item-93b71fb\" href=\"https://www.facebook.com/blugingerindianrestaurant/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Facebook</span>\n\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fab-facebook\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-1e6f53c\" href=\"https://www.instagram.com/blugingercanberra/\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\">Instagram</span>\n\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fab-instagram\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon- elementor-repeater-item-7966e48\" href=\"https://www.tiktok.com/@bluginger0?_r=1&#038;_t=ZS-9BV44Auaa9q\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\"></span>\n\t\t\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"#000000\" width=\"800px\" height=\"800px\" viewBox=\"0 0 32 32\"><title>tiktok</title><path d=\"M16.656 1.029c1.637-0.025 3.262-0.012 4.886-0.025 0.054 2.031 0.878 3.859 2.189 5.213l-0.002-0.002c1.411 1.271 3.247 2.095 5.271 2.235l0.028 0.002v5.036c-1.912-0.048-3.71-0.489-5.331-1.247l0.082 0.034c-0.784-0.377-1.447-0.764-2.077-1.196l0.052 0.034c-0.012 3.649 0.012 7.298-0.025 10.934-0.103 1.853-0.719 3.543-1.707 4.954l0.020-0.031c-1.652 2.366-4.328 3.919-7.371 4.011l-0.014 0c-0.123 0.006-0.268 0.009-0.414 0.009-1.73 0-3.347-0.482-4.725-1.319l0.040 0.023c-2.508-1.509-4.238-4.091-4.558-7.094l-0.004-0.041c-0.025-0.625-0.037-1.25-0.012-1.862 0.49-4.779 4.494-8.476 9.361-8.476 0.547 0 1.083 0.047 1.604 0.136l-0.056-0.008c0.025 1.849-0.050 3.699-0.050 5.548-0.423-0.153-0.911-0.242-1.42-0.242-1.868 0-3.457 1.194-4.045 2.861l-0.009 0.030c-0.133 0.427-0.21 0.918-0.21 1.426 0 0.206 0.013 0.41 0.037 0.61l-0.002-0.024c0.332 2.046 2.086 3.59 4.201 3.59 0.061 0 0.121-0.001 0.181-0.004l-0.009 0c1.463-0.044 2.733-0.831 3.451-1.994l0.010-0.018c0.267-0.372 0.45-0.822 0.511-1.311l0.001-0.014c0.125-2.237 0.075-4.461 0.087-6.698 0.012-5.036-0.012-10.060 0.025-15.083z\"></path></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t<span class=\"elementor-grid-item\" role=\"listitem\">\n\t\t\t\t\t<a class=\"elementor-icon elementor-social-icon elementor-social-icon- elementor-repeater-item-ed0fddf\" href=\"https://www.google.com/maps?q=Blu+Ginger+Canberra\" target=\"_blank\">\n\t\t\t\t\t\t<span class=\"elementor-screen-only\"></span>\n\t\t\t\t\t\t<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" fill=\"#000000\" height=\"800px\" width=\"800px\" id=\"Capa_1\" viewBox=\"0 0 35.219 35.219\" xml:space=\"preserve\"><g>\t<path d=\"M17.612,0C11.005,0,5.648,5.321,5.648,11.885c0,3.358,3.294,9.374,3.294,9.374l8.229,13.96l8.586-13.797  c0,0,3.814-5.74,3.814-9.537C29.572,5.321,24.216,0,17.612,0z M17.556,18.431c-3.784,0-6.849-3.065-6.849-6.853  c0-3.783,3.064-6.846,6.849-6.846c3.782,0,6.85,3.063,6.85,6.846C24.406,15.366,21.338,18.431,17.556,18.431z\"></path>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g>\t<g>\t</g></g></svg>\t\t\t\t\t</a>\n\t\t\t\t</span>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c123367 elementor-icon-list--layout-inline elementor-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list\" data-id=\"c123367\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"icon-list.default\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items elementor-inline-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/home/\">\n\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Home</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/\">\n\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">About Us</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/\">\n\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Our Menu</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://giftcards.nowbookit.com/cards/card-selection?accountid=792fe260-5d75-47e7-800b-df422eb39a9b&#038;venueid=11709&#038;theme=light&#038;accent=0,149,135\">\n\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Gift Card</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item elementor-inline-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/\">\n\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\">Contact Us</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-14c9607 elementor-widget elementor-widget-text-editor\" data-id=\"14c9607\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t\n© 2026 <strong>Blu Ginger Indian Restaurant</strong>. All Rights Reserved. &nbsp;|&nbsp; Designed &amp; Developed by <a href=\"https://flymediatech.com/\" target=\"_blank\" rel=\"noopener\" style=\"color:#F6A704; text-decoration:none; font-weight:600;\">Flymedia Technology</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-3feb5b9 elementor-widget__width-initial elementor-fixed elementor-widget elementor-widget-image\" data-id=\"3feb5b9\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;_position&quot;:&quot;fixed&quot;}\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://orderonline-bluginger.twirll.com/order-online/menu\">\n\t\t\t\t\t\t\t<img alt=\"\" class=\"attachment-full size-full wp-image-41\" height=\"555\" sizes=\"(max-width: 1600px) 100vw, 1600px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png 1600w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-300x104.png 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-1024x355.png 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-768x266.png 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom-1536x533.png 1536w\" width=\"1600\">\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</footer>\n\t\t\t</div>"
+}

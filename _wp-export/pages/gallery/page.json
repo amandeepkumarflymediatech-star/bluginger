@@ -1,0 +1,698 @@
+{
+  "route": "/gallery",
+  "slug": "gallery",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+  "wpId": 653,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-10T10:10:05",
+  "modifiedAt": "2026-12-10T10:15:14",
+  "wpTitle": "Gallery",
+  "seo": {
+    "title": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Photo Gallery",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "3 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T10:15:14+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+            "name": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "datePublished": "2026-12-10T10:10:05+00:00",
+            "dateModified": "2026-12-10T10:15:14+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gallery"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Photo Gallery",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T10:15:14+00:00",
+      "og_image": [
+        {
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+          "type": "",
+          "width": "",
+          "height": ""
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "3 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+            "name": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "datePublished": "2026-12-10T10:10:05+00:00",
+            "dateModified": "2026-12-10T10:15:14+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gallery"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Photo Gallery"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140.webp",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140.webp",
+      "text": "",
+      "category": "internal",
+      "target": null
+    }
+  ],
+  "images": [
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9371-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9362-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/noodles-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/awadi-korma-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9324-1-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9379-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9320-1-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9387-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9322-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926.webp",
+      "alt": "",
+      "title": "",
+      "width": 1705,
+      "height": 2560,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926.webp 1705w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-200x300.webp 200w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-682x1024.webp 682w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-768x1153.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-1023x1536.webp 1023w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-1364x2048.webp 1364w",
+      "localPath": "media/2026/12/IMG_9349-1-scaled-e1796642093926.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140.webp",
+      "alt": "",
+      "title": "",
+      "width": 1705,
+      "height": 2560,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140.webp 1705w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-200x300.webp 200w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-682x1024.webp 682w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-768x1153.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-1023x1536.webp 1023w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-1364x2048.webp 1364w",
+      "localPath": "media/2026/12/IMG_9273-scaled-e1796641640140.webp"
+    }
+  ],
+  "videos": [],
+  "mediaUrlsOnPage": [
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+      "localPath": "media/2026/12/IMG_9371-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp",
+      "localPath": "media/2026/12/IMG_9362-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp",
+      "localPath": "media/2026/12/noodles-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp",
+      "localPath": "media/2026/12/awadi-korma-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp",
+      "localPath": "media/2026/12/IMG_9324-1-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp",
+      "localPath": "media/2026/12/IMG_9379-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-scaled.webp",
+      "localPath": "media/2026/12/IMG_9320-1-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp",
+      "localPath": "media/2026/12/IMG_9387-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+      "localPath": "media/2026/12/IMG_9322-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926.webp",
+      "localPath": "media/2026/12/IMG_9349-1-scaled-e1796642093926.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140.webp",
+      "localPath": "media/2026/12/IMG_9273-scaled-e1796641640140.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-300x200.webp",
+      "localPath": "media/2026/12/IMG_9371-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9371-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-768x511.webp",
+      "localPath": "media/2026/12/IMG_9371-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9371-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9371-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-300x200.webp",
+      "localPath": "media/2026/12/IMG_9362-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9362-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-768x511.webp",
+      "localPath": "media/2026/12/IMG_9362-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9362-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9362-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-300x200.webp",
+      "localPath": "media/2026/12/noodles-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1024x682.webp",
+      "localPath": "media/2026/12/noodles-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-768x511.webp",
+      "localPath": "media/2026/12/noodles-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1536x1023.webp",
+      "localPath": "media/2026/12/noodles-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-2048x1364.webp",
+      "localPath": "media/2026/12/noodles-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-300x200.webp",
+      "localPath": "media/2026/12/awadi-korma-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1024x682.webp",
+      "localPath": "media/2026/12/awadi-korma-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-768x511.webp",
+      "localPath": "media/2026/12/awadi-korma-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1536x1023.webp",
+      "localPath": "media/2026/12/awadi-korma-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-2048x1364.webp",
+      "localPath": "media/2026/12/awadi-korma-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-300x200.webp",
+      "localPath": "media/2026/12/IMG_9324-1-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9324-1-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-768x511.webp",
+      "localPath": "media/2026/12/IMG_9324-1-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9324-1-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9324-1-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-300x200.webp",
+      "localPath": "media/2026/12/IMG_9379-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9379-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-768x511.webp",
+      "localPath": "media/2026/12/IMG_9379-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9379-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9379-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-300x200.webp",
+      "localPath": "media/2026/12/IMG_9320-1-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9320-1-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-768x511.webp",
+      "localPath": "media/2026/12/IMG_9320-1-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9320-1-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9320-1-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-300x200.webp",
+      "localPath": "media/2026/12/IMG_9387-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9387-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-768x511.webp",
+      "localPath": "media/2026/12/IMG_9387-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9387-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9387-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-300x200.webp",
+      "localPath": "media/2026/12/IMG_9322-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9322-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-768x511.webp",
+      "localPath": "media/2026/12/IMG_9322-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9322-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9322-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-200x300.webp",
+      "localPath": "media/2026/12/IMG_9349-1-scaled-e1796642093926-200x300.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-682x1024.webp",
+      "localPath": "media/2026/12/IMG_9349-1-scaled-e1796642093926-682x1024.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-768x1153.webp",
+      "localPath": "media/2026/12/IMG_9349-1-scaled-e1796642093926-768x1153.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-1023x1536.webp",
+      "localPath": "media/2026/12/IMG_9349-1-scaled-e1796642093926-1023x1536.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-1364x2048.webp",
+      "localPath": "media/2026/12/IMG_9349-1-scaled-e1796642093926-1364x2048.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-200x300.webp",
+      "localPath": "media/2026/12/IMG_9273-scaled-e1796641640140-200x300.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-682x1024.webp",
+      "localPath": "media/2026/12/IMG_9273-scaled-e1796641640140-682x1024.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-768x1153.webp",
+      "localPath": "media/2026/12/IMG_9273-scaled-e1796641640140-768x1153.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-1023x1536.webp",
+      "localPath": "media/2026/12/IMG_9273-scaled-e1796641640140-1023x1536.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-1364x2048.webp",
+      "localPath": "media/2026/12/IMG_9273-scaled-e1796641640140-1364x2048.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/16638110730.webp",
+      "localPath": "media/2026/12/16638110730.webp"
+    }
+  ],
+  "iframes": [],
+  "forms": [],
+  "textLines": [
+    "# Photo Gallery"
+  ],
+  "markdownBody": "# Photo Gallery",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"653\" class=\"elementor elementor-653\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-9d42a74 e-flex e-con-boxed e-con e-parent\" data-id=\"9d42a74\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-079d7ec elementor-widget elementor-widget-heading\" data-id=\"079d7ec\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">Photo Gallery</h1>\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-9da028f e-flex e-con-boxed e-con e-parent\" data-id=\"9da028f\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-3925d14 gallery-spacing-custom elementor-widget elementor-widget-image-gallery\" data-id=\"3925d14\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image-gallery.default\">\n\t\t\t\t\t\t\t<div class=\"elementor-image-gallery\">\n\t\t\t<div id='gallery-1' class='gallery galleryid-653 gallery-columns-3 gallery-size-full'><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9371\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6NDU1LCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185MzcxLXNjYWxlZC53ZWJwIiwic2xpZGVzaG93IjoiMzkyNWQxNCJ9\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9362\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzExLCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185MzYyLXNjYWxlZC53ZWJwIiwic2xpZGVzaG93IjoiMzkyNWQxNCJ9\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"noodles\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTQzLCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL25vb2RsZXMtc2NhbGVkLndlYnAiLCJzbGlkZXNob3ciOiIzOTI1ZDE0In0%3D\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"awadi korma\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6Mjk2LCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL2F3YWRpLWtvcm1hLXNjYWxlZC53ZWJwIiwic2xpZGVzaG93IjoiMzkyNWQxNCJ9\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9324 (1)\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzEwLCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185MzI0LTEtc2NhbGVkLndlYnAiLCJzbGlkZXNob3ciOiIzOTI1ZDE0In0%3D\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9379\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTQyLCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185Mzc5LXNjYWxlZC53ZWJwIiwic2xpZGVzaG93IjoiMzkyNWQxNCJ9\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9320 (1)\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTQxLCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185MzIwLTEtc2NhbGVkLndlYnAiLCJzbGlkZXNob3ciOiIzOTI1ZDE0In0%3D\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9387\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTE5LCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185Mzg3LXNjYWxlZC53ZWJwIiwic2xpZGVzaG93IjoiMzkyNWQxNCJ9\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon landscape'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9322\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTEwLCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185MzIyLXNjYWxlZC53ZWJwIiwic2xpZGVzaG93IjoiMzkyNWQxNCJ9\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp'><img decoding=\"async\" width=\"2560\" height=\"1705\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-2048x1364.webp 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon portrait'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9349 (1)\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTE1LCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185MzQ5LTEtc2NhbGVkLWUxNzk2NjQyMDkzOTI2LndlYnAiLCJzbGlkZXNob3ciOiIzOTI1ZDE0In0%3D\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926.webp'><img decoding=\"async\" width=\"1705\" height=\"2560\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926.webp 1705w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-200x300.webp 200w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-682x1024.webp 682w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-768x1153.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-1023x1536.webp 1023w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9349-1-scaled-e1796642093926-1364x2048.webp 1364w\" sizes=\"(max-width: 1705px) 100vw, 1705px\" /></a>\n\t\t\t</div></figure><figure class='gallery-item'>\n\t\t\t<div class='gallery-icon portrait'>\n\t\t\t\t<a data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"3925d14\" data-elementor-lightbox-title=\"IMG_9273\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MTExLCJ1cmwiOiJodHRwczpcL1wvZHVyYWJsZS1zcHJpbmdncmVlbi1odW1taW5nYmlyZC0zOC5ob3N0aW5nZXJzaXRlLmNvbVwvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNlwvMTJcL0lNR185MjczLXNjYWxlZC1lMTc5NjY0MTY0MDE0MC53ZWJwIiwic2xpZGVzaG93IjoiMzkyNWQxNCJ9\" href='https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140.webp'><img decoding=\"async\" width=\"1705\" height=\"2560\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140.webp\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140.webp 1705w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-200x300.webp 200w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-682x1024.webp 682w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-768x1153.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-1023x1536.webp 1023w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9273-scaled-e1796641640140-1364x2048.webp 1364w\" sizes=\"(max-width: 1705px) 100vw, 1705px\" /></a>\n\t\t\t</div></figure>\n\t\t</div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div> <!-- ast-container -->\n\t</div>"
+}

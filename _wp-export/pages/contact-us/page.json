@@ -1,0 +1,427 @@
+{
+  "route": "/contact-us",
+  "slug": "contact-us",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+  "wpId": 58,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-07T09:26:10",
+  "modifiedAt": "2026-12-10T10:37:21",
+  "wpTitle": "Contact Us",
+  "seo": {
+    "title": "Contact Us | Blu Ginger Indian Restaurant",
+    "description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Contact Us | Blu Ginger Indian Restaurant",
+      "og:description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+      "og:image:width": "2560",
+      "og:image:height": "1705",
+      "og:image:type": "image/webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "1 minute"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T10:37:21+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+            "name": "Contact Us | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "datePublished": "2026-12-07T09:26:10+00:00",
+            "dateModified": "2026-12-10T10:37:21+00:00",
+            "description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Contact Us | Blu Ginger Indian Restaurant",
+      "description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Contact Us | Blu Ginger Indian Restaurant",
+      "og_description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T10:37:21+00:00",
+      "og_image": [
+        {
+          "width": 2560,
+          "height": 1705,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+          "type": "image/webp"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+            "name": "Contact Us | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "datePublished": "2026-12-07T09:26:10+00:00",
+            "dateModified": "2026-12-10T10:37:21+00:00",
+            "description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Visit Our Restaurant"
+    },
+    {
+      "level": "h2",
+      "text": "Enquiry Form"
+    },
+    {
+      "level": "h2",
+      "text": "Send Us a Message"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://maps.app.goo.gl/dmnB7aQyXsgYNemN8",
+      "resolvedUrl": "https://maps.app.goo.gl/dmnB7aQyXsgYNemN8",
+      "text": "2/5-21 Genge Street, Canberra City ACT 2600",
+      "category": "external",
+      "target": null
+    },
+    {
+      "href": "tel:(02)%206247%202228",
+      "resolvedUrl": "tel:(02)%206247%202228",
+      "text": "Direct Line: (02) 6247 2228",
+      "category": "tel",
+      "target": null
+    },
+    {
+      "href": "mailto:info@bluginger.com.au",
+      "resolvedUrl": "mailto:info@bluginger.com.au",
+      "text": "Email: info@bluginger.com.au",
+      "category": "mailto",
+      "target": null
+    }
+  ],
+  "images": [
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9213-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9373-scaled.webp"
+    }
+  ],
+  "videos": [],
+  "mediaUrlsOnPage": [
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+      "localPath": "media/2026/12/IMG_9213-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-scaled.webp",
+      "localPath": "media/2026/12/IMG_9373-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-300x200.webp",
+      "localPath": "media/2026/12/IMG_9213-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9213-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-768x511.webp",
+      "localPath": "media/2026/12/IMG_9213-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9213-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9213-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-300x200.webp",
+      "localPath": "media/2026/12/IMG_9373-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9373-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-768x511.webp",
+      "localPath": "media/2026/12/IMG_9373-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9373-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9373-2048x1364.webp"
+    }
+  ],
+  "iframes": [
+    {
+      "src": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3257.164343631846!2d149.13197!3d-35.27704000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b164d666ef14d49%3A0x49b4c85840aef95!2sBlu%20Ginger%20Indian%20Restaurant!5e0!3m2!1sen!2sin!4v1796646463566!5m2!1sen!2sin",
+      "title": "",
+      "width": "600",
+      "height": "450"
+    }
+  ],
+  "forms": [
+    {
+      "action": "",
+      "method": "POST",
+      "id": "",
+      "name": "New Form",
+      "className": "elementor-form",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "form_fields[Name]",
+          "id": "form-field-Name",
+          "placeholder": "Name",
+          "required": false,
+          "ariaLabel": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "form_fields[PhoneNumber]",
+          "id": "form-field-PhoneNumber",
+          "placeholder": "Phone Number",
+          "required": false,
+          "ariaLabel": ""
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "form_fields[Email]",
+          "id": "form-field-Email",
+          "placeholder": "Email",
+          "required": true,
+          "ariaLabel": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "textarea",
+          "name": "form_fields[Message]",
+          "id": "form-field-Message",
+          "placeholder": "Message",
+          "required": false,
+          "ariaLabel": ""
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": "",
+          "id": "",
+          "placeholder": "",
+          "required": false,
+          "ariaLabel": ""
+        }
+      ]
+    }
+  ],
+  "textLines": [
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-scaled.webp)",
+    "## Visit Our Restaurant",
+    "- 2/5-21 Genge Street, Canberra City ACT 2600",
+    "- Trading Hours (7 Days): Lunch: 11:30 am – 3:00 pm Dinner: 5:00 pm – 10:00 pm",
+    "- Direct Line: (02) 6247 2228",
+    "- Email: info@bluginger.com.au",
+    "## Enquiry Form",
+    "## Send Us a Message",
+    "Catering, private event bookings, or feedback — our team replies promptly.",
+    "Send"
+  ],
+  "markdownBody": "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-scaled.webp)\n\n## Visit Our Restaurant\n\n- 2/5-21 Genge Street, Canberra City ACT 2600\n\n- Trading Hours (7 Days): Lunch: 11:30 am – 3:00 pm Dinner: 5:00 pm – 10:00 pm\n\n- Direct Line: (02) 6247 2228\n\n- Email: info@bluginger.com.au\n\n## Enquiry Form\n\n## Send Us a Message\n\nCatering, private event bookings, or feedback — our team replies promptly.\n\nSend",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"58\" class=\"elementor elementor-58\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-ed63b0b e-flex e-con-boxed e-con e-parent\" data-id=\"ed63b0b\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-6fa96b9 e-con-full e-flex e-con e-child\" data-id=\"6fa96b9\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-25ed067 image-zoom elementor-widget elementor-widget-image\" data-id=\"25ed067\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-425\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-cbaf16c e-flex e-con-boxed e-con e-parent\" data-id=\"cbaf16c\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-7bac193 e-con-full e-flex e-con e-child\" data-id=\"7bac193\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-e1f5b92 elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-image\" data-id=\"e1f5b92\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-108\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9373-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-64d8219 elementor-widget elementor-widget-heading\" data-id=\"64d8219\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Visit Our Restaurant</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-24e2745 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list\" data-id=\"24e2745\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"icon-list.default\">\n\t\t\t\t\t\t\t<ul class=\"elementor-icon-list-items\">\n\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://maps.app.goo.gl/dmnB7aQyXsgYNemN8\">\n\n\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-map-marker-alt\" viewBox=\"0 0 384 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\"> 2/5-21 Genge Street, Canberra City ACT 2600</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-clock\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\"> Trading Hours (7 Days): <br>Lunch: 11:30 am – 3:00 pm <br> Dinner: 5:00 pm – 10:00 pm</span>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"tel:(02)%206247%202228\">\n\n\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-phone-alt\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\"> Direct Line: (02) 6247 2228</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t\t\t<li class=\"elementor-icon-list-item\">\n\t\t\t\t\t\t\t\t\t\t\t<a href=\"mailto:info@bluginger.com.au\">\n\n\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-icon\">\n\t\t\t\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-far-envelope\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M464 64H48C21.49 64 0 85.49 0 112v288c0 26.51 21.49 48 48 48h416c26.51 0 48-21.49 48-48V112c0-26.51-21.49-48-48-48zm0 48v40.805c-22.422 18.259-58.168 46.651-134.587 106.49-16.841 13.247-50.201 45.072-73.413 44.701-23.208.375-56.579-31.459-73.413-44.701C106.18 199.465 70.425 171.067 48 152.805V112h416zM48 400V214.398c22.914 18.251 55.409 43.862 104.938 82.646 21.857 17.205 60.134 55.186 103.062 54.955 42.717.231 80.509-37.199 103.053-54.947 49.528-38.783 82.032-64.401 104.947-82.653V400H48z\"></path></svg>\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-icon-list-text\"> Email: info@bluginger.com.au</span>\n\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t\t</li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-918923d e-con-full e-flex e-con e-child\" data-id=\"918923d\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-61fe0e8 elementor-widget elementor-widget-heading\" data-id=\"61fe0e8\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Enquiry Form</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-177e213 elementor-widget elementor-widget-heading\" data-id=\"177e213\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Send Us a Message</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-2a3bb59 elementor-widget elementor-widget-text-editor\" data-id=\"2a3bb59\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Catering, private event bookings, or feedback — our team replies promptly.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-0993b68 elementor-button-align-stretch elementor-widget elementor-widget-form\" data-id=\"0993b68\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;button_width&quot;:&quot;33&quot;,&quot;step_next_label&quot;:&quot;Next&quot;,&quot;step_previous_label&quot;:&quot;Previous&quot;,&quot;step_type&quot;:&quot;number_text&quot;,&quot;step_icon_shape&quot;:&quot;circle&quot;}\" data-widget_type=\"form.default\">\n\t\t\t\t\t\t\t<form class=\"elementor-form\" method=\"post\" name=\"New Form\" aria-label=\"New Form\">\n\t\t\t<input type=\"hidden\" name=\"post_id\" value=\"58\"/>\n\t\t\t<input type=\"hidden\" name=\"form_id\" value=\"0993b68\"/>\n\t\t\t<input type=\"hidden\" name=\"referer_title\" value=\"Contact Us | Blu Ginger Indian Restaurant\" />\n\n\t\t\t\t\t\t\t<input type=\"hidden\" name=\"queried_id\" value=\"58\"/>\n\t\t\t\n\t\t\t<div class=\"elementor-form-fields-wrapper elementor-labels-\">\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-Name elementor-col-50\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"text\" name=\"form_fields[Name]\" id=\"form-field-Name\" class=\"elementor-field elementor-size-sm  elementor-field-textual\" placeholder=\"Name\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-PhoneNumber elementor-col-50\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"text\" name=\"form_fields[PhoneNumber]\" id=\"form-field-PhoneNumber\" class=\"elementor-field elementor-size-sm  elementor-field-textual\" placeholder=\"Phone Number\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-email elementor-field-group elementor-column elementor-field-group-Email elementor-col-100 elementor-field-required\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<input size=\"1\" type=\"email\" name=\"form_fields[Email]\" id=\"form-field-Email\" class=\"elementor-field elementor-size-sm  elementor-field-textual\" placeholder=\"Email\" required=\"required\">\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-Message elementor-col-100\">\n\t\t\t\t\t<textarea class=\"elementor-field-textual elementor-field  elementor-size-sm\" name=\"form_fields[Message]\" id=\"form-field-Message\" rows=\"4\" placeholder=\"Message\"></textarea>\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<div class=\"elementor-field-group elementor-column elementor-field-type-submit elementor-col-33 e-form__buttons\">\n\t\t\t\t\t<button class=\"elementor-button elementor-size-sm\" type=\"submit\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Send</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t</button>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</form>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-1963bae e-con-full e-flex e-con e-parent\" data-id=\"1963bae\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-53385e3 elementor-widget__width-initial elementor-widget elementor-widget-html\" data-id=\"53385e3\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3257.164343631846!2d149.13197!3d-35.27704000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b164d666ef14d49%3A0x49b4c85840aef95!2sBlu%20Ginger%20Indian%20Restaurant!5e0!3m2!1sen!2sin!4v1796646463566!5m2!1sen!2sin\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div> <!-- ast-container -->\n\t</div>"
+}

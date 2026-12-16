@@ -1,0 +1,2728 @@
+[
+  {
+    "route": "/",
+    "slug": "home",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+    "wpId": 5,
+    "modifiedAt": "2026-12-11T06:39:38",
+    "title": "Best Indian Restaurant in Canberra | Blu Ginger Indian Restaurant",
+    "description": "Discover the best Indian food in Canberra. Known for authentic flavors, great service, and a dining experience that feels like home. Book your table today!",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "website",
+      "og:title": "Best Indian Restaurant in Canberra | Blu Ginger Indian Restaurant",
+      "og:description": "Discover the best Indian food in Canberra. Known for authentic flavors, great service, and a dining experience that feels like home. Book your table today!",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+      "og:image:width": "2560",
+      "og:image:height": "1705",
+      "og:image:type": "image/webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image"
+    },
+    "article": {
+      "article:modified_time": "2026-12-11T06:39:38+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "Best Indian Restaurant in Canberra | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+            "datePublished": "2026-12-07T08:55:39+00:00",
+            "dateModified": "2026-12-11T06:39:38+00:00",
+            "description": "Discover the best Indian food in Canberra. Known for authentic flavors, great service, and a dining experience that feels like home. Book your table today!",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Best Indian Restaurant in Canberra | Blu Ginger Indian Restaurant",
+      "description": "Discover the best Indian food in Canberra. Known for authentic flavors, great service, and a dining experience that feels like home. Book your table today!",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Best Indian Restaurant in Canberra | Blu Ginger Indian Restaurant",
+      "og_description": "Discover the best Indian food in Canberra. Known for authentic flavors, great service, and a dining experience that feels like home. Book your table today!",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-11T06:39:38+00:00",
+      "og_image": [
+        {
+          "width": 2560,
+          "height": 1705,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+          "type": "image/webp"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "3 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "Best Indian Restaurant in Canberra | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+            "datePublished": "2026-12-07T08:55:39+00:00",
+            "dateModified": "2026-12-11T06:39:38+00:00",
+            "description": "Discover the best Indian food in Canberra. Known for authentic flavors, great service, and a dining experience that feels like home. Book your table today!",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9322-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Home"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/gifts-cards",
+    "slug": "gifts-cards",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+    "wpId": 56,
+    "modifiedAt": "2026-12-07T09:25:49",
+    "title": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image"
+    },
+    "article": {
+      "article:modified_time": "2026-12-07T09:25:49+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+            "name": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-07T09:25:48+00:00",
+            "dateModified": "2026-12-07T09:25:49+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gifts Cards"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-07T09:25:49+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+            "name": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-07T09:25:48+00:00",
+            "dateModified": "2026-12-07T09:25:49+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gifts Cards"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/demo",
+    "slug": "demo",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+    "wpId": 551,
+    "modifiedAt": "2026-12-10T07:55:38",
+    "title": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Dinner À La Carte Lunch Specials Wine, Cocktails & Drinks Desserts & Coffee Entrée – शुरुआत Onion Bhajia (3 pcs) […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "8 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T07:55:38+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+            "name": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:53:36+00:00",
+            "dateModified": "2026-12-10T07:55:38+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "demo"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Dinner À La Carte Lunch Specials Wine, Cocktails &amp; Drinks Desserts &amp; Coffee Entrée &#8211; शुरुआत Onion Bhajia (3 pcs) [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T07:55:38+00:00",
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "8 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+            "name": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:53:36+00:00",
+            "dateModified": "2026-12-10T07:55:38+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "demo"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/gallery",
+    "slug": "gallery",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+    "wpId": 653,
+    "modifiedAt": "2026-12-10T10:15:14",
+    "title": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Photo Gallery",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "3 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T10:15:14+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+            "name": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "datePublished": "2026-12-10T10:10:05+00:00",
+            "dateModified": "2026-12-10T10:15:14+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gallery"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Photo Gallery",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T10:15:14+00:00",
+      "og_image": [
+        {
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+          "type": "",
+          "width": "",
+          "height": ""
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "3 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/",
+            "name": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "datePublished": "2026-12-10T10:10:05+00:00",
+            "dateModified": "2026-12-10T10:15:14+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gallery/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gallery"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/sister-concerns",
+    "slug": "sister-concerns",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+    "wpId": 662,
+    "modifiedAt": "2026-12-10T10:26:58",
+    "title": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Sister Concerns Our Hospitality Vision A Passion for Authentic Indian Hospitality Our commitment to authentic flavour drives everything we do […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+      "og:image:width": "500",
+      "og:image:height": "500",
+      "og:image:type": "image/webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T10:26:58+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+            "name": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "datePublished": "2026-12-10T10:13:58+00:00",
+            "dateModified": "2026-12-10T10:26:58+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "width": 500,
+            "height": 500
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Sister Concerns"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Sister Concerns Our Hospitality Vision A Passion for Authentic Indian Hospitality Our commitment to authentic flavour drives everything we do [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T10:26:58+00:00",
+      "og_image": [
+        {
+          "width": 500,
+          "height": 500,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+          "type": "image/webp"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "2 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+            "name": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "datePublished": "2026-12-10T10:13:58+00:00",
+            "dateModified": "2026-12-10T10:26:58+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "width": 500,
+            "height": 500
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Sister Concerns"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/about-us",
+    "slug": "about-us",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+    "wpId": 51,
+    "modifiedAt": "2026-12-10T10:30:47",
+    "title": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+    "description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+      "og:description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+      "og:image:width": "512",
+      "og:image:height": "512",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "5 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T10:30:47+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+            "name": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "datePublished": "2026-12-07T09:24:59+00:00",
+            "dateModified": "2026-12-10T10:30:47+00:00",
+            "description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "width": 512,
+            "height": 512
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+      "description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+      "og_description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T10:30:47+00:00",
+      "og_image": [
+        {
+          "width": 512,
+          "height": 512,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "5 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+            "name": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "datePublished": "2026-12-07T09:24:59+00:00",
+            "dateModified": "2026-12-10T10:30:47+00:00",
+            "description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "width": 512,
+            "height": 512
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/contact-us",
+    "slug": "contact-us",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+    "wpId": 58,
+    "modifiedAt": "2026-12-10T10:37:21",
+    "title": "Contact Us | Blu Ginger Indian Restaurant",
+    "description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Contact Us | Blu Ginger Indian Restaurant",
+      "og:description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+      "og:image:width": "2560",
+      "og:image:height": "1705",
+      "og:image:type": "image/webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "1 minute"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T10:37:21+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+            "name": "Contact Us | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "datePublished": "2026-12-07T09:26:10+00:00",
+            "dateModified": "2026-12-10T10:37:21+00:00",
+            "description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Contact Us | Blu Ginger Indian Restaurant",
+      "description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Contact Us | Blu Ginger Indian Restaurant",
+      "og_description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T10:37:21+00:00",
+      "og_image": [
+        {
+          "width": 2560,
+          "height": 1705,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+          "type": "image/webp"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+            "name": "Contact Us | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "datePublished": "2026-12-07T09:26:10+00:00",
+            "dateModified": "2026-12-10T10:37:21+00:00",
+            "description": "Find Blu Ginger Indian Restaurant Canberra’s location, phone, and hours. Call to book a table or order delicious Indian food takeaway near you.",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/desserts-coffee",
+    "slug": "desserts-coffee",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+    "wpId": 533,
+    "modifiedAt": "2026-12-10T11:38:00",
+    "title": "Desserts & Coffee - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Desserts & Coffee - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Our Menu Desserts & Coffee Traditional Desserts Dessert Platter $18.90 Grand selection of homemade Mango kulfi, Pistachio kulfi and warm […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "1 minute"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T11:38:00+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+            "name": "Desserts &amp; Coffee - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:49:13+00:00",
+            "dateModified": "2026-12-10T11:38:00+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Desserts &amp; Coffee"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Desserts &amp; Coffee - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Desserts &amp; Coffee - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Our Menu Desserts &amp; Coffee Traditional Desserts Dessert Platter $18.90 Grand selection of homemade Mango kulfi, Pistachio kulfi and warm [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T11:38:00+00:00",
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "1 minute"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/",
+            "name": "Desserts &amp; Coffee - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:49:13+00:00",
+            "dateModified": "2026-12-10T11:38:00+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/desserts-coffee/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Desserts &amp; Coffee"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/our-menu",
+    "slug": "our-menu",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+    "wpId": 54,
+    "modifiedAt": "2026-12-11T06:31:47",
+    "title": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+    "description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+      "og:description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+      "og:image:width": "2560",
+      "og:image:height": "1705",
+      "og:image:type": "image/webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-11T06:31:47+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+            "name": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "datePublished": "2026-12-07T09:25:21+00:00",
+            "dateModified": "2026-12-11T06:31:47+00:00",
+            "description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Our Menu"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+      "description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+      "og_description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-11T06:31:47+00:00",
+      "og_image": [
+        {
+          "width": 2560,
+          "height": 1705,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+          "type": "image/webp"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "2 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+            "name": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "datePublished": "2026-12-07T09:25:21+00:00",
+            "dateModified": "2026-12-11T06:31:47+00:00",
+            "description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Our Menu"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/wine-cocktails-drinks",
+    "slug": "wine-cocktails-drinks",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+    "wpId": 521,
+    "modifiedAt": "2026-12-11T09:16:58",
+    "title": "Wine, Cocktails & Drinks - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Wine, Cocktails & Drinks - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Our Menu Wine, Cocktails & Drinks WINE SPARKLING Chain of Fire Brut Cuvee $8.5 / 35 South East Australia | […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "4 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-11T09:16:58+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+            "name": "Wine, Cocktails &amp; Drinks - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:47:33+00:00",
+            "dateModified": "2026-12-11T09:16:58+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Wine, Cocktails &amp; Drinks"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Wine, Cocktails &amp; Drinks - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Wine, Cocktails &amp; Drinks - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Our Menu Wine, Cocktails &amp; Drinks WINE SPARKLING Chain of Fire Brut Cuvee $8.5 / 35 South East Australia | [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-11T09:16:58+00:00",
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "4 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+            "name": "Wine, Cocktails &amp; Drinks - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:47:33+00:00",
+            "dateModified": "2026-12-11T09:16:58+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Wine, Cocktails &amp; Drinks"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/banquet-menu",
+    "slug": "banquet-menu",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+    "wpId": 796,
+    "modifiedAt": "2026-12-11T09:48:19",
+    "title": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Our Menu Banquet Menu The Bluginger Feast $55 pp Minimum 2 Guests Classic Indian sharing banquet Starters Angara Chicken Tikka […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-11T09:48:19+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+            "name": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-11T05:43:24+00:00",
+            "dateModified": "2026-12-11T09:48:19+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Banquet Menu"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Our Menu Banquet Menu The Bluginger Feast $55 pp Minimum 2 Guests Classic Indian sharing banquet Starters Angara Chicken Tikka [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-11T09:48:19+00:00",
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "2 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+            "name": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-11T05:43:24+00:00",
+            "dateModified": "2026-12-11T09:48:19+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Banquet Menu"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/lunch-specials",
+    "slug": "lunch-specials",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+    "wpId": 512,
+    "modifiedAt": "2026-12-15T11:56:30",
+    "title": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Our Menu Lunch Specials SIGNATURE RICE BOWLS Rajma Chawal $19.90 Homestyle red kidney bean curry served over fragrant saffron rice, […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-15T11:56:30+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+            "name": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:44:48+00:00",
+            "dateModified": "2026-12-15T11:56:30+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Lunch Specials"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Our Menu Lunch Specials SIGNATURE RICE BOWLS Rajma Chawal $19.90 Homestyle red kidney bean curry served over fragrant saffron rice, [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-15T11:56:30+00:00",
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "2 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+            "name": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:44:48+00:00",
+            "dateModified": "2026-12-15T11:56:30+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Lunch Specials"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "route": "/dinner-a-la-carte",
+    "slug": "dinner-a-la-carte",
+    "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+    "wpId": 495,
+    "modifiedAt": "2026-12-15T12:24:48",
+    "title": "Dinner À La Carte - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Dinner À La Carte - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Our Menu Dinner À La Carte CHAAT SE SHURUAAT | STREET FOOD Kale Patta Chaat · GF · V $17.90 […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/p1edxz4qhsvior9qkaae-150x150.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "7 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-15T12:24:48+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+            "name": "Dinner À La Carte - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/p1edxz4qhsvior9qkaae-150x150.webp",
+            "datePublished": "2026-12-10T07:25:23+00:00",
+            "dateModified": "2026-12-15T12:24:48+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/p1edxz4qhsvior9qkaae-150x150.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/p1edxz4qhsvior9qkaae-150x150.webp"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Dinner À La Carte"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Dinner À La Carte - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Dinner À La Carte - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Our Menu Dinner À La Carte CHAAT SE SHURUAAT | STREET FOOD Kale Patta Chaat · GF · V $17.90 [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-15T12:24:48+00:00",
+      "og_image": [
+        {
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/p1edxz4qhsvior9qkaae-150x150.webp",
+          "type": "",
+          "width": "",
+          "height": ""
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "7 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+            "name": "Dinner À La Carte - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/p1edxz4qhsvior9qkaae-150x150.webp",
+            "datePublished": "2026-12-10T07:25:23+00:00",
+            "dateModified": "2026-12-15T12:24:48+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/p1edxz4qhsvior9qkaae-150x150.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/p1edxz4qhsvior9qkaae-150x150.webp"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Dinner À La Carte"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  }
+]

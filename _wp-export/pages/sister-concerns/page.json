@@ -1,0 +1,362 @@
+{
+  "route": "/sister-concerns",
+  "slug": "sister-concerns",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+  "wpId": 662,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-10T10:13:58",
+  "modifiedAt": "2026-12-10T10:26:58",
+  "wpTitle": "Sister Concerns",
+  "seo": {
+    "title": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Sister Concerns Our Hospitality Vision A Passion for Authentic Indian Hospitality Our commitment to authentic flavour drives everything we do […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+      "og:image:width": "500",
+      "og:image:height": "500",
+      "og:image:type": "image/webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T10:26:58+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+            "name": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "datePublished": "2026-12-10T10:13:58+00:00",
+            "dateModified": "2026-12-10T10:26:58+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "width": 500,
+            "height": 500
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Sister Concerns"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Sister Concerns Our Hospitality Vision A Passion for Authentic Indian Hospitality Our commitment to authentic flavour drives everything we do [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T10:26:58+00:00",
+      "og_image": [
+        {
+          "width": 500,
+          "height": 500,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+          "type": "image/webp"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "2 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/",
+            "name": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "datePublished": "2026-12-10T10:13:58+00:00",
+            "dateModified": "2026-12-10T10:26:58+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+            "width": 500,
+            "height": 500
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/sister-concerns/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Sister Concerns"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Sister Concerns"
+    },
+    {
+      "level": "h2",
+      "text": "Our Hospitality Vision"
+    },
+    {
+      "level": "h1",
+      "text": "A Passion for Authentic Indian Hospitality"
+    },
+    {
+      "level": "h2",
+      "text": "Fast & Fresh Gourmet Indian"
+    },
+    {
+      "level": "h2",
+      "text": "The Blu Ginger Express"
+    },
+    {
+      "level": "h2",
+      "text": "Premier Regional Flagship"
+    },
+    {
+      "level": "h2",
+      "text": "The Grand Pavilion"
+    },
+    {
+      "level": "h2",
+      "text": "Join Us at Blu Ginger Canberra"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://blugingerexpress.com.au/",
+      "resolvedUrl": "https://blugingerexpress.com.au/",
+      "text": "Visit Blu Ginger Express",
+      "category": "external",
+      "target": null
+    },
+    {
+      "href": "https://thegrandpavilion.com.au/",
+      "resolvedUrl": "https://thegrandpavilion.com.au/",
+      "text": "Visit The Grand Pavilion",
+      "category": "external",
+      "target": null
+    },
+    {
+      "href": "https://bookings.nowbookit.com/?accountid=792fe260-5d75-47e7-800b-df422eb39a9b",
+      "resolvedUrl": "https://bookings.nowbookit.com/?accountid=792fe260-5d75-47e7-800b-df422eb39a9b",
+      "text": "Book A Table",
+      "category": "external",
+      "target": null
+    },
+    {
+      "href": "https://blu-ginger-indian-restaurant.nextorder.com/",
+      "resolvedUrl": "https://blu-ginger-indian-restaurant.nextorder.com/",
+      "text": "Order Online (10% OFF)",
+      "category": "external",
+      "target": null
+    }
+  ],
+  "images": [
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+      "alt": "",
+      "title": "",
+      "width": 500,
+      "height": 500,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp 500w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express-300x300.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express-150x150.webp 150w",
+      "localPath": "media/2026/12/sister-express.webp"
+    }
+  ],
+  "videos": [],
+  "mediaUrlsOnPage": [
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp",
+      "localPath": "media/2026/12/sister-express.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express-300x300.webp",
+      "localPath": "media/2026/12/sister-express-300x300.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express-150x150.webp",
+      "localPath": "media/2026/12/sister-express-150x150.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/16638110730.webp",
+      "localPath": "media/2026/12/16638110730.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9213-scaled.webp",
+      "localPath": "media/2026/12/IMG_9213-scaled.webp"
+    }
+  ],
+  "iframes": [],
+  "forms": [],
+  "textLines": [
+    "# Sister Concerns",
+    "## Our Hospitality Vision",
+    "# A Passion for Authentic Indian Hospitality",
+    "Our commitment to authentic flavour drives everything we do across the Blu Ginger group. At our heart, Blu Ginger remains the premier Indian Restaurant in Canberra City , renowned for award-winning fine dining and warm hospitality.",
+    "To bring that culinary dedication to even more guests, our hospitality family proudly features two complementary concepts: The Grand Pavilion in New South Wales for premier regional fine dining, and The Blu Ginger Express in the Canberra CBD for gourmet quick takeaway.",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp)",
+    "## Fast & Fresh Gourmet Indian",
+    "## The Blu Ginger Express",
+    "Right here in the Canberra CBD, Blu Ginger Express is dedicated to fast, fresh, gourmet takeaway and home delivery. Order your favourite authentic curries and fresh tandoori naans, and we bring piping hot Indian food directly to your doorstep.",
+    "Ideal for busy professionals, family dinners at home, and late-night cravings when speed and uncompromising flavour are top priorities.",
+    "[Visit Blu Ginger Express](https://blugingerexpress.com.au/)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp)",
+    "## Premier Regional Flagship",
+    "## The Grand Pavilion",
+    "For an elegant meal in New South Wales, The Grand Pavilion offers an authentic, fine-dining flagship experience. Renowned for rich homestyle flavours with a modern culinary twist and welcoming service, the team strives to celebrate traditional heritage in every dish.",
+    "Top-rated across Sydney and regional NSW for banquets, celebrations, weddings, and premium corporate events.",
+    "[Visit The Grand Pavilion](https://thegrandpavilion.com.au/)",
+    "## Join Us at Blu Ginger Canberra",
+    "Looking for fine dining in the Canberra ACT CBD? Reserve your table today or place an order online.",
+    "[Book A Table](https://bookings.nowbookit.com/?accountid=792fe260-5d75-47e7-800b-df422eb39a9b)",
+    "[Order Online (10% OFF)](https://blu-ginger-indian-restaurant.nextorder.com/)"
+  ],
+  "markdownBody": "# Sister Concerns\n\n## Our Hospitality Vision\n\n# A Passion for Authentic Indian Hospitality\n\nOur commitment to authentic flavour drives everything we do across the Blu Ginger group. At our heart, Blu Ginger remains the premier Indian Restaurant in Canberra City , renowned for award-winning fine dining and warm hospitality.\nTo bring that culinary dedication to even more guests, our hospitality family proudly features two complementary concepts: The Grand Pavilion in New South Wales for premier regional fine dining, and The Blu Ginger Express in the Canberra CBD for gourmet quick takeaway.\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp)\n\n## Fast & Fresh Gourmet Indian\n\n## The Blu Ginger Express\n\nRight here in the Canberra CBD, Blu Ginger Express is dedicated to fast, fresh, gourmet takeaway and home delivery. Order your favourite authentic curries and fresh tandoori naans, and we bring piping hot Indian food directly to your doorstep.\nIdeal for busy professionals, family dinners at home, and late-night cravings when speed and uncompromising flavour are top priorities.\n\n[Visit Blu Ginger Express](https://blugingerexpress.com.au/)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp)\n\n## Premier Regional Flagship\n\n## The Grand Pavilion\n\nFor an elegant meal in New South Wales, The Grand Pavilion offers an authentic, fine-dining flagship experience. Renowned for rich homestyle flavours with a modern culinary twist and welcoming service, the team strives to celebrate traditional heritage in every dish.\nTop-rated across Sydney and regional NSW for banquets, celebrations, weddings, and premium corporate events.\n\n[Visit The Grand Pavilion](https://thegrandpavilion.com.au/)\n\n## Join Us at Blu Ginger Canberra\n\nLooking for fine dining in the Canberra ACT CBD? Reserve your table today or place an order online.\n\n[Book A Table](https://bookings.nowbookit.com/?accountid=792fe260-5d75-47e7-800b-df422eb39a9b)\n\n[Order Online (10% OFF)](https://blu-ginger-indian-restaurant.nextorder.com/)",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"662\" class=\"elementor elementor-662\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-9422e50 e-flex e-con-boxed e-con e-parent\" data-id=\"9422e50\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-2075d5b elementor-widget elementor-widget-heading\" data-id=\"2075d5b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">Sister Concerns</h1>\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-3b5b67e e-flex e-con-boxed e-con e-parent\" data-id=\"3b5b67e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-2672c22 elementor-widget elementor-widget-heading\" data-id=\"2672c22\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Our Hospitality Vision</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-b63c18e elementor-widget elementor-widget-heading\" data-id=\"b63c18e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">A Passion for Authentic Indian Hospitality</h1>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-a6eca94 elementor-widget elementor-widget-text-editor\" data-id=\"a6eca94\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Our commitment to authentic flavour drives everything we do across the Blu Ginger group. At our heart, <strong>Blu Ginger</strong> remains the premier <strong>Indian Restaurant in Canberra City</strong>, renowned for award-winning fine dining and warm hospitality.</p><p>To bring that culinary dedication to even more guests, our hospitality family proudly features two complementary concepts: <strong>The Grand Pavilion</strong> in New South Wales for premier regional fine dining, and <strong>The Blu Ginger Express</strong> in the Canberra CBD for gourmet quick takeaway.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-3398ce7 e-flex e-con-boxed e-con e-parent\" data-id=\"3398ce7\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-4969e87 e-con-full e-flex e-con e-child\" data-id=\"4969e87\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-5e15c8c elementor-widget elementor-widget-image\" data-id=\"5e15c8c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-671\" height=\"500\" sizes=\"(max-width: 500px) 100vw, 500px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp 500w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express-300x300.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express-150x150.webp 150w\" width=\"500\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1537d39 elementor-widget elementor-widget-heading\" data-id=\"1537d39\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Fast &amp; Fresh Gourmet Indian</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-716915b elementor-widget elementor-widget-heading\" data-id=\"716915b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">The Blu Ginger Express</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-b198a0b elementor-widget elementor-widget-text-editor\" data-id=\"b198a0b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Right here in the Canberra CBD, <strong>Blu Ginger Express</strong> is dedicated to fast, fresh, gourmet takeaway and home delivery. Order your favourite authentic curries and fresh tandoori naans, and we bring piping hot Indian food directly to your doorstep.</p><p>Ideal for busy professionals, family dinners at home, and late-night cravings when speed and uncompromising flavour are top priorities.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-45afab2 elementor-align-left elementor-widget elementor-widget-button\" data-id=\"45afab2\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://blugingerexpress.com.au/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t<span class=\"elementor-button-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-far-arrow-alt-circle-right\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256C504 119 393 8 256 8S8 119 8 256s111 248 248 248 248-111 248-248zm-448 0c0-110.5 89.5-200 200-200s200 89.5 200 200-89.5 200-200 200S56 366.5 56 256zm72 20v-40c0-6.6 5.4-12 12-12h116v-67c0-10.7 12.9-16 20.5-8.5l99 99c4.7 4.7 4.7 12.3 0 17l-99 99c-7.6 7.6-20.5 2.2-20.5-8.5v-67H140c-6.6 0-12-5.4-12-12z\"></path></svg>\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Visit Blu Ginger Express  </span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-b389f00 e-con-full e-flex e-con e-child\" data-id=\"b389f00\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-541eff2 elementor-widget elementor-widget-image\" data-id=\"541eff2\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-671\" height=\"500\" sizes=\"(max-width: 500px) 100vw, 500px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express.webp 500w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express-300x300.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/sister-express-150x150.webp 150w\" width=\"500\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-a34ad71 elementor-widget elementor-widget-heading\" data-id=\"a34ad71\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Premier Regional Flagship</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-c672f98 elementor-widget elementor-widget-heading\" data-id=\"c672f98\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">The Grand Pavilion</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-92c04d2 elementor-widget elementor-widget-text-editor\" data-id=\"92c04d2\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>For an elegant meal in New South Wales, <strong>The Grand Pavilion</strong> offers an authentic, fine-dining flagship experience. Renowned for rich homestyle flavours with a modern culinary twist and welcoming service, the team strives to celebrate traditional heritage in every dish.</p><p>Top-rated across Sydney and regional NSW for banquets, celebrations, weddings, and premium corporate events.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-9d51414 elementor-align-left elementor-widget elementor-widget-button\" data-id=\"9d51414\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://thegrandpavilion.com.au/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t<span class=\"elementor-button-icon\">\n\t\t\t\t<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-far-arrow-alt-circle-right\" viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M504 256C504 119 393 8 256 8S8 119 8 256s111 248 248 248 248-111 248-248zm-448 0c0-110.5 89.5-200 200-200s200 89.5 200 200-89.5 200-200 200S56 366.5 56 256zm72 20v-40c0-6.6 5.4-12 12-12h116v-67c0-10.7 12.9-16 20.5-8.5l99 99c4.7 4.7 4.7 12.3 0 17l-99 99c-7.6 7.6-20.5 2.2-20.5-8.5v-67H140c-6.6 0-12-5.4-12-12z\"></path></svg>\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\"> Visit The Grand Pavilion  </span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-7a18e81 e-flex e-con-boxed e-con e-parent\" data-id=\"7a18e81\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-b979774 elementor-widget elementor-widget-heading\" data-id=\"b979774\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Join Us at Blu Ginger Canberra</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1c23bd9 elementor-widget elementor-widget-text-editor\" data-id=\"1c23bd9\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Looking for fine dining in the Canberra ACT CBD? Reserve your table today or place an order online.</p>\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-825873d e-con-full e-flex e-con e-child\" data-id=\"825873d\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-3de019b elementor-align-center elementor-widget elementor-widget-button\" data-id=\"3de019b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://bookings.nowbookit.com/?accountid=792fe260-5d75-47e7-800b-df422eb39a9b\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Book A Table</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-94ee085 elementor-align-center elementor-widget elementor-widget-button\" data-id=\"94ee085\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://blu-ginger-indian-restaurant.nextorder.com/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Order Online (10% OFF)</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div> <!-- ast-container -->\n\t</div>"
+}

@@ -1,0 +1,429 @@
+{
+  "route": "/our-menu",
+  "slug": "our-menu",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+  "wpId": 54,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-07T09:25:21",
+  "modifiedAt": "2026-12-11T06:31:47",
+  "wpTitle": "Our Menu",
+  "seo": {
+    "title": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+    "description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+      "og:description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+      "og:image:width": "2560",
+      "og:image:height": "1705",
+      "og:image:type": "image/webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-11T06:31:47+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+            "name": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "datePublished": "2026-12-07T09:25:21+00:00",
+            "dateModified": "2026-12-11T06:31:47+00:00",
+            "description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Our Menu"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+      "description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+      "og_description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-11T06:31:47+00:00",
+      "og_image": [
+        {
+          "width": 2560,
+          "height": 1705,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+          "type": "image/webp"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "2 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+            "name": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "datePublished": "2026-12-07T09:25:21+00:00",
+            "dateModified": "2026-12-11T06:31:47+00:00",
+            "description": "Blu Ginger Indian menu in Canberra. Signature Railway Goat Curry, Goanese Fish Curry, & veg options. Order takeaway or book your table now",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+            "width": 2560,
+            "height": 1705
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Our Menu"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h1",
+      "text": "MENUS"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/",
+      "text": "Dinner À La Carte",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials",
+      "text": "Lunch Specials",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/",
+      "text": "Wine, Cocktails & Drinks",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/",
+      "text": "Banquet Menu",
+      "category": "internal",
+      "target": null
+    }
+  ],
+  "images": [
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9371-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9379-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/noodles-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9387-scaled.webp"
+    }
+  ],
+  "videos": [],
+  "mediaUrlsOnPage": [
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp",
+      "localPath": "media/2026/12/IMG_9371-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp",
+      "localPath": "media/2026/12/IMG_9379-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp",
+      "localPath": "media/2026/12/noodles-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp",
+      "localPath": "media/2026/12/IMG_9387-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-300x200.webp",
+      "localPath": "media/2026/12/IMG_9371-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9371-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-768x511.webp",
+      "localPath": "media/2026/12/IMG_9371-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9371-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9371-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-300x200.webp",
+      "localPath": "media/2026/12/IMG_9379-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9379-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-768x511.webp",
+      "localPath": "media/2026/12/IMG_9379-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9379-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9379-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-300x200.webp",
+      "localPath": "media/2026/12/noodles-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1024x682.webp",
+      "localPath": "media/2026/12/noodles-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-768x511.webp",
+      "localPath": "media/2026/12/noodles-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1536x1023.webp",
+      "localPath": "media/2026/12/noodles-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-2048x1364.webp",
+      "localPath": "media/2026/12/noodles-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-300x200.webp",
+      "localPath": "media/2026/12/IMG_9387-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9387-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-768x511.webp",
+      "localPath": "media/2026/12/IMG_9387-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9387-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9387-2048x1364.webp"
+    }
+  ],
+  "iframes": [],
+  "forms": [],
+  "textLines": [
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp)",
+    "# MENUS",
+    "Every dish is prepared using the freshest locally sourced ingredients in the ACT, paired with proprietary spice blends imported directly from the sub-continent. Select a category tab below to view our complete menu, or download the official PDF cards.",
+    "[Dinner À La Carte](https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/)",
+    "[Lunch Specials](https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials)",
+    "[Wine, Cocktails & Drinks](https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/)",
+    "[Banquet Menu](https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp)"
+  ],
+  "markdownBody": "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp)\n\n# MENUS\n\nEvery dish is prepared using the freshest locally sourced ingredients in the ACT, paired with proprietary spice blends imported directly from the sub-continent. Select a category tab below to view our complete menu, or download the official PDF cards.\n\n[Dinner À La Carte](https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/)\n\n[Lunch Specials](https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials)\n\n[Wine, Cocktails & Drinks](https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/)\n\n[Banquet Menu](https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp)",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"54\" class=\"elementor elementor-54\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-b4bd528 e-flex e-con-boxed e-con e-parent\" data-id=\"b4bd528\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-b9e45c4 e-con-full e-flex e-con e-child\" data-id=\"b9e45c4\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-f586a93 image-zoom elementor-widget elementor-widget-image\" data-id=\"f586a93\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-455\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9371-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-2cc1838 e-flex e-con-boxed e-con e-parent\" data-id=\"2cc1838\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-6fc23ad elementor-widget elementor-widget-heading\" data-id=\"6fc23ad\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">MENUS</h1>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-9fe41a1 elementor-widget elementor-widget-text-editor\" data-id=\"9fe41a1\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Every dish is prepared using the freshest locally sourced ingredients in the ACT, paired with proprietary spice blends imported directly from the sub-continent. Select a category tab below to view our complete menu, or download the official PDF cards.</p>\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-996a033 e-con-full e-flex e-con e-child\" data-id=\"996a033\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-7f4710e elementor-widget-mobile__width-initial elementor-mobile-align-center elementor-widget elementor-widget-button\" data-id=\"7f4710e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/dinner-a-la-carte/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Dinner À La Carte</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-6da7742 elementor-widget-mobile__width-initial elementor-mobile-align-center elementor-widget elementor-widget-button\" data-id=\"6da7742\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Lunch Specials</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-28da7ce elementor-widget-mobile__width-initial elementor-mobile-align-center elementor-widget elementor-widget-button\" data-id=\"28da7ce\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wine-cocktails-drinks/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Wine, Cocktails &amp; Drinks</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-60bfb9d elementor-widget-mobile__width-initial elementor-mobile-align-center elementor-widget elementor-widget-button\" data-id=\"60bfb9d\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/banquet-menu/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Banquet Menu</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-81972f2 e-flex e-con-boxed e-con e-parent\" data-id=\"81972f2\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-7df6332 e-con-full e-flex e-con e-child\" data-id=\"7df6332\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-c1044eb image-zoom elementor-widget elementor-widget-image\" data-id=\"c1044eb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-142\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9379-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-06def3c e-con-full e-flex e-con e-child\" data-id=\"06def3c\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-5abfa9b image-zoom elementor-widget elementor-widget-image\" data-id=\"5abfa9b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-143\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/noodles-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-067d81c e-con-full e-flex e-con e-child\" data-id=\"067d81c\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-48afcf9 image-zoom elementor-widget elementor-widget-image\" data-id=\"48afcf9\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-119\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9387-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div> <!-- ast-container -->\n\t</div>"
+}

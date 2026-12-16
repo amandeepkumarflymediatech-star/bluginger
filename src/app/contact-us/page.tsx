@@ -1,0 +1,130 @@
+import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { JsonLd } from "@/components/JsonLd";
+import { ContactForm } from "@/components/ContactForm";
+import { CONTACT_CONTENT } from "@/data/pages";
+import { GOOGLE_MAPS_EMBED_URL, SITE_INFO } from "@/data/site";
+import { getTurnstileConfig } from "@/lib/cms";
+import { buildDynamicPageMetadata } from "@/lib/seo";
+
+export const dynamic = "force-dynamic";
+
+export async function generateMetadata() {
+  return buildDynamicPageMetadata("/contact-us");
+}
+
+export default async function ContactUsPage() {
+  const turnstile = await getTurnstileConfig();
+  return (
+    <>
+      <JsonLd route="/contact-us" />
+
+      {/* 1. Full-Width Hero Photo with Smooth Ken Burns Zoom */}
+      <section className="bg-black px-[10px]">
+        <div className="mx-auto max-w-[1350px]">
+          <div className="overflow-hidden rounded-[10px]">
+            <img
+              src={CONTACT_CONTENT.images[0].src}
+              alt={CONTACT_CONTENT.images[0].alt}
+              className="animate-smooth-zoom h-[225px] w-full object-cover md:h-[800px]"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* 2. Two-Column Info & Enquiry Form */}
+      <section className="bg-black px-[10px] py-[50px] md:py-[100px]">
+        <div className="mx-auto grid max-w-[1250px] grid-cols-1 items-center gap-10 md:grid-cols-2 md:gap-14">
+          {/* Left Column: Photo + Visit Our Restaurant + Icon List */}
+          <div className="flex flex-col">
+            <div className="mb-6 w-full overflow-hidden rounded-[5px] md:w-[90.038%]">
+              <img
+                src={CONTACT_CONTENT.images[1].src}
+                alt={CONTACT_CONTENT.images[1].alt}
+                className="h-[150px] w-full object-cover object-center md:h-[220px]"
+              />
+            </div>
+
+            <h2 className="mb-4 text-left font-[family-name:var(--font-dm-sans)] text-[20px] font-semibold uppercase text-[#F6A704]">
+              {CONTACT_CONTENT.eyebrow}
+            </h2>
+
+            <ul className="space-y-3 text-[15px] font-medium text-[#F3F3F3]">
+              <li>
+                <a
+                  href="https://maps.app.goo.gl/dmnB7aQyXsgYNemN8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-start gap-3 transition-colors hover:text-[#F6A704]"
+                >
+                  <MapPin className="mt-1 h-[14px] w-[14px] shrink-0 text-[#F6A704]" />
+                  <span>{SITE_INFO.address}</span>
+                </a>
+              </li>
+
+              <li className="inline-flex items-start gap-3">
+                <Clock className="mt-1 h-[14px] w-[14px] shrink-0 text-[#F6A704]" />
+                <span>
+                  Trading Hours (7 Days):
+                  <br />
+                  Lunch: 11:30 am – 3:00 pm
+                  <br />
+                  Dinner: 5:00 pm – 10:00 pm
+                </span>
+              </li>
+
+              <li>
+                <a
+                  href={SITE_INFO.phoneHref}
+                  className="inline-flex items-start gap-3 transition-colors hover:text-[#F6A704]"
+                >
+                  <Phone className="mt-1 h-[14px] w-[14px] shrink-0 text-[#F6A704]" />
+                  <span>Direct Line: {SITE_INFO.phone}</span>
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href={SITE_INFO.emailHref}
+                  className="inline-flex items-start gap-3 transition-colors hover:text-[#F6A704]"
+                >
+                  <Mail className="mt-1 h-[14px] w-[14px] shrink-0 text-[#F6A704]" />
+                  <span>Email: {SITE_INFO.email}</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Right Column: Enquiry Form */}
+          <div className="flex flex-col justify-center">
+            <h2 className="font-[family-name:var(--font-dm-sans)] text-[15px] font-semibold uppercase text-[#F6A704] md:text-[17px]">
+              {CONTACT_CONTENT.formEyebrow}
+            </h2>
+            <h1 className="mt-1 font-[family-name:var(--font-dm-sans)] text-[20px] font-semibold text-white">
+              {CONTACT_CONTENT.formHeading}
+            </h1>
+            <p className="mt-2 mb-6 font-[family-name:var(--font-dm-sans)] text-[16px] font-normal text-white">
+              {CONTACT_CONTENT.formSubtitle}
+            </p>
+            <ContactForm
+              turnstileSiteKey={turnstile.enabled ? turnstile.siteKey : ""}
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Full-Bleed Google Maps Embed */}
+      <section className="w-full bg-black">
+        <iframe
+          src={GOOGLE_MAPS_EMBED_URL}
+          title="Blu Ginger Indian Restaurant Canberra Map"
+          width="100%"
+          height="450"
+          loading="lazy"
+          allowFullScreen
+          referrerPolicy="strict-origin-when-cross-origin"
+          className="block w-full border-0"
+        />
+      </section>
+    </>
+  );
+}

@@ -1,0 +1,125 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "count": 0,
+      "description": "",
+      "link": "https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/",
+      "name": "Uncategorized",
+      "slug": "uncategorized",
+      "taxonomy": "category",
+      "parent": 0,
+      "meta": [],
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->\n<title>Uncategorized Archives - durable-springgreen-hummingbird-38.hostingersite.com</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/\" />\n<meta property=\"og:locale\" content=\"en_US\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"Uncategorized Archives - durable-springgreen-hummingbird-38.hostingersite.com\" />\n<meta property=\"og:url\" content=\"https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/\" />\n<meta property=\"og:site_name\" content=\"durable-springgreen-hummingbird-38.hostingersite.com\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/category\\/uncategorized\\/\",\"url\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/category\\/uncategorized\\/\",\"name\":\"Uncategorized Archives - durable-springgreen-hummingbird-38.hostingersite.com\",\"isPartOf\":{\"@id\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/category\\/uncategorized\\/#breadcrumb\"},\"inLanguage\":\"en-US\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/category\\/uncategorized\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Uncategorized\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/#website\",\"url\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/\",\"name\":\"durable-springgreen-hummingbird-38.hostingersite.com\",\"description\":\"\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/durable-springgreen-hummingbird-38.hostingersite.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"}]}</script>\n<!-- / Yoast SEO plugin. -->",
+      "yoast_head_json": {
+        "title": "Uncategorized Archives - durable-springgreen-hummingbird-38.hostingersite.com",
+        "robots": {
+          "index": "index",
+          "follow": "follow",
+          "max-snippet": "max-snippet:-1",
+          "max-image-preview": "max-image-preview:large",
+          "max-video-preview": "max-video-preview:-1"
+        },
+        "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/",
+        "og_locale": "en_US",
+        "og_type": "article",
+        "og_title": "Uncategorized Archives - durable-springgreen-hummingbird-38.hostingersite.com",
+        "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/",
+        "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+        "twitter_card": "summary_large_image",
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/",
+              "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/",
+              "name": "Uncategorized Archives - durable-springgreen-hummingbird-38.hostingersite.com",
+              "isPartOf": {
+                "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/#breadcrumb"
+              },
+              "inLanguage": "en-US"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/category/uncategorized/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Uncategorized"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+              "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+              "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+              "description": "",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "en-US"
+            }
+          ]
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-json/wp/v2/categories/1",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-json/wp/v2/categories"
+          }
+        ],
+        "about": [
+          {
+            "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-json/wp/v2/taxonomies/category"
+          }
+        ],
+        "wp:post_type": [
+          {
+            "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-json/wp/v2/posts?categories=1"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    }
+  ],
+  "tags": []
+}

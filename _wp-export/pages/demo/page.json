@@ -1,0 +1,933 @@
+{
+  "route": "/demo",
+  "slug": "demo",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+  "wpId": 551,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-10T07:53:36",
+  "modifiedAt": "2026-12-10T07:55:38",
+  "wpTitle": "demo",
+  "seo": {
+    "title": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Dinner À La Carte Lunch Specials Wine, Cocktails & Drinks Desserts & Coffee Entrée – शुरुआत Onion Bhajia (3 pcs) […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "8 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T07:55:38+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+            "name": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:53:36+00:00",
+            "dateModified": "2026-12-10T07:55:38+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "demo"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Dinner À La Carte Lunch Specials Wine, Cocktails &amp; Drinks Desserts &amp; Coffee Entrée &#8211; शुरुआत Onion Bhajia (3 pcs) [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T07:55:38+00:00",
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "8 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/",
+            "name": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:53:36+00:00",
+            "dateModified": "2026-12-10T07:55:38+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/demo/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "demo"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h1",
+      "text": "demo"
+    },
+    {
+      "level": "h2",
+      "text": "Entrée - शुरुआत"
+    },
+    {
+      "level": "h2",
+      "text": "Chicken Curries - मुरगा"
+    },
+    {
+      "level": "h2",
+      "text": "Classic Curries (Lamb / Beef / Goat)"
+    },
+    {
+      "level": "h2",
+      "text": "Sharing Platters & Street Food"
+    },
+    {
+      "level": "h2",
+      "text": "Seafood - समुंदरी"
+    },
+    {
+      "level": "h2",
+      "text": "Vegetarian - शाकाहारी"
+    },
+    {
+      "level": "h2",
+      "text": "Rice, Biryani & Tandoori Breads"
+    },
+    {
+      "level": "h2",
+      "text": "Lunch Specials & Banquets"
+    },
+    {
+      "level": "h2",
+      "text": "Available Lunch Only (Wed - Sun)"
+    },
+    {
+      "level": "h2",
+      "text": "Signature Cocktails"
+    },
+    {
+      "level": "h2",
+      "text": "Beers, Cider & Australian Wines"
+    },
+    {
+      "level": "h2",
+      "text": "Mocktails & Non-Alcoholic"
+    },
+    {
+      "level": "h2",
+      "text": "Traditional Desserts"
+    },
+    {
+      "level": "h2",
+      "text": "Barista Coffee, Chai & Teas"
+    }
+  ],
+  "links": [
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Onion Bhajia (3 pcs) GF \n\n $11.90 \n\n Chopped onion dipped in a chickpea batter and crisp fried, served with mint sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Vegetable Samosa (2 pcs) \n\n $12.90 \n\n Mashed potatoes, peas and spices filled in a pyramid pastry and crisp fried, served with mint sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Gheeya Mushroom Tikka (4 pcs) GF \n\n $18.90 \n\n Button mushroom with Cheese filling, blending with masala then cooked in tandoor to give it a smoky flavour.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Chicken 65 / Paneer 65 \n\n $18.90 \n\n South Indian specialty infused with 5 spices, herbs, deep fried and tossed with curry leaves, chillies and chef's special yoghurt sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Manchurian (Chicken / Paneer / Veg) \n\n $18.90 \n\n Southern fusion battered, deep fried and tossed in homemade savory Manchurian sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Chilly (Chicken / Paneer / Mushroom) \n\n $18.90 \n\n Pan Asian Fusion tossed in house special chilly sauce, spring onion and assorted bell peppers.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Murgh Malai Kebab (4 pcs) \n\n $18.90 \n\n Chicken marinated in fine fresh herbs, spices & cream. Cooked in tandoor and served with mint sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Haryali Paneer Tikka (3 pcs) \n\n $16.90 \n\n Paneer cubes marinated in mint, coriander, ginger, spices and hung yoghurt and BBQ in tandoor.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Tandoori Chicken Tikka (3 pcs) GF \n\n $17.90 \n\n Tender chicken fillet marinated in yoghurt, authentic tandoori spices and roasted in the clay tandoor.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Peshwari Seekh Kebab (3 pcs) GF \n\n $16.90 \n\n Grilled lamb mince in special peshwari spices served with mint and yoghurt sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Choppon Kebab (4 pcs) GF \n\n $21.90 \n\n Succulent baby lamb chops marinated in yoghurt, ginger and garlic with selected spices and broiled in tandoor.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Amritsari Fish Fry (4 pcs) GF \n\n $19.90 \n\n Ling fillet marinated in special house made spices, ajwain, deep fried to perfection with mint yoghurt chutney.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Butter Chicken (mild) GF Signature \n\n $25.90 \n\n Boneless chicken pieces cooked in tandoor then finished in rich creamy tomato based sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Chicken Tikka Masala (mild - med) GF \n\n $25.90 \n\n Tandoori chicken fillets cooked with sliced tomatoes, capsicum, onion, fresh coriander and masala sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Muglai Chicken (med) GF \n\n $25.90 \n\n Cooked in a rich gravy of cashews, almonds, egg white, Kashmiri chilly, garam masala and finished in brown onion & tomato gravy.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Methi Murgh (med) GF \n\n $25.90 \n\n House special thigh fillet cooked in a rich and aromatic gravy of fenugreek leaves, cashews and fresh cream.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Dhaba Style Chicken Curry (med) GF \n\n $25.90 \n\n Bone-in chicken cooked with tomato, onion and other Indian spices. The original chicken curry from Punjab by-lanes.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Desi Chicken (med - hot) GF \n\n $25.90 \n\n Homestyle chicken curry with chef's own recipe with touch of fenugreek leaves, garam masala and fresh coriander.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Lamb Rogan Josh (mild - med) \n\n $26.90 \n\n Popular preparation of lamb curry from North India with rich gravy, fresh tomatoes and finished with coriander.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Railway Canteen Goat Curry (med) GF \n\n $26.90 \n\n Tender goat on the bone cooked with authentic North Indian spices.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Vindaloo (Lamb / Beef) (hot) GF \n\n $26.90 \n\n Goan specialty, boneless meat matured in unique blend of aromatic spices and vinegar for distinctive piquancy.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Saagwala (Lamb / Beef) (mild - med) GF \n\n $26.90 \n\n Punjabi favourite made with puree of English spinach, spices and garam masala.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Korma (Lamb / Beef) (mild) GF \n\n $26.90 \n\n Mild preparation of ground roasted cashew nuts, hint of cardamom and fresh cream.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Kashmiri Lamb Shank GF \n\n $28.90 \n\n Shank of lamb simmered overnight in ground spices, fennel seeds, baby potatoes in tomato onion gravy. Fit for Maharajas.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Vegetable Platter (for 2) \n\n $26.90 \n\n Platter of crisp fried onion bajjia, hara bara kebab, palak patha chaat and veg curry puffs.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Chefs Tandoori Platter (for 2) GF \n\n $35.90 \n\n Selected pieces of tandoori chicken tikka, pishwari kebab and lamb loin chops served with mint sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Blu Ginger Platter (for 2) GF \n\n $38.90 \n\n Selected pieces of tandoori chicken tikka, tandoori prawns and Amritsari fish served with a mint sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Palak Patha Chaat GF / Papdi Chaat \n\n $15.90 \n\n Batter fried spinach combined with chickpeas, potatoes and topped with yogurt tamarind sauce.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Pani Puri Shots (6 pcs) V \n\n $12.90 \n\n Crispy hollow semolina puffs filled with potatoes, onion, chickpeas and a side of tangy mint & tamarind water.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Goan Fish Curry (mild - med) GF \n\n $26.90 \n\n Fresh ling fillet cooked in a sauce of coriander, cumin, turmeric powder, coconut and kokum.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Seafood Allepy (med - hot) GF \n\n $27.90 \n\n Kerala combination of scallops, ling fish and green prawns with green mango, coconut and tamarind.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Prawn Malabar (mild - med) GF \n\n $26.90 \n\n Succulent shelled prawns simmered in rich coconut milk and delicate southern spices.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Paneer Butter Masala (mild) GF \n\n $24.90 \n\n Cooked in rich flavours of cream, yogurt, ground cashews and hint of spices.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Palak Paneer (mild - med) GF \n\n $24.90 \n\n Puree of fresh leafy spinach cooked with cottage cheese cubes and fragrant spices.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Dal Makhni (mild) GF \n\n $23.90 \n\n Black lentils and red kidney beans simmered overnight with fresh tomatoes, butter and fenugreek leaves.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Dal Tadka (mild - med) GF V \n\n $23.90 \n\n Yellow lentils tempered with cumin, onion, garlic, ginger and ripe tomatoes.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Aloo Gobi (med) GF V \n\n $24.90 \n\n Cauliflower florets and potatoes tempered with onion, cumin, tomato, green peas and spices.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Charred Smoked Eggplant Bhartha GF V \n\n $24.90 \n\n Eggplants roasted in tandoori oven, cooked with onions, tomatoes and blended with herbs.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Basmati Saffron Rice (per person) \n\n $4.50 \n\n Fragrant aged basmati rice infused with premium saffron threads.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Dum Biryani (Chicken / Lamb) GF \n\n $25.90 \n\n Basmati rice sealed with boneless meat in aromatic whole spices, served with raita.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Vegetable Biryani GF \n\n $23.90 \n\n Aged basmati rice cooked with garden fresh vegetables and saffron.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Plain Naan / Garlic Naan \n\n $4.90 / $5.50 \n\n Fluffy leavened bread baked fresh against the clay tandoor wall with garlic & butter.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Cheese Naan / Cheese & Garlic Naan \n\n $7.50 \n\n Stuffed with melted tasty cheddar cheese, fresh coriander and roasted garlic.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Roti / Lacha Paratha \n\n $4.90 / $6.20 \n\n Wholemeal tandoor bread / Multi-layered flaky wholemeal paratha.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Maharaja Thali (Veg or Non-Veg) House Special \n\n $25.90 \n\n Chef's choice of 3 curries served with rice, naan, salad, pickle, papadums and dessert of the day.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Keema Pav / Naan \n\n $17.90 / $19.90 \n\n Curried lamb mince, green peas, fresh coriander. Served with 2 pcs of naan or toasted pav rolls.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Pav Bhaji \n\n $17.90 \n\n Spicy vegetable curry mash served with 2 pcs toasted butter bread rolls, red onion and fried green chilly.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Indo Chinese Gravy Lunch \n\n $19.90 \n\n Choice of Chilly Chicken, Chilly Paneer, Manchurian Paneer, or Manchurian Chicken. Served with rice, salad & papadums.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Tandoori Kulcha (2 pcs) \n\n $18.90 \n\n Served with raita and pickle. Choice of: Aloo Pyaz, Onion Paneer, Corn & Paneer, or Cauliflower.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Tandoori Grilled Platter \n\n $18.90 \n\n Selected pieces of grilled chicken tikka, lamb cutlet and seekh kebab. Served with mint yoghurt sauce, garlic naan and fresh salad.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Mix Seafood Platter \n\n $19.90 \n\n Grilled tiger prawn, Amritsari fish and crumbed calamari served with mint yoghurt sauce, salad and garlic naan.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Chilly & Garlic Fish / Prawns \n\n $23.90 \n\n Tossed with onion, peppers, house chilly sauce. Served with basmati rice, salad and naan.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Seafood Curry Express (Fish or Prawns) \n\n $23.90 \n\n Choice of Panjim Fish or Prawn curry in chef's own special sauce. Served with rice, salad and naan.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Cosmopolitan \n\n $14.00 \n\n Vodka shaken with orange curacao, cranberry juice and a squeeze of lime.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Espresso Martini \n\n $14.00 \n\n Vodka, coffee liqueur and fresh espresso shaken with a touch of sugar and served neat.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Blu Ginger Collins \n\n $14.00 \n\n Refreshing concoction of Bourbon, lemon juice, Gomme syrup charged with club soda.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Mojito \n\n $14.00 \n\n Bacardi Rum built tall over ice with fresh lime juice, mint, hint of sugar, charged with soda.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Moscow Mule \n\n $12.00 \n\n Vodka built over ice then charged with ginger beer and finished with a hint of lime.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Nariyal Pani Cocktail \n\n $12.90 \n\n Refreshing blend of nutty coconut water, Bacardi, Malibu & freshly squeezed lime juice.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Kingfisher Indian Lager / Corona / Asahi \n\n $7.00 \n\n Bottled beers perfectly paired with Indian curries.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Nick O'Leary Riesling (Canberra District ACT) \n\n Bottle $40.00 \n\n Local Canberra wine with crushed rose petals and freshly squeezed lime, balanced acidity.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Nick O'Leary Shiraz (Canberra District ACT) \n\n Bottle $40.00 \n\n Elegant Canberra fragrance of blackberry, spice and white pepper, silky mouthfeel.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Fickle Mistress Pinot Noir (Marlborough NZ) \n\n Glass $8.00 / Bottle $36.00 \n\n Aromas of spicy plum & dark cherries laced with vanilla and subtle smokiness.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Penfolds Koonunga Hill 76 Shiraz Cabernet \n\n Glass $7.50 / Bottle $30.00 \n\n Wild berries, chocolate malt notes and supportive oak structure.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Rothbury Estate Sparkling Cuvée \n\n Glass $6.50 / Bottle $28.00 \n\n Zesty citrus & sherbet aromas, refreshing apple & melon palate.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Moët & Chandon NV Champagne (France) \n\n Bottle $99.00 \n\n World-renowned French champagne with delicate fine bead and harmony.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Mango Lassi / Rose Lassi \n\n $4.90 \n\n Cool and creamy traditional drink made from churned yoghurt and mango puree.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Virgin Mojito \n\n $9.50 \n\n Built tall over ice with lime juice, fresh mint leaves, charged with soda water.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Fresh Lime Drink \n\n $3.80 \n\n Very refreshing homemade Indian cooler made using fresh squeezed lime.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Lemon, Lime & Bitters / Ginger Beer \n\n $4.90 / $5.50 \n\n Classic Australian non-alcoholic refreshments.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Dessert Platter \n\n $18.90 \n\n Grand selection of homemade Mango kulfi, Pistachio kulfi and warm Gulab Jamun.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Gulab Jamun (2 pcs) \n\n $8.90 \n\n Golden brown cottage cheese dumplings soaked in warm honey and cardamom syrup.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Rasmalai (2 pcs) \n\n $9.90 \n\n Homemade soft cottage cheese dumplings bathed in cold, rich saffron malai syrup.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Mango Kulfi / Pistachio Kulfi \n\n $8.90 \n\n North Indian specialties! Homemade frozen dairy ice cream topped with mango puree or crushed roasted pistachios.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Figs & Dates Kulfi \n\n $8.90 \n\n Homemade frozen delish churned with organic dates, figs and roasted almonds.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Gajjar Halwa \n\n $8.90 \n\n A traditional carrot pudding enhanced with cashews, cardamom and golden raisins. Served warm.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Baileys Ice Cream / Vanilla with Lychees \n\n $12.90 / $9.90 \n\n Chocolate ice cream topped with rich Baileys Irish Cream liqueur.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Authentic Masala Chai \n\n $4.00 \n\n Traditional slow-brewed Indian spiced milk tea with green cardamom, cloves, ginger and cinnamon.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Flat White / Cappuccino / Latte \n\n $4.00 - $4.50 \n\n Freshly ground espresso with steamed milk.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Herbal & Black Teas \n\n $3.90 \n\n Chamomile, Peppermint, Green Tea, English Breakfast, Earl Grey.",
+      "category": "anchor",
+      "target": null
+    },
+    {
+      "href": "#",
+      "resolvedUrl": "#",
+      "text": "Liquor Coffees \n\n $12.50 \n\n Irish whisky, Kahlua, Baileys, Tia Maria, or Cointreau.",
+      "category": "anchor",
+      "target": null
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "mediaUrlsOnPage": [],
+  "iframes": [],
+  "forms": [],
+  "textLines": [
+    "# demo",
+    "Dinner À La Carte",
+    "Lunch Specials",
+    "Wine, Cocktails & Drinks",
+    "Desserts & Coffee",
+    "## Entrée - शुरुआत",
+    "- Onion Bhajia (3 pcs) GF $11.90 Chopped onion dipped in a chickpea batter and crisp fried, served with mint sauce.",
+    "- Vegetable Samosa (2 pcs) $12.90 Mashed potatoes, peas and spices filled in a pyramid pastry and crisp fried, served with mint sauce.",
+    "- Gheeya Mushroom Tikka (4 pcs) GF $18.90 Button mushroom with Cheese filling, blending with masala then cooked in tandoor to give it a smoky flavour.",
+    "- Chicken 65 / Paneer 65 $18.90 South Indian specialty infused with 5 spices, herbs, deep fried and tossed with curry leaves, chillies and chef's special yoghurt sauce.",
+    "- Manchurian (Chicken / Paneer / Veg) $18.90 Southern fusion battered, deep fried and tossed in homemade savory Manchurian sauce.",
+    "- Chilly (Chicken / Paneer / Mushroom) $18.90 Pan Asian Fusion tossed in house special chilly sauce, spring onion and assorted bell peppers.",
+    "- Murgh Malai Kebab (4 pcs) $18.90 Chicken marinated in fine fresh herbs, spices & cream. Cooked in tandoor and served with mint sauce.",
+    "- Haryali Paneer Tikka (3 pcs) $16.90 Paneer cubes marinated in mint, coriander, ginger, spices and hung yoghurt and BBQ in tandoor.",
+    "- Tandoori Chicken Tikka (3 pcs) GF $17.90 Tender chicken fillet marinated in yoghurt, authentic tandoori spices and roasted in the clay tandoor.",
+    "- Peshwari Seekh Kebab (3 pcs) GF $16.90 Grilled lamb mince in special peshwari spices served with mint and yoghurt sauce.",
+    "- Choppon Kebab (4 pcs) GF $21.90 Succulent baby lamb chops marinated in yoghurt, ginger and garlic with selected spices and broiled in tandoor.",
+    "- Amritsari Fish Fry (4 pcs) GF $19.90 Ling fillet marinated in special house made spices, ajwain, deep fried to perfection with mint yoghurt chutney.",
+    "## Chicken Curries - मुरगा",
+    "- Butter Chicken (mild) GF Signature $25.90 Boneless chicken pieces cooked in tandoor then finished in rich creamy tomato based sauce.",
+    "- Chicken Tikka Masala (mild - med) GF $25.90 Tandoori chicken fillets cooked with sliced tomatoes, capsicum, onion, fresh coriander and masala sauce.",
+    "- Muglai Chicken (med) GF $25.90 Cooked in a rich gravy of cashews, almonds, egg white, Kashmiri chilly, garam masala and finished in brown onion & tomato gravy.",
+    "- Methi Murgh (med) GF $25.90 House special thigh fillet cooked in a rich and aromatic gravy of fenugreek leaves, cashews and fresh cream.",
+    "- Dhaba Style Chicken Curry (med) GF $25.90 Bone-in chicken cooked with tomato, onion and other Indian spices. The original chicken curry from Punjab by-lanes.",
+    "- Desi Chicken (med - hot) GF $25.90 Homestyle chicken curry with chef's own recipe with touch of fenugreek leaves, garam masala and fresh coriander.",
+    "## Classic Curries (Lamb / Beef / Goat)",
+    "- Lamb Rogan Josh (mild - med) $26.90 Popular preparation of lamb curry from North India with rich gravy, fresh tomatoes and finished with coriander.",
+    "- Railway Canteen Goat Curry (med) GF $26.90 Tender goat on the bone cooked with authentic North Indian spices.",
+    "- Vindaloo (Lamb / Beef) (hot) GF $26.90 Goan specialty, boneless meat matured in unique blend of aromatic spices and vinegar for distinctive piquancy.",
+    "- Saagwala (Lamb / Beef) (mild - med) GF $26.90 Punjabi favourite made with puree of English spinach, spices and garam masala.",
+    "- Korma (Lamb / Beef) (mild) GF $26.90 Mild preparation of ground roasted cashew nuts, hint of cardamom and fresh cream.",
+    "- Kashmiri Lamb Shank GF $28.90 Shank of lamb simmered overnight in ground spices, fennel seeds, baby potatoes in tomato onion gravy. Fit for Maharajas.",
+    "## Sharing Platters & Street Food",
+    "- Vegetable Platter (for 2) $26.90 Platter of crisp fried onion bajjia, hara bara kebab, palak patha chaat and veg curry puffs.",
+    "- Chefs Tandoori Platter (for 2) GF $35.90 Selected pieces of tandoori chicken tikka, pishwari kebab and lamb loin chops served with mint sauce.",
+    "- Blu Ginger Platter (for 2) GF $38.90 Selected pieces of tandoori chicken tikka, tandoori prawns and Amritsari fish served with a mint sauce.",
+    "- Palak Patha Chaat GF / Papdi Chaat $15.90 Batter fried spinach combined with chickpeas, potatoes and topped with yogurt tamarind sauce.",
+    "- Pani Puri Shots (6 pcs) V $12.90 Crispy hollow semolina puffs filled with potatoes, onion, chickpeas and a side of tangy mint & tamarind water.",
+    "## Seafood - समुंदरी",
+    "- Goan Fish Curry (mild - med) GF $26.90 Fresh ling fillet cooked in a sauce of coriander, cumin, turmeric powder, coconut and kokum.",
+    "- Seafood Allepy (med - hot) GF $27.90 Kerala combination of scallops, ling fish and green prawns with green mango, coconut and tamarind.",
+    "- Prawn Malabar (mild - med) GF $26.90 Succulent shelled prawns simmered in rich coconut milk and delicate southern spices.",
+    "## Vegetarian - शाकाहारी",
+    "- Paneer Butter Masala (mild) GF $24.90 Cooked in rich flavours of cream, yogurt, ground cashews and hint of spices.",
+    "- Palak Paneer (mild - med) GF $24.90 Puree of fresh leafy spinach cooked with cottage cheese cubes and fragrant spices.",
+    "- Dal Makhni (mild) GF $23.90 Black lentils and red kidney beans simmered overnight with fresh tomatoes, butter and fenugreek leaves.",
+    "- Dal Tadka (mild - med) GF V $23.90 Yellow lentils tempered with cumin, onion, garlic, ginger and ripe tomatoes.",
+    "- Aloo Gobi (med) GF V $24.90 Cauliflower florets and potatoes tempered with onion, cumin, tomato, green peas and spices.",
+    "- Charred Smoked Eggplant Bhartha GF V $24.90 Eggplants roasted in tandoori oven, cooked with onions, tomatoes and blended with herbs.",
+    "## Rice, Biryani & Tandoori Breads",
+    "- Basmati Saffron Rice (per person) $4.50 Fragrant aged basmati rice infused with premium saffron threads.",
+    "- Dum Biryani (Chicken / Lamb) GF $25.90 Basmati rice sealed with boneless meat in aromatic whole spices, served with raita.",
+    "- Vegetable Biryani GF $23.90 Aged basmati rice cooked with garden fresh vegetables and saffron.",
+    "- Plain Naan / Garlic Naan $4.90 / $5.50 Fluffy leavened bread baked fresh against the clay tandoor wall with garlic & butter.",
+    "- Cheese Naan / Cheese & Garlic Naan $7.50 Stuffed with melted tasty cheddar cheese, fresh coriander and roasted garlic.",
+    "- Roti / Lacha Paratha $4.90 / $6.20 Wholemeal tandoor bread / Multi-layered flaky wholemeal paratha.",
+    "## Lunch Specials & Banquets",
+    "## Available Lunch Only (Wed - Sun)",
+    "- Maharaja Thali (Veg or Non-Veg) House Special $25.90 Chef's choice of 3 curries served with rice, naan, salad, pickle, papadums and dessert of the day.",
+    "- Keema Pav / Naan $17.90 / $19.90 Curried lamb mince, green peas, fresh coriander. Served with 2 pcs of naan or toasted pav rolls.",
+    "- Pav Bhaji $17.90 Spicy vegetable curry mash served with 2 pcs toasted butter bread rolls, red onion and fried green chilly.",
+    "- Indo Chinese Gravy Lunch $19.90 Choice of Chilly Chicken, Chilly Paneer, Manchurian Paneer, or Manchurian Chicken. Served with rice, salad & papadums.",
+    "- Tandoori Kulcha (2 pcs) $18.90 Served with raita and pickle. Choice of: Aloo Pyaz, Onion Paneer, Corn & Paneer, or Cauliflower.",
+    "- Tandoori Grilled Platter $18.90 Selected pieces of grilled chicken tikka, lamb cutlet and seekh kebab. Served with mint yoghurt sauce, garlic naan and fresh salad.",
+    "- Mix Seafood Platter $19.90 Grilled tiger prawn, Amritsari fish and crumbed calamari served with mint yoghurt sauce, salad and garlic naan.",
+    "- Chilly & Garlic Fish / Prawns $23.90 Tossed with onion, peppers, house chilly sauce. Served with basmati rice, salad and naan.",
+    "- Seafood Curry Express (Fish or Prawns) $23.90 Choice of Panjim Fish or Prawn curry in chef's own special sauce. Served with rice, salad and naan.",
+    "## Signature Cocktails",
+    "- Cosmopolitan $14.00 Vodka shaken with orange curacao, cranberry juice and a squeeze of lime.",
+    "- Espresso Martini $14.00 Vodka, coffee liqueur and fresh espresso shaken with a touch of sugar and served neat.",
+    "- Blu Ginger Collins $14.00 Refreshing concoction of Bourbon, lemon juice, Gomme syrup charged with club soda.",
+    "- Mojito $14.00 Bacardi Rum built tall over ice with fresh lime juice, mint, hint of sugar, charged with soda.",
+    "- Moscow Mule $12.00 Vodka built over ice then charged with ginger beer and finished with a hint of lime.",
+    "- Nariyal Pani Cocktail $12.90 Refreshing blend of nutty coconut water, Bacardi, Malibu & freshly squeezed lime juice.",
+    "## Beers, Cider & Australian Wines",
+    "- Kingfisher Indian Lager / Corona / Asahi $7.00 Bottled beers perfectly paired with Indian curries.",
+    "- Nick O'Leary Riesling (Canberra District ACT) Bottle $40.00 Local Canberra wine with crushed rose petals and freshly squeezed lime, balanced acidity.",
+    "- Nick O'Leary Shiraz (Canberra District ACT) Bottle $40.00 Elegant Canberra fragrance of blackberry, spice and white pepper, silky mouthfeel.",
+    "- Fickle Mistress Pinot Noir (Marlborough NZ) Glass $8.00 / Bottle $36.00 Aromas of spicy plum & dark cherries laced with vanilla and subtle smokiness.",
+    "- Penfolds Koonunga Hill 76 Shiraz Cabernet Glass $7.50 / Bottle $30.00 Wild berries, chocolate malt notes and supportive oak structure.",
+    "- Rothbury Estate Sparkling Cuvée Glass $6.50 / Bottle $28.00 Zesty citrus & sherbet aromas, refreshing apple & melon palate.",
+    "- Moët & Chandon NV Champagne (France) Bottle $99.00 World-renowned French champagne with delicate fine bead and harmony.",
+    "## Mocktails & Non-Alcoholic",
+    "- Mango Lassi / Rose Lassi $4.90 Cool and creamy traditional drink made from churned yoghurt and mango puree.",
+    "- Virgin Mojito $9.50 Built tall over ice with lime juice, fresh mint leaves, charged with soda water.",
+    "- Fresh Lime Drink $3.80 Very refreshing homemade Indian cooler made using fresh squeezed lime.",
+    "- Lemon, Lime & Bitters / Ginger Beer $4.90 / $5.50 Classic Australian non-alcoholic refreshments.",
+    "## Traditional Desserts",
+    "- Dessert Platter $18.90 Grand selection of homemade Mango kulfi, Pistachio kulfi and warm Gulab Jamun.",
+    "- Gulab Jamun (2 pcs) $8.90 Golden brown cottage cheese dumplings soaked in warm honey and cardamom syrup.",
+    "- Rasmalai (2 pcs) $9.90 Homemade soft cottage cheese dumplings bathed in cold, rich saffron malai syrup.",
+    "- Mango Kulfi / Pistachio Kulfi $8.90 North Indian specialties! Homemade frozen dairy ice cream topped with mango puree or crushed roasted pistachios.",
+    "- Figs & Dates Kulfi $8.90 Homemade frozen delish churned with organic dates, figs and roasted almonds.",
+    "- Gajjar Halwa $8.90 A traditional carrot pudding enhanced with cashews, cardamom and golden raisins. Served warm.",
+    "- Baileys Ice Cream / Vanilla with Lychees $12.90 / $9.90 Chocolate ice cream topped with rich Baileys Irish Cream liqueur.",
+    "## Barista Coffee, Chai & Teas",
+    "- Authentic Masala Chai $4.00 Traditional slow-brewed Indian spiced milk tea with green cardamom, cloves, ginger and cinnamon.",
+    "- Flat White / Cappuccino / Latte $4.00 - $4.50 Freshly ground espresso with steamed milk.",
+    "- Herbal & Black Teas $3.90 Chamomile, Peppermint, Green Tea, English Breakfast, Earl Grey.",
+    "- Liquor Coffees $12.50 Irish whisky, Kahlua, Baileys, Tia Maria, or Cointreau."
+  ],
+  "markdownBody": "# demo\n\nDinner À La Carte\n\nLunch Specials\n\nWine, Cocktails & Drinks\n\nDesserts & Coffee\n\n## Entrée - शुरुआत\n\n- Onion Bhajia (3 pcs) GF $11.90 Chopped onion dipped in a chickpea batter and crisp fried, served with mint sauce.\n- Vegetable Samosa (2 pcs) $12.90 Mashed potatoes, peas and spices filled in a pyramid pastry and crisp fried, served with mint sauce.\n- Gheeya Mushroom Tikka (4 pcs) GF $18.90 Button mushroom with Cheese filling, blending with masala then cooked in tandoor to give it a smoky flavour.\n- Chicken 65 / Paneer 65 $18.90 South Indian specialty infused with 5 spices, herbs, deep fried and tossed with curry leaves, chillies and chef's special yoghurt sauce.\n- Manchurian (Chicken / Paneer / Veg) $18.90 Southern fusion battered, deep fried and tossed in homemade savory Manchurian sauce.\n- Chilly (Chicken / Paneer / Mushroom) $18.90 Pan Asian Fusion tossed in house special chilly sauce, spring onion and assorted bell peppers.\n- Murgh Malai Kebab (4 pcs) $18.90 Chicken marinated in fine fresh herbs, spices & cream. Cooked in tandoor and served with mint sauce.\n- Haryali Paneer Tikka (3 pcs) $16.90 Paneer cubes marinated in mint, coriander, ginger, spices and hung yoghurt and BBQ in tandoor.\n- Tandoori Chicken Tikka (3 pcs) GF $17.90 Tender chicken fillet marinated in yoghurt, authentic tandoori spices and roasted in the clay tandoor.\n- Peshwari Seekh Kebab (3 pcs) GF $16.90 Grilled lamb mince in special peshwari spices served with mint and yoghurt sauce.\n- Choppon Kebab (4 pcs) GF $21.90 Succulent baby lamb chops marinated in yoghurt, ginger and garlic with selected spices and broiled in tandoor.\n- Amritsari Fish Fry (4 pcs) GF $19.90 Ling fillet marinated in special house made spices, ajwain, deep fried to perfection with mint yoghurt chutney.\n\n## Chicken Curries - मुरगा\n\n- Butter Chicken (mild) GF Signature $25.90 Boneless chicken pieces cooked in tandoor then finished in rich creamy tomato based sauce.\n- Chicken Tikka Masala (mild - med) GF $25.90 Tandoori chicken fillets cooked with sliced tomatoes, capsicum, onion, fresh coriander and masala sauce.\n- Muglai Chicken (med) GF $25.90 Cooked in a rich gravy of cashews, almonds, egg white, Kashmiri chilly, garam masala and finished in brown onion & tomato gravy.\n- Methi Murgh (med) GF $25.90 House special thigh fillet cooked in a rich and aromatic gravy of fenugreek leaves, cashews and fresh cream.\n- Dhaba Style Chicken Curry (med) GF $25.90 Bone-in chicken cooked with tomato, onion and other Indian spices. The original chicken curry from Punjab by-lanes.\n- Desi Chicken (med - hot) GF $25.90 Homestyle chicken curry with chef's own recipe with touch of fenugreek leaves, garam masala and fresh coriander.\n\n## Classic Curries (Lamb / Beef / Goat)\n\n- Lamb Rogan Josh (mild - med) $26.90 Popular preparation of lamb curry from North India with rich gravy, fresh tomatoes and finished with coriander.\n- Railway Canteen Goat Curry (med) GF $26.90 Tender goat on the bone cooked with authentic North Indian spices.\n- Vindaloo (Lamb / Beef) (hot) GF $26.90 Goan specialty, boneless meat matured in unique blend of aromatic spices and vinegar for distinctive piquancy.\n- Saagwala (Lamb / Beef) (mild - med) GF $26.90 Punjabi favourite made with puree of English spinach, spices and garam masala.\n- Korma (Lamb / Beef) (mild) GF $26.90 Mild preparation of ground roasted cashew nuts, hint of cardamom and fresh cream.\n- Kashmiri Lamb Shank GF $28.90 Shank of lamb simmered overnight in ground spices, fennel seeds, baby potatoes in tomato onion gravy. Fit for Maharajas.\n\n## Sharing Platters & Street Food\n\n- Vegetable Platter (for 2) $26.90 Platter of crisp fried onion bajjia, hara bara kebab, palak patha chaat and veg curry puffs.\n- Chefs Tandoori Platter (for 2) GF $35.90 Selected pieces of tandoori chicken tikka, pishwari kebab and lamb loin chops served with mint sauce.\n- Blu Ginger Platter (for 2) GF $38.90 Selected pieces of tandoori chicken tikka, tandoori prawns and Amritsari fish served with a mint sauce.\n- Palak Patha Chaat GF / Papdi Chaat $15.90 Batter fried spinach combined with chickpeas, potatoes and topped with yogurt tamarind sauce.\n- Pani Puri Shots (6 pcs) V $12.90 Crispy hollow semolina puffs filled with potatoes, onion, chickpeas and a side of tangy mint & tamarind water.\n\n## Seafood - समुंदरी\n\n- Goan Fish Curry (mild - med) GF $26.90 Fresh ling fillet cooked in a sauce of coriander, cumin, turmeric powder, coconut and kokum.\n- Seafood Allepy (med - hot) GF $27.90 Kerala combination of scallops, ling fish and green prawns with green mango, coconut and tamarind.\n- Prawn Malabar (mild - med) GF $26.90 Succulent shelled prawns simmered in rich coconut milk and delicate southern spices.\n\n## Vegetarian - शाकाहारी\n\n- Paneer Butter Masala (mild) GF $24.90 Cooked in rich flavours of cream, yogurt, ground cashews and hint of spices.\n- Palak Paneer (mild - med) GF $24.90 Puree of fresh leafy spinach cooked with cottage cheese cubes and fragrant spices.\n- Dal Makhni (mild) GF $23.90 Black lentils and red kidney beans simmered overnight with fresh tomatoes, butter and fenugreek leaves.\n- Dal Tadka (mild - med) GF V $23.90 Yellow lentils tempered with cumin, onion, garlic, ginger and ripe tomatoes.\n- Aloo Gobi (med) GF V $24.90 Cauliflower florets and potatoes tempered with onion, cumin, tomato, green peas and spices.\n- Charred Smoked Eggplant Bhartha GF V $24.90 Eggplants roasted in tandoori oven, cooked with onions, tomatoes and blended with herbs.\n\n## Rice, Biryani & Tandoori Breads\n\n- Basmati Saffron Rice (per person) $4.50 Fragrant aged basmati rice infused with premium saffron threads.\n- Dum Biryani (Chicken / Lamb) GF $25.90 Basmati rice sealed with boneless meat in aromatic whole spices, served with raita.\n- Vegetable Biryani GF $23.90 Aged basmati rice cooked with garden fresh vegetables and saffron.\n- Plain Naan / Garlic Naan $4.90 / $5.50 Fluffy leavened bread baked fresh against the clay tandoor wall with garlic & butter.\n- Cheese Naan / Cheese & Garlic Naan $7.50 Stuffed with melted tasty cheddar cheese, fresh coriander and roasted garlic.\n- Roti / Lacha Paratha $4.90 / $6.20 Wholemeal tandoor bread / Multi-layered flaky wholemeal paratha.\n\n## Lunch Specials & Banquets\n\n## Available Lunch Only (Wed - Sun)\n\n- Maharaja Thali (Veg or Non-Veg) House Special $25.90 Chef's choice of 3 curries served with rice, naan, salad, pickle, papadums and dessert of the day.\n- Keema Pav / Naan $17.90 / $19.90 Curried lamb mince, green peas, fresh coriander. Served with 2 pcs of naan or toasted pav rolls.\n- Pav Bhaji $17.90 Spicy vegetable curry mash served with 2 pcs toasted butter bread rolls, red onion and fried green chilly.\n- Indo Chinese Gravy Lunch $19.90 Choice of Chilly Chicken, Chilly Paneer, Manchurian Paneer, or Manchurian Chicken. Served with rice, salad & papadums.\n- Tandoori Kulcha (2 pcs) $18.90 Served with raita and pickle. Choice of: Aloo Pyaz, Onion Paneer, Corn & Paneer, or Cauliflower.\n- Tandoori Grilled Platter $18.90 Selected pieces of grilled chicken tikka, lamb cutlet and seekh kebab. Served with mint yoghurt sauce, garlic naan and fresh salad.\n- Mix Seafood Platter $19.90 Grilled tiger prawn, Amritsari fish and crumbed calamari served with mint yoghurt sauce, salad and garlic naan.\n- Chilly & Garlic Fish / Prawns $23.90 Tossed with onion, peppers, house chilly sauce. Served with basmati rice, salad and naan.\n- Seafood Curry Express (Fish or Prawns) $23.90 Choice of Panjim Fish or Prawn curry in chef's own special sauce. Served with rice, salad and naan.\n\n## Signature Cocktails\n\n- Cosmopolitan $14.00 Vodka shaken with orange curacao, cranberry juice and a squeeze of lime.\n- Espresso Martini $14.00 Vodka, coffee liqueur and fresh espresso shaken with a touch of sugar and served neat.\n- Blu Ginger Collins $14.00 Refreshing concoction of Bourbon, lemon juice, Gomme syrup charged with club soda.\n- Mojito $14.00 Bacardi Rum built tall over ice with fresh lime juice, mint, hint of sugar, charged with soda.\n- Moscow Mule $12.00 Vodka built over ice then charged with ginger beer and finished with a hint of lime.\n- Nariyal Pani Cocktail $12.90 Refreshing blend of nutty coconut water, Bacardi, Malibu & freshly squeezed lime juice.\n\n## Beers, Cider & Australian Wines\n\n- Kingfisher Indian Lager / Corona / Asahi $7.00 Bottled beers perfectly paired with Indian curries.\n- Nick O'Leary Riesling (Canberra District ACT) Bottle $40.00 Local Canberra wine with crushed rose petals and freshly squeezed lime, balanced acidity.\n- Nick O'Leary Shiraz (Canberra District ACT) Bottle $40.00 Elegant Canberra fragrance of blackberry, spice and white pepper, silky mouthfeel.\n- Fickle Mistress Pinot Noir (Marlborough NZ) Glass $8.00 / Bottle $36.00 Aromas of spicy plum & dark cherries laced with vanilla and subtle smokiness.\n- Penfolds Koonunga Hill 76 Shiraz Cabernet Glass $7.50 / Bottle $30.00 Wild berries, chocolate malt notes and supportive oak structure.\n- Rothbury Estate Sparkling Cuvée Glass $6.50 / Bottle $28.00 Zesty citrus & sherbet aromas, refreshing apple & melon palate.\n- Moët & Chandon NV Champagne (France) Bottle $99.00 World-renowned French champagne with delicate fine bead and harmony.\n\n## Mocktails & Non-Alcoholic\n\n- Mango Lassi / Rose Lassi $4.90 Cool and creamy traditional drink made from churned yoghurt and mango puree.\n- Virgin Mojito $9.50 Built tall over ice with lime juice, fresh mint leaves, charged with soda water.\n- Fresh Lime Drink $3.80 Very refreshing homemade Indian cooler made using fresh squeezed lime.\n- Lemon, Lime & Bitters / Ginger Beer $4.90 / $5.50 Classic Australian non-alcoholic refreshments.\n\n## Traditional Desserts\n\n- Dessert Platter $18.90 Grand selection of homemade Mango kulfi, Pistachio kulfi and warm Gulab Jamun.\n- Gulab Jamun (2 pcs) $8.90 Golden brown cottage cheese dumplings soaked in warm honey and cardamom syrup.\n- Rasmalai (2 pcs) $9.90 Homemade soft cottage cheese dumplings bathed in cold, rich saffron malai syrup.\n- Mango Kulfi / Pistachio Kulfi $8.90 North Indian specialties! Homemade frozen dairy ice cream topped with mango puree or crushed roasted pistachios.\n- Figs & Dates Kulfi $8.90 Homemade frozen delish churned with organic dates, figs and roasted almonds.\n- Gajjar Halwa $8.90 A traditional carrot pudding enhanced with cashews, cardamom and golden raisins. Served warm.\n- Baileys Ice Cream / Vanilla with Lychees $12.90 / $9.90 Chocolate ice cream topped with rich Baileys Irish Cream liqueur.\n\n## Barista Coffee, Chai & Teas\n\n- Authentic Masala Chai $4.00 Traditional slow-brewed Indian spiced milk tea with green cardamom, cloves, ginger and cinnamon.\n- Flat White / Cappuccino / Latte $4.00 - $4.50 Freshly ground espresso with steamed milk.\n- Herbal & Black Teas $3.90 Chamomile, Peppermint, Green Tea, English Breakfast, Earl Grey.\n- Liquor Coffees $12.50 Irish whisky, Kahlua, Baileys, Tia Maria, or Cointreau.",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\n\n\t<div id=\"primary\" class=\"content-area primary\">\n\n\t\t\n\t\t\t\t\t<main id=\"main\" class=\"site-main\">\n\t\t\t\t<article\nclass=\"post-551 page type-page status-publish ast-article-single\" id=\"post-551\" itemtype=\"https://schema.org/CreativeWork\" itemscope=\"itemscope\">\n\t\n\t\t\t\t<header class=\"entry-header ast-no-thumbnail ast-header-without-markup\">\n\t\t\t\t<h1 class=\"entry-title\" itemprop=\"headline\">demo</h1>\t\t\t</header> <!-- .entry-header -->\n\t\t\n<div class=\"entry-content clear\"\n\titemprop=\"text\">\n\n\t\n\t\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"551\" class=\"elementor elementor-551\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-ac2f8a5 e-flex e-con-boxed e-con e-parent\" data-id=\"ac2f8a5\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-afda727 e-n-tabs-mobile elementor-widget elementor-widget-n-tabs\" data-id=\"afda727\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;horizontal_scroll&quot;:&quot;disable&quot;}\" data-widget_type=\"nested-tabs.default\">\n\t\t\t\t\t\t\t<div class=\"e-n-tabs\" data-widget-number=\"184395559\" aria-label=\"Tabs. Open items with Enter or Space, close with Escape and navigate using the Arrow keys.\">\n\t\t\t<div class=\"e-n-tabs-heading\" role=\"tablist\">\n\t\t\t\t\t<button id=\"e-n-tab-title-1843955591\" data-tab-title-id=\"e-n-tab-title-1843955591\" class=\"e-n-tab-title\" aria-selected=\"true\" data-tab-index=\"1\" role=\"tab\" tabindex=\"0\" aria-controls=\"e-n-tab-content-1843955591\" style=\"--n-tabs-title-order: 1;\">\n\t\t\t\t\t\t<span class=\"e-n-tab-title-text\">\n\t\t\t\tDinner À La Carte\t\t\t</span>\n\t\t</button>\n\t\t\t\t<button id=\"e-n-tab-title-1843955592\" data-tab-title-id=\"e-n-tab-title-1843955592\" class=\"e-n-tab-title\" aria-selected=\"false\" data-tab-index=\"2\" role=\"tab\" tabindex=\"-1\" aria-controls=\"e-n-tab-content-1843955592\" style=\"--n-tabs-title-order: 2;\">\n\t\t\t\t\t\t<span class=\"e-n-tab-title-text\">\n\t\t\t\tLunch Specials\t\t\t</span>\n\t\t</button>\n\t\t\t\t<button id=\"e-n-tab-title-1843955593\" data-tab-title-id=\"e-n-tab-title-1843955593\" class=\"e-n-tab-title\" aria-selected=\"false\" data-tab-index=\"3\" role=\"tab\" tabindex=\"-1\" aria-controls=\"e-n-tab-content-1843955593\" style=\"--n-tabs-title-order: 3;\">\n\t\t\t\t\t\t<span class=\"e-n-tab-title-text\">\n\t\t\t\tWine, Cocktails &amp; Drinks\t\t\t</span>\n\t\t</button>\n\t\t\t\t<button id=\"e-n-tab-title-1843955594\" data-tab-title-id=\"e-n-tab-title-1843955594\" class=\"e-n-tab-title\" aria-selected=\"false\" data-tab-index=\"4\" role=\"tab\" tabindex=\"-1\" aria-controls=\"e-n-tab-content-1843955594\" style=\"--n-tabs-title-order: 4;\">\n\t\t\t\t\t\t<span class=\"e-n-tab-title-text\">\n\t\t\t\tDesserts &amp; Coffee\t\t\t</span>\n\t\t</button>\n\t\t\t\t\t</div>\n\t\t\t<div class=\"e-n-tabs-content\">\n\t\t\t\t<div id=\"e-n-tab-content-1843955591\" role=\"tabpanel\" aria-labelledby=\"e-n-tab-title-1843955591\" data-tab-index=\"1\" style=\"--n-tabs-title-order: 1;\" class=\"e-active elementor-element elementor-element-3b5cce9 e-con-full e-flex e-con e-child\" data-id=\"3b5cce9\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-cc9a73b e-flex e-con-boxed e-con e-child\" data-id=\"cc9a73b\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-d946901 e-con-full e-flex e-con e-child\" data-id=\"d946901\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-a6b3af7 e-con-full e-flex e-con e-child\" data-id=\"a6b3af7\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-ffcfe4b elementor-widget elementor-widget-heading\" data-id=\"ffcfe4b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Entrée - शुरुआत</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-99e528e elementor-widget elementor-widget-price-list\" data-id=\"99e528e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tOnion Bhajia (3 pcs) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$11.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChopped onion dipped in a chickpea batter and crisp fried, served with mint sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tVegetable Samosa (2 pcs)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$12.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tMashed potatoes, peas and spices filled in a pyramid pastry and crisp fried, served with mint sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tGheeya Mushroom Tikka (4 pcs) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$18.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tButton mushroom with Cheese filling, blending with masala then cooked in tandoor to give it a smoky flavour.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tChicken 65 / Paneer 65\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$18.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tSouth Indian specialty infused with 5 spices, herbs, deep fried and tossed with curry leaves, chillies and chef's special yoghurt sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tManchurian (Chicken / Paneer / Veg)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$18.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tSouthern fusion battered, deep fried and tossed in homemade savory Manchurian sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tChilly (Chicken / Paneer / Mushroom)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$18.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tPan Asian Fusion tossed in house special chilly sauce, spring onion and assorted bell peppers.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMurgh Malai Kebab (4 pcs)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$18.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChicken marinated in fine fresh herbs, spices & cream. Cooked in tandoor and served with mint sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tHaryali Paneer Tikka (3 pcs)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$16.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tPaneer cubes marinated in mint, coriander, ginger, spices and hung yoghurt and BBQ in tandoor.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tTandoori Chicken Tikka (3 pcs) GF \t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$17.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tTender chicken fillet marinated in yoghurt, authentic tandoori spices and roasted in the clay tandoor.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPeshwari Seekh Kebab (3 pcs) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$16.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tGrilled lamb mince in special peshwari spices served with mint and yoghurt sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tChoppon Kebab (4 pcs) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$21.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tSucculent baby lamb chops marinated in yoghurt, ginger and garlic with selected spices and broiled in tandoor.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tAmritsari Fish Fry (4 pcs) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$19.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tLing fillet marinated in special house made spices, ajwain, deep fried to perfection with mint yoghurt chutney.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-513e8dd e-con-full e-flex e-con e-child\" data-id=\"513e8dd\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-2bb1ba5 e-con-full e-flex e-con e-child\" data-id=\"2bb1ba5\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-238f5c3 elementor-widget elementor-widget-heading\" data-id=\"238f5c3\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Chicken Curries - मुरगा</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-10d2a8b elementor-widget elementor-widget-price-list\" data-id=\"10d2a8b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tButter Chicken (mild) GF Signature\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$25.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tBoneless chicken pieces cooked in tandoor then finished in rich creamy tomato based sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tChicken Tikka Masala (mild - med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$25.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tTandoori chicken fillets cooked with sliced tomatoes, capsicum, onion, fresh coriander and masala sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMuglai Chicken (med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$25.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tCooked in a rich gravy of cashews, almonds, egg white, Kashmiri chilly, garam masala and finished in brown onion & tomato gravy.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMethi Murgh (med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$25.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tHouse special thigh fillet cooked in a rich and aromatic gravy of fenugreek leaves, cashews and fresh cream.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tDhaba Style Chicken Curry (med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$25.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tBone-in chicken cooked with tomato, onion and other Indian spices. The original chicken curry from Punjab by-lanes.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tDesi Chicken (med - hot) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$25.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tHomestyle chicken curry with chef's own recipe with touch of fenugreek leaves, garam masala and fresh coriander.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-1586ec8 e-flex e-con-boxed e-con e-child\" data-id=\"1586ec8\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-db10333 e-con-full e-flex e-con e-child\" data-id=\"db10333\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fca5ab2 e-con-full e-flex e-con e-child\" data-id=\"fca5ab2\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-87f9ebe elementor-widget elementor-widget-heading\" data-id=\"87f9ebe\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Classic Curries (Lamb / Beef / Goat)</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-f79a5ae elementor-widget elementor-widget-price-list\" data-id=\"f79a5ae\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tLamb Rogan Josh (mild - med)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$26.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tPopular preparation of lamb curry from North India with rich gravy, fresh tomatoes and finished with coriander.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tRailway Canteen Goat Curry (med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$26.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tTender goat on the bone cooked with authentic North Indian spices.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tVindaloo (Lamb / Beef) (hot) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$26.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tGoan specialty, boneless meat matured in unique blend of aromatic spices and vinegar for distinctive piquancy.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tSaagwala (Lamb / Beef) (mild - med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$26.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tPunjabi favourite made with puree of English spinach, spices and garam masala.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tKorma (Lamb / Beef) (mild) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$26.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tMild preparation of ground roasted cashew nuts, hint of cardamom and fresh cream.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tKashmiri Lamb Shank GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$28.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tShank of lamb simmered overnight in ground spices, fennel seeds, baby potatoes in tomato onion gravy. Fit for Maharajas.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-602535a e-con-full e-flex e-con e-child\" data-id=\"602535a\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-f4a3f4f e-con-full e-flex e-con e-child\" data-id=\"f4a3f4f\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-ba8a8fb elementor-widget elementor-widget-heading\" data-id=\"ba8a8fb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Sharing Platters &amp; Street Food</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-461debb elementor-widget elementor-widget-price-list\" data-id=\"461debb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tVegetable Platter (for 2)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$26.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tPlatter of crisp fried onion bajjia, hara bara kebab, palak patha chaat and veg curry puffs.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tChefs Tandoori Platter (for 2) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$35.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tSelected pieces of tandoori chicken tikka, pishwari kebab and lamb loin chops served with mint sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tBlu Ginger Platter (for 2) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$38.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tSelected pieces of tandoori chicken tikka, tandoori prawns and Amritsari fish served with a mint sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPalak Patha Chaat GF / Papdi Chaat\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$15.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tBatter fried spinach combined with chickpeas, potatoes and topped with yogurt tamarind sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPani Puri Shots (6 pcs) V\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$12.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tCrispy hollow semolina puffs filled with potatoes, onion, chickpeas and a side of tangy mint & tamarind water.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-452cc7f e-con-full e-flex e-con e-child\" data-id=\"452cc7f\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-b6a4b55 e-con-full e-flex e-con e-child\" data-id=\"b6a4b55\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-7187f73 elementor-widget elementor-widget-heading\" data-id=\"7187f73\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Seafood - समुंदरी</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-e8f3a7d elementor-widget elementor-widget-price-list\" data-id=\"e8f3a7d\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tGoan Fish Curry (mild - med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$26.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tFresh ling fillet cooked in a sauce of coriander, cumin, turmeric powder, coconut and kokum.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tSeafood Allepy (med - hot) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$27.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tKerala combination of scallops, ling fish and green prawns with green mango, coconut and tamarind.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPrawn Malabar (mild - med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$26.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tSucculent shelled prawns simmered in rich coconut milk and delicate southern spices.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-cf3497e e-flex e-con-boxed e-con e-child\" data-id=\"cf3497e\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-d4abe1e e-con-full e-flex e-con e-child\" data-id=\"d4abe1e\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fa91c81 e-con-full e-flex e-con e-child\" data-id=\"fa91c81\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-35ea59d elementor-widget elementor-widget-heading\" data-id=\"35ea59d\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Vegetarian - शाकाहारी</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-3ff6d2f elementor-widget elementor-widget-price-list\" data-id=\"3ff6d2f\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPaneer Butter Masala (mild) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$24.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tCooked in rich flavours of cream, yogurt, ground cashews and hint of spices.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPalak Paneer (mild - med) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$24.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tPuree of fresh leafy spinach cooked with cottage cheese cubes and fragrant spices.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tDal Makhni (mild) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$23.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tBlack lentils and red kidney beans simmered overnight with fresh tomatoes, butter and fenugreek leaves.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tDal Tadka (mild - med) GF V\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$23.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tYellow lentils tempered with cumin, onion, garlic, ginger and ripe tomatoes.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tAloo Gobi (med) GF V\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$24.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tCauliflower florets and potatoes tempered with onion, cumin, tomato, green peas and spices.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tCharred Smoked Eggplant Bhartha GF V\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$24.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tEggplants roasted in tandoori oven, cooked with onions, tomatoes and blended with herbs.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-1d74c8e e-con-full e-flex e-con e-child\" data-id=\"1d74c8e\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-5bcc08a e-con-full e-flex e-con e-child\" data-id=\"5bcc08a\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-c7a9074 elementor-widget elementor-widget-heading\" data-id=\"c7a9074\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Rice, Biryani &amp; Tandoori Breads</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-995902b elementor-widget elementor-widget-price-list\" data-id=\"995902b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tBasmati Saffron Rice (per person)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$4.50</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tFragrant aged basmati rice infused with premium saffron threads.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tDum Biryani (Chicken / Lamb) GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$25.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tBasmati rice sealed with boneless meat in aromatic whole spices, served with raita.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tVegetable Biryani GF\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$23.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tAged basmati rice cooked with garden fresh vegetables and saffron.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPlain Naan / Garlic Naan\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$4.90 / $5.50</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tFluffy leavened bread baked fresh against the clay tandoor wall with garlic & butter.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tCheese Naan / Cheese & Garlic Naan\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$7.50</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tStuffed with melted tasty cheddar cheese, fresh coriander and roasted garlic.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tRoti / Lacha Paratha\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$4.90 / $6.20</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tWholemeal tandoor bread / Multi-layered flaky wholemeal paratha.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div id=\"e-n-tab-content-1843955592\" role=\"tabpanel\" aria-labelledby=\"e-n-tab-title-1843955592\" data-tab-index=\"2\" style=\"--n-tabs-title-order: 2;\" class=\" elementor-element elementor-element-6bccfe9 e-con-full e-flex e-con e-child\" data-id=\"6bccfe9\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-7883bb0 e-flex e-con-boxed e-con e-child\" data-id=\"7883bb0\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-c8076a1 e-con-full e-flex e-con e-child\" data-id=\"c8076a1\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-cf2fc8b e-con-full e-flex e-con e-child\" data-id=\"cf2fc8b\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-f5c1dd5 elementor-widget__width-initial elementor-widget elementor-widget-heading\" data-id=\"f5c1dd5\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Lunch Specials &amp; Banquets\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-086f170 elementor-widget__width-initial elementor-widget elementor-widget-heading\" data-id=\"086f170\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Available Lunch Only (Wed - Sun)</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-86b8b6c elementor-widget elementor-widget-price-list\" data-id=\"86b8b6c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMaharaja Thali (Veg or Non-Veg) House Special\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$25.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChef's choice of 3 curries served with rice, naan, salad, pickle, papadums and dessert of the day.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tKeema Pav / Naan\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$17.90 / $19.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tCurried lamb mince, green peas, fresh coriander. Served with 2 pcs of naan or toasted pav rolls.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPav Bhaji\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$17.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tSpicy vegetable curry mash served with 2 pcs toasted butter bread rolls, red onion and fried green chilly.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tIndo Chinese Gravy Lunch\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$19.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChoice of Chilly Chicken, Chilly Paneer, Manchurian Paneer, or Manchurian Chicken. Served with rice, salad & papadums.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tTandoori Kulcha (2 pcs)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$18.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tServed with raita and pickle. Choice of: Aloo Pyaz, Onion Paneer, Corn & Paneer, or Cauliflower.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tTandoori Grilled Platter\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$18.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tSelected pieces of grilled chicken tikka, lamb cutlet and seekh kebab. Served with mint yoghurt sauce, garlic naan and fresh salad.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMix Seafood Platter\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$19.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tGrilled tiger prawn, Amritsari fish and crumbed calamari served with mint yoghurt sauce, salad and garlic naan.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tChilly & Garlic Fish / Prawns\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$23.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tTossed with onion, peppers, house chilly sauce. Served with basmati rice, salad and naan.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tSeafood Curry Express (Fish or Prawns)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$23.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChoice of Panjim Fish or Prawn curry in chef's own special sauce. Served with rice, salad and naan.\n\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div id=\"e-n-tab-content-1843955593\" role=\"tabpanel\" aria-labelledby=\"e-n-tab-title-1843955593\" data-tab-index=\"3\" style=\"--n-tabs-title-order: 3;\" class=\" elementor-element elementor-element-097fff0 e-con-full e-flex e-con e-child\" data-id=\"097fff0\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-28aae37 e-flex e-con-boxed e-con e-child\" data-id=\"28aae37\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-a8cdbfc e-con-full e-flex e-con e-child\" data-id=\"a8cdbfc\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-c40d8ae e-con-full e-flex e-con e-child\" data-id=\"c40d8ae\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-3634a4c elementor-widget elementor-widget-heading\" data-id=\"3634a4c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Signature Cocktails\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-256e05c elementor-widget elementor-widget-price-list\" data-id=\"256e05c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tCosmopolitan\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$14.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tVodka shaken with orange curacao, cranberry juice and a squeeze of lime.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tEspresso Martini\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$14.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tVodka, coffee liqueur and fresh espresso shaken with a touch of sugar and served neat.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tBlu Ginger Collins\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$14.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tRefreshing concoction of Bourbon, lemon juice, Gomme syrup charged with club soda.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMojito\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$14.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tBacardi Rum built tall over ice with fresh lime juice, mint, hint of sugar, charged with soda.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMoscow Mule\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$12.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tVodka built over ice then charged with ginger beer and finished with a hint of lime.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tNariyal Pani Cocktail\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$12.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tRefreshing blend of nutty coconut water, Bacardi, Malibu & freshly squeezed lime juice.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-4f1a21e e-con-full e-flex e-con e-child\" data-id=\"4f1a21e\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-4634ad4 e-con-full e-flex e-con e-child\" data-id=\"4634ad4\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-32e0325 elementor-widget elementor-widget-heading\" data-id=\"32e0325\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Beers, Cider &amp; Australian Wines</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-02590ac elementor-widget elementor-widget-price-list\" data-id=\"02590ac\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tKingfisher Indian Lager / Corona / Asahi\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$7.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tBottled beers perfectly paired with Indian curries.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tNick O'Leary Riesling (Canberra District ACT)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">Bottle $40.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tLocal Canberra wine with crushed rose petals and freshly squeezed lime, balanced acidity.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tNick O'Leary Shiraz (Canberra District ACT)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">Bottle $40.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tElegant Canberra fragrance of blackberry, spice and white pepper, silky mouthfeel.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tFickle Mistress Pinot Noir (Marlborough NZ)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">Glass $8.00 / Bottle $36.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tAromas of spicy plum & dark cherries laced with vanilla and subtle smokiness.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPenfolds Koonunga Hill 76 Shiraz Cabernet\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">Glass $7.50 / Bottle $30.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tWild berries, chocolate malt notes and supportive oak structure.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tRothbury Estate Sparkling Cuvée\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">Glass $6.50 / Bottle $28.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tZesty citrus & sherbet aromas, refreshing apple & melon palate.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMoët & Chandon NV Champagne (France)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">Bottle $99.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tWorld-renowned French champagne with delicate fine bead and harmony.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-ac70ef7 e-flex e-con-boxed e-con e-child\" data-id=\"ac70ef7\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-4c3e503 e-con-full e-flex e-con e-child\" data-id=\"4c3e503\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-5539221 e-con-full e-flex e-con e-child\" data-id=\"5539221\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-2de12ea elementor-widget elementor-widget-heading\" data-id=\"2de12ea\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Mocktails &amp; Non-Alcoholic\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-eb76c06 elementor-widget elementor-widget-price-list\" data-id=\"eb76c06\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMango Lassi / Rose Lassi\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$4.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tCool and creamy traditional drink made from churned yoghurt and mango puree.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tVirgin Mojito\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$9.50</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tBuilt tall over ice with lime juice, fresh mint leaves, charged with soda water.\n\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tFresh Lime Drink\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$3.80</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tVery refreshing homemade Indian cooler made using fresh squeezed lime.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tLemon, Lime & Bitters / Ginger Beer\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$4.90 / $5.50</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tClassic Australian non-alcoholic refreshments.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div id=\"e-n-tab-content-1843955594\" role=\"tabpanel\" aria-labelledby=\"e-n-tab-title-1843955594\" data-tab-index=\"4\" style=\"--n-tabs-title-order: 4;\" class=\" elementor-element elementor-element-0ed8626 e-con-full e-flex e-con e-child\" data-id=\"0ed8626\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-ee10846 e-flex e-con-boxed e-con e-child\" data-id=\"ee10846\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-90469ac e-con-full e-flex e-con e-child\" data-id=\"90469ac\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-cdde062 e-con-full e-flex e-con e-child\" data-id=\"cdde062\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-9f9bafc elementor-widget elementor-widget-heading\" data-id=\"9f9bafc\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Traditional Desserts\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-bcfdb1b elementor-widget elementor-widget-price-list\" data-id=\"bcfdb1b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tDessert Platter\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$18.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tGrand selection of homemade Mango kulfi, Pistachio kulfi and warm Gulab Jamun.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tGulab Jamun (2 pcs)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$8.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tGolden brown cottage cheese dumplings soaked in warm honey and cardamom syrup.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tRasmalai (2 pcs)\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$9.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tHomemade soft cottage cheese dumplings bathed in cold, rich saffron malai syrup.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tMango Kulfi / Pistachio Kulfi\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$8.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tNorth Indian specialties! Homemade frozen dairy ice cream topped with mango puree or crushed roasted pistachios.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tFigs & Dates Kulfi\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$8.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tHomemade frozen delish churned with organic dates, figs and roasted almonds.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tGajjar Halwa\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$8.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tA traditional carrot pudding enhanced with cashews, cardamom and golden raisins. Served warm.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tBaileys Ice Cream / Vanilla with Lychees\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$12.90 / $9.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChocolate ice cream topped with rich Baileys Irish Cream liqueur.\n\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-b8dbc3a e-con-full e-flex e-con e-child\" data-id=\"b8dbc3a\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-9ba4b42 e-con-full e-flex e-con e-child\" data-id=\"9ba4b42\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-9119eac elementor-widget elementor-widget-heading\" data-id=\"9119eac\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Barista Coffee, Chai &amp; Teas\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-fbc70ee elementor-widget elementor-widget-price-list\" data-id=\"fbc70ee\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tAuthentic Masala Chai\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$4.00</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tTraditional slow-brewed Indian spiced milk tea with green cardamom, cloves, ginger and cinnamon.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tFlat White / Cappuccino / Latte\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$4.00 - $4.50</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tFreshly ground espresso with steamed milk.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tHerbal & Black Teas\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$3.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChamomile, Peppermint, Green Tea, English Breakfast, Earl Grey.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\t\t\t\t\t\t\t<li><a class=\"elementor-price-list-item\" href=\"#\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tLiquor Coffees\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$12.50</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tIrish whisky, Kahlua, Baileys, Tia Maria, or Cointreau.\n\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</a></li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\n\t\n\t\n</div><!-- .entry-content .clear -->\n\n\t\n\t\n</article><!-- #post-## -->\n\n\t\t\t</main><!-- #main -->\n\t\t\t\n\t\t\n\t</div><!-- #primary -->\n\n\n\t</div> <!-- ast-container -->\n\t</div>"
+}

@@ -1,0 +1,203 @@
+{
+  "route": "/gifts-cards",
+  "slug": "gifts-cards",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+  "wpId": 56,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-07T09:25:48",
+  "modifiedAt": "2026-12-07T09:25:49",
+  "wpTitle": "Gifts Cards",
+  "seo": {
+    "title": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image"
+    },
+    "article": {
+      "article:modified_time": "2026-12-07T09:25:49+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+            "name": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-07T09:25:48+00:00",
+            "dateModified": "2026-12-07T09:25:49+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gifts Cards"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-07T09:25:49+00:00",
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/",
+            "name": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-07T09:25:48+00:00",
+            "dateModified": "2026-12-07T09:25:49+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/gifts-cards/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Gifts Cards"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Gifts Cards"
+    }
+  ],
+  "links": [],
+  "images": [],
+  "videos": [],
+  "mediaUrlsOnPage": [],
+  "iframes": [],
+  "forms": [],
+  "textLines": [
+    "# Gifts Cards"
+  ],
+  "markdownBody": "# Gifts Cards",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\n\n\t<div id=\"primary\" class=\"content-area primary\">\n\n\t\t\n\t\t\t\t\t<main id=\"main\" class=\"site-main\">\n\t\t\t\t<article\nclass=\"post-56 page type-page status-publish ast-article-single\" id=\"post-56\" itemtype=\"https://schema.org/CreativeWork\" itemscope=\"itemscope\">\n\t\n\t\t\t\t<header class=\"entry-header ast-no-thumbnail\">\n\t\t\t\t<h1 class=\"entry-title\" itemprop=\"headline\">Gifts Cards</h1>\t\t\t</header> <!-- .entry-header -->\n\t\t\n<div class=\"entry-content clear\"\n\titemprop=\"text\">\n\n\t\n\t\n\t\n\t\n</div><!-- .entry-content .clear -->\n\n\t\n\t\n</article><!-- #post-## -->\n\n\t\t\t</main><!-- #main -->\n\t\t\t\n\t\t\n\t</div><!-- #primary -->\n\n\n\t</div> <!-- ast-container -->\n\t</div>"
+}

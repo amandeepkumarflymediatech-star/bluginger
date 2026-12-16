@@ -1,0 +1,631 @@
+{
+  "route": "/about-us",
+  "slug": "about-us",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+  "wpId": 51,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-07T09:24:59",
+  "modifiedAt": "2026-12-10T10:30:47",
+  "wpTitle": "About Us",
+  "seo": {
+    "title": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+    "description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+      "og:description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:image": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+      "og:image:width": "512",
+      "og:image:height": "512",
+      "og:image:type": "image/png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "5 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-10T10:30:47+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+            "name": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "datePublished": "2026-12-07T09:24:59+00:00",
+            "dateModified": "2026-12-10T10:30:47+00:00",
+            "description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "width": 512,
+            "height": 512
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+      "description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+      "og_description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-10T10:30:47+00:00",
+      "og_image": [
+        {
+          "width": 512,
+          "height": 512,
+          "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+          "type": "image/png"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "5 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/",
+            "name": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage"
+            },
+            "image": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage"
+            },
+            "thumbnailUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "datePublished": "2026-12-07T09:24:59+00:00",
+            "dateModified": "2026-12-10T10:30:47+00:00",
+            "description": "Ready to order Indian food near me? . Enjoy classic curries, fresh naan, and veg options. Order online today!",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#primaryimage",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "contentUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+            "width": 512,
+            "height": 512
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/about-us/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About Us"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Blu Ginger Canberra"
+    },
+    {
+      "level": "h1",
+      "text": "Bluginer’s Journey Begins With Simple \n Dreams And Humble Beginnings"
+    },
+    {
+      "level": "h2",
+      "text": "An Authentic Indian Legacy Serving the ACT Since 2000 - Taste, Tradition & Fine Hospitality."
+    },
+    {
+      "level": "h2",
+      "text": "Our Heritage"
+    },
+    {
+      "level": "h2",
+      "text": "Bluginer’s Journey Begins With Simple Dreams And Humble Beginnings."
+    },
+    {
+      "level": "h3",
+      "text": "Master Culinary Heritage"
+    },
+    {
+      "level": "h3",
+      "text": "Fresh ACT Produce"
+    },
+    {
+      "level": "h2",
+      "text": "Tradition & Elegance"
+    },
+    {
+      "level": "h2",
+      "text": "A Taste Of Real Tradition And Elegance At BluGinger Restaurant"
+    },
+    {
+      "level": "h2",
+      "text": "2000"
+    },
+    {
+      "level": "h2",
+      "text": "Established Year"
+    },
+    {
+      "level": "h2",
+      "text": "28+"
+    },
+    {
+      "level": "h2",
+      "text": "Years Chef Experience"
+    },
+    {
+      "level": "h2",
+      "text": "100%"
+    },
+    {
+      "level": "h2",
+      "text": "Authentic Recipes"
+    },
+    {
+      "level": "h2",
+      "text": "4.8★"
+    },
+    {
+      "level": "h2",
+      "text": "Google Rating"
+    },
+    {
+      "level": "h2",
+      "text": "Tradition & Elegance"
+    },
+    {
+      "level": "h2",
+      "text": "What makes BluGinger Indian Cuisine Special?"
+    },
+    {
+      "level": "h2",
+      "text": "Takeaway At Home"
+    },
+    {
+      "level": "h2",
+      "text": "You Can Take Away That Is Packed With Love At BluGinger Indian Cuisine"
+    },
+    {
+      "level": "h2",
+      "text": "Got Questions?"
+    },
+    {
+      "level": "h2",
+      "text": "Frequently Asked Questions"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/",
+      "text": "Book a Table",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "resolvedUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/",
+      "text": "View Diverse Menu",
+      "category": "internal",
+      "target": null
+    },
+    {
+      "href": "https://blu-ginger-indian-restaurant.nextorder.com/",
+      "resolvedUrl": "https://blu-ginger-indian-restaurant.nextorder.com/",
+      "text": "Order Takeaway Online (10% OFF)",
+      "category": "external",
+      "target": null
+    }
+  ],
+  "images": [
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+      "alt": "",
+      "title": "",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png 512w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap-300x300.png 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap-150x150.png 150w",
+      "localPath": "media/2026/12/bibimbap.png"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen.png",
+      "alt": "",
+      "title": "",
+      "width": 512,
+      "height": 512,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen.png 512w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen-300x300.png 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen-150x150.png 150w",
+      "localPath": "media/2026/12/ramen.png"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/awadi-korma-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9324-1-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9362-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9324-scaled.webp"
+    },
+    {
+      "src": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-scaled.webp",
+      "alt": "",
+      "title": "",
+      "width": 2560,
+      "height": 1705,
+      "srcset": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-2048x1364.webp 2048w",
+      "localPath": "media/2026/12/IMG_9320-scaled.webp"
+    }
+  ],
+  "videos": [],
+  "mediaUrlsOnPage": [
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png",
+      "localPath": "media/2026/12/bibimbap.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen.png",
+      "localPath": "media/2026/12/ramen.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp",
+      "localPath": "media/2026/12/awadi-korma-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp",
+      "localPath": "media/2026/12/IMG_9324-1-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp",
+      "localPath": "media/2026/12/IMG_9362-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-scaled.webp",
+      "localPath": "media/2026/12/IMG_9324-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-scaled.webp",
+      "localPath": "media/2026/12/IMG_9320-scaled.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap-300x300.png",
+      "localPath": "media/2026/12/bibimbap-300x300.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap-150x150.png",
+      "localPath": "media/2026/12/bibimbap-150x150.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen-300x300.png",
+      "localPath": "media/2026/12/ramen-300x300.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen-150x150.png",
+      "localPath": "media/2026/12/ramen-150x150.png"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-300x200.webp",
+      "localPath": "media/2026/12/awadi-korma-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1024x682.webp",
+      "localPath": "media/2026/12/awadi-korma-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-768x511.webp",
+      "localPath": "media/2026/12/awadi-korma-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1536x1023.webp",
+      "localPath": "media/2026/12/awadi-korma-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-2048x1364.webp",
+      "localPath": "media/2026/12/awadi-korma-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-300x200.webp",
+      "localPath": "media/2026/12/IMG_9324-1-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9324-1-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-768x511.webp",
+      "localPath": "media/2026/12/IMG_9324-1-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9324-1-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9324-1-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-300x200.webp",
+      "localPath": "media/2026/12/IMG_9362-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9362-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-768x511.webp",
+      "localPath": "media/2026/12/IMG_9362-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9362-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9362-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-300x200.webp",
+      "localPath": "media/2026/12/IMG_9324-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9324-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-768x511.webp",
+      "localPath": "media/2026/12/IMG_9324-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9324-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9324-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-300x200.webp",
+      "localPath": "media/2026/12/IMG_9320-300x200.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1024x682.webp",
+      "localPath": "media/2026/12/IMG_9320-1024x682.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-768x511.webp",
+      "localPath": "media/2026/12/IMG_9320-768x511.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1536x1023.webp",
+      "localPath": "media/2026/12/IMG_9320-1536x1023.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-2048x1364.webp",
+      "localPath": "media/2026/12/IMG_9320-2048x1364.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/16638110730.webp",
+      "localPath": "media/2026/12/16638110730.webp"
+    }
+  ],
+  "iframes": [],
+  "forms": [],
+  "textLines": [
+    "## Blu Ginger Canberra",
+    "# Bluginer’s Journey Begins With Simple Dreams And Humble Beginnings",
+    "## An Authentic Indian Legacy Serving the ACT Since 2000 - Taste, Tradition & Fine Hospitality.",
+    "## Our Heritage",
+    "## Bluginer’s Journey Begins With Simple Dreams And Humble Beginnings.",
+    "We heartily welcome you to BluGinger, an Indian restaurant where you can get authentic Indian cuisine with a wide variety. You can enjoy our delicious food prepared by our experienced chefs, reflecting Indian tradition. Our primary aim is to offer Indian cuisine in Canberra, but what makes us different from others is the purity of the variety in our food. In the whole region, we are widely known as one of the best Indian food outlets, not just a local gem in the city.",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png)",
+    "### Master Culinary Heritage",
+    "28+ years of authentic tandoor & curry craft under Chef Hari Prasad Sharma.",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen.png)",
+    "### Fresh ACT Produce",
+    "Prime Australian meats & fresh regional vegetables paired with whole roasted spices.",
+    "[Book a Table](https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp)",
+    "## Tradition & Elegance",
+    "## A Taste Of Real Tradition And Elegance At BluGinger Restaurant",
+    "Look no further than BluGinger Restaurant for the finest Indian food and endless options; here, we proudly serve every kind of Indian food in our restaurant, prepared with balanced ingredients. If you are arranging an event, whether a small birthday party or a large gathering, our food will meet your guests’ requirements. To make any event unique and memorable, we offer traditional Indian cuisine along with Mughlai and Tandoori and other food from different regions of India, whether North or South Indian. You can feel warmth and uniqueness in every dish. The rich flavour and beautiful presentation of Indian food in Canberra offer something truly special. Modern Indian catering is refined and elegant, perfectly suited for sophisticated events, as Indian food creates an atmosphere of warmth and celebration.",
+    "## 2000",
+    "## Established Year",
+    "Over two decades of culinary passion and award-winning dining.",
+    "## 28+",
+    "## Years Chef Experience",
+    "Master Chef Hari Prasad Sharma across India, Japan & Australia.",
+    "## 100%",
+    "## Authentic Recipes",
+    "Traditional clay-tandoor cooking with balanced ingredients & halal meat.",
+    "## 4.8★",
+    "## Google Rating",
+    "Loved by Canberra locals, families, and interstate visitors alike.",
+    "## Tradition & Elegance",
+    "## What makes BluGinger Indian Cuisine Special?",
+    "Indian food reflects Indian tradition, its rich culture and values, and it requires caterers who can understand the cultural significance of the food and the practical demands of a large event. We take care of everything to provide authentic flavours and the ability to handle diverse dietary needs. Our restaurant is one of the most trusted because we provide you with a diverse menu in which all dishes are prepared with Indian Ingredients and spices to make your dining memorable, and this is the reason people love to choose us.",
+    "[View Diverse Menu](https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-scaled.webp)",
+    "## Takeaway At Home",
+    "## You Can Take Away That Is Packed With Love At BluGinger Indian Cuisine",
+    "We offer takeaway service that carries a similar level of care and attention for those who love to enjoy our food at home. We are also praised for our quick takeaway restaurant in Canberra service for being just as generous and delicious as in our restaurant. Moreover, each container provides an equal measure of comfort and rich Indian flavor, which is presented amazingly. To prepare food, our chefs use only fresh ingredients and our own house-blended spices, which helps to retain rich Indian Culture.",
+    "[Order Takeaway Online (10% OFF)](https://blu-ginger-indian-restaurant.nextorder.com/)",
+    "![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-scaled.webp)",
+    "## Got Questions?",
+    "## Frequently Asked Questions",
+    "Helpful information about dining, takeaway parking, halal meat, and seating at Blu Ginger Canberra.",
+    "Is there parking available when I pick up my order?",
+    "Yes, fifteen minutes of pickup parking is available for our customers in front of the restaurant, and we make sure to pack your order with love within fifteen minutes.",
+    "Is halal non-veg food provided by your restaurant?",
+    "Yes, all our non-veg food, including Mughlai dishes, is prepared using halal meat, and please feel free to ask our professional staff if you have any special dietary needs.",
+    "Do I need to make a reservation before visiting BluGinger Indian Cuisine?",
+    "We always welcome you when our tables are available, but it is recommended to book a table, especially on weekends.",
+    "Do your restaurants have indoor and outdoor seating available?",
+    "Yes, we provide a spacious hall with separate seating options as well as outdoor seating options, and our team will offer you the best accommodation."
+  ],
+  "markdownBody": "## Blu Ginger Canberra\n\n# Bluginer’s Journey Begins With Simple Dreams And Humble Beginnings\n\n## An Authentic Indian Legacy Serving the ACT Since 2000 - Taste, Tradition & Fine Hospitality.\n\n## Our Heritage\n\n## Bluginer’s Journey Begins With Simple Dreams And Humble Beginnings.\n\nWe heartily welcome you to BluGinger, an Indian restaurant where you can get authentic Indian cuisine with a wide variety. You can enjoy our delicious food prepared by our experienced chefs, reflecting Indian tradition. Our primary aim is to offer Indian cuisine in Canberra, but what makes us different from others is the purity of the variety in our food. In the whole region, we are widely known as one of the best Indian food outlets, not just a local gem in the city.\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png)\n\n### Master Culinary Heritage\n\n28+ years of authentic tandoor & curry craft under Chef Hari Prasad Sharma.\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen.png)\n\n### Fresh ACT Produce\n\nPrime Australian meats & fresh regional vegetables paired with whole roasted spices.\n\n[Book a Table](https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp)\n\n## Tradition & Elegance\n\n## A Taste Of Real Tradition And Elegance At BluGinger Restaurant\n\nLook no further than BluGinger Restaurant for the finest Indian food and endless options; here, we proudly serve every kind of Indian food in our restaurant, prepared with balanced ingredients. If you are arranging an event, whether a small birthday party or a large gathering, our food will meet your guests’ requirements. To make any event unique and memorable, we offer traditional Indian cuisine along with Mughlai and Tandoori and other food from different regions of India, whether North or South Indian. You can feel warmth and uniqueness in every dish. The rich flavour and beautiful presentation of Indian food in Canberra offer something truly special. Modern Indian catering is refined and elegant, perfectly suited for sophisticated events, as Indian food creates an atmosphere of warmth and celebration.\n\n## 2000\n\n## Established Year\n\nOver two decades of culinary passion and award-winning dining.\n\n## 28+\n\n## Years Chef Experience\n\nMaster Chef Hari Prasad Sharma across India, Japan & Australia.\n\n## 100%\n\n## Authentic Recipes\n\nTraditional clay-tandoor cooking with balanced ingredients & halal meat.\n\n## 4.8★\n\n## Google Rating\n\nLoved by Canberra locals, families, and interstate visitors alike.\n\n## Tradition & Elegance\n\n## What makes BluGinger Indian Cuisine Special?\n\nIndian food reflects Indian tradition, its rich culture and values, and it requires caterers who can understand the cultural significance of the food and the practical demands of a large event. We take care of everything to provide authentic flavours and the ability to handle diverse dietary needs. Our restaurant is one of the most trusted because we provide you with a diverse menu in which all dishes are prepared with Indian Ingredients and spices to make your dining memorable, and this is the reason people love to choose us.\n\n[View Diverse Menu](https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-scaled.webp)\n\n## Takeaway At Home\n\n## You Can Take Away That Is Packed With Love At BluGinger Indian Cuisine\n\nWe offer takeaway service that carries a similar level of care and attention for those who love to enjoy our food at home. We are also praised for our quick takeaway restaurant in Canberra service for being just as generous and delicious as in our restaurant. Moreover, each container provides an equal measure of comfort and rich Indian flavor, which is presented amazingly. To prepare food, our chefs use only fresh ingredients and our own house-blended spices, which helps to retain rich Indian Culture.\n\n[Order Takeaway Online (10% OFF)](https://blu-ginger-indian-restaurant.nextorder.com/)\n\n![image](https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-scaled.webp)\n\n## Got Questions?\n\n## Frequently Asked Questions\n\nHelpful information about dining, takeaway parking, halal meat, and seating at Blu Ginger Canberra.\n\nIs there parking available when I pick up my order?\n\nYes, fifteen minutes of pickup parking is available for our customers in front of the restaurant, and we make sure to pack your order with love within fifteen minutes.\n\nIs halal non-veg food provided by your restaurant?\n\nYes, all our non-veg food, including Mughlai dishes, is prepared using halal meat, and please feel free to ask our professional staff if you have any special dietary needs.\n\nDo I need to make a reservation before visiting BluGinger Indian Cuisine?\n\nWe always welcome you when our tables are available, but it is recommended to book a table, especially on weekends.\n\nDo your restaurants have indoor and outdoor seating available?\n\nYes, we provide a spacious hall with separate seating options as well as outdoor seating options, and our team will offer you the best accommodation.",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"51\" class=\"elementor elementor-51\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-edb36a0 e-flex e-con-boxed e-con e-parent\" data-id=\"edb36a0\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-cedfb1c elementor-widget elementor-widget-heading\" data-id=\"cedfb1c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Blu Ginger Canberra</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-812361d elementor-widget elementor-widget-heading\" data-id=\"812361d\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">Bluginer’s Journey Begins With Simple <br> Dreams And Humble Beginnings</h1>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-4cc8b6b elementor-widget elementor-widget-heading\" data-id=\"4cc8b6b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">An Authentic Indian Legacy Serving the ACT Since 2000 - <span style=\"color: #F6A704\">Taste, Tradition &amp; Fine Hospitality.</span></h2>\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-729b8e3 e-flex e-con-boxed e-con e-parent\" data-id=\"729b8e3\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-745f9f5 elementor-widget elementor-widget-heading\" data-id=\"745f9f5\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Our Heritage</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-18d4326 elementor-widget elementor-widget-heading\" data-id=\"18d4326\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Bluginer’s Journey Begins With Simple Dreams And Humble Beginnings.</h2>\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-5adbba6 e-flex e-con-boxed e-con e-parent\" data-id=\"5adbba6\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-4f012af e-con-full e-flex e-con e-child\" data-id=\"4f012af\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-543be54 elementor-widget elementor-widget-text-editor\" data-id=\"543be54\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>We heartily welcome you to BluGinger, an Indian restaurant where you can get authentic Indian cuisine with a wide variety. You can enjoy our delicious food prepared by our experienced chefs, reflecting Indian tradition. Our primary aim is to offer Indian cuisine in Canberra, but what makes us different from others is the purity of the variety in our food. In the whole region, we are widely known as one of the best Indian food outlets, not just a local gem in the city.</p>\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-b6a8c91 e-con-full e-flex e-con e-child\" data-id=\"b6a8c91\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-a33a5af elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-position-top elementor-widget elementor-widget-image-box\" data-id=\"a33a5af\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image-box.default\">\n\t\t\t\t\t<div class=\"elementor-image-box-wrapper\"><figure class=\"elementor-image-box-img\"><img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-68\" height=\"512\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png\" width=\"512\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap.png 512w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap-300x300.png 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/bibimbap-150x150.png 150w\" sizes=\"(max-width: 512px) 100vw, 512px\" /></figure><div class=\"elementor-image-box-content\"><h3 class=\"elementor-image-box-title\">Master Culinary Heritage</h3><p class=\"elementor-image-box-description\">28+ years of authentic tandoor &amp; curry craft under Chef Hari Prasad Sharma.</p></div></div>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-d255531 elementor-position-top elementor-widget elementor-widget-image-box\" data-id=\"d255531\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image-box.default\">\n\t\t\t\t\t<div class=\"elementor-image-box-wrapper\"><figure class=\"elementor-image-box-img\"><img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-69\" height=\"512\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen.png\" width=\"512\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen.png 512w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen-300x300.png 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/ramen-150x150.png 150w\" sizes=\"(max-width: 512px) 100vw, 512px\" /></figure><div class=\"elementor-image-box-content\"><h3 class=\"elementor-image-box-title\">Fresh ACT Produce</h3><p class=\"elementor-image-box-description\">Prime Australian meats &amp; fresh regional vegetables paired with whole roasted spices.</p></div></div>\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-ccafeab e-con-full e-flex e-con e-child\" data-id=\"ccafeab\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-f380309 e-con-full e-flex e-con e-child\" data-id=\"f380309\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-d9ca71b elementor-align-left elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-button\" data-id=\"d9ca71b\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/contact-us/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">Book a Table</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-c3cb9cf e-con-full e-flex e-con e-child\" data-id=\"c3cb9cf\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-6727b10 e-con-full e-flex e-con e-child\" data-id=\"6727b10\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-4049b68 image-effect elementor-widget elementor-widget-image\" data-id=\"4049b68\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-296\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/awadi-korma-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-ac2daa2 e-con-full elementor-hidden-mobile e-flex e-con e-child\" data-id=\"ac2daa2\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-f19850e elementor-widget__width-initial elementor-widget-mobile__width-initial image-effect elementor-widget elementor-widget-image\" data-id=\"f19850e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-310\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-4c71e35 elementor-widget__width-initial elementor-widget-mobile__width-initial image-effect elementor-widget elementor-widget-image\" data-id=\"4c71e35\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-311\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9362-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-b4c7f20 e-flex e-con-boxed e-con e-parent\" data-id=\"b4c7f20\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-055407a elementor-widget elementor-widget-heading\" data-id=\"055407a\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Tradition &amp; Elegance</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-49c679e elementor-widget elementor-widget-heading\" data-id=\"49c679e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">A Taste Of Real Tradition And Elegance At BluGinger Restaurant</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-266ada8 elementor-widget elementor-widget-text-editor\" data-id=\"266ada8\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Look no further than BluGinger Restaurant for the finest Indian food and endless options; here, we proudly serve every kind of Indian food in our restaurant, prepared with balanced ingredients. If you are arranging an event, whether a small birthday party or a large gathering, our food will meet your guests&#8217; requirements. To make any event unique and memorable, we offer traditional Indian cuisine along with Mughlai and Tandoori and other food from different regions of India, whether North or South Indian. You can feel warmth and uniqueness in every dish. The rich flavour and beautiful presentation of Indian food in Canberra offer something truly special. Modern Indian catering is refined and elegant, perfectly suited for sophisticated events, as Indian food creates an atmosphere of warmth and celebration.</p>\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-32f9dc3 e-con-full e-flex e-con e-child\" data-id=\"32f9dc3\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-f8e6257 e-grid e-con-full e-con e-child\" data-id=\"f8e6257\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-22554de e-con-full e-transform e-flex e-con e-child\" data-id=\"22554de\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-6,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-92b997f elementor-widget elementor-widget-heading\" data-id=\"92b997f\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">2000</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-02e9822 elementor-widget elementor-widget-heading\" data-id=\"02e9822\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Established Year</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-ae37710 elementor-widget elementor-widget-text-editor\" data-id=\"ae37710\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Over two decades of culinary passion and award-winning dining.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-d3bc70e e-con-full e-transform e-flex e-con e-child\" data-id=\"d3bc70e\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-6,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-987a7f6 elementor-widget elementor-widget-heading\" data-id=\"987a7f6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">28+</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-3c67c3c elementor-widget elementor-widget-heading\" data-id=\"3c67c3c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Years Chef Experience</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-6dfeecb elementor-widget elementor-widget-text-editor\" data-id=\"6dfeecb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Master Chef Hari Prasad Sharma across India, Japan &amp; Australia.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-1262769 e-con-full e-transform e-flex e-con e-child\" data-id=\"1262769\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-6,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-6d4b4e7 elementor-widget elementor-widget-heading\" data-id=\"6d4b4e7\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">100%</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-effe2bb elementor-widget elementor-widget-heading\" data-id=\"effe2bb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Authentic Recipes</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-45186cb elementor-widget elementor-widget-text-editor\" data-id=\"45186cb\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Traditional clay-tandoor cooking with balanced ingredients &amp; halal meat.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-8f9208c e-con-full e-transform e-flex e-con e-child\" data-id=\"8f9208c\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;,&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-6,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}\">\n\t\t\t\t<div class=\"elementor-element elementor-element-edc4108 elementor-widget elementor-widget-heading\" data-id=\"edc4108\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">4.8★</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-3fe0c73 elementor-widget elementor-widget-heading\" data-id=\"3fe0c73\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Google Rating</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-8be7495 elementor-widget elementor-widget-text-editor\" data-id=\"8be7495\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Loved by Canberra locals, families, and interstate visitors alike.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-8e354fa e-flex e-con-boxed e-con e-parent\" data-id=\"8e354fa\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-9aff4eb e-con-full e-flex e-con e-child\" data-id=\"9aff4eb\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-3f90e57 elementor-widget elementor-widget-heading\" data-id=\"3f90e57\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Tradition &amp; Elegance</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-1d3709a elementor-widget elementor-widget-heading\" data-id=\"1d3709a\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">What makes BluGinger Indian Cuisine Special?</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-7e3d4ef elementor-widget elementor-widget-text-editor\" data-id=\"7e3d4ef\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Indian food reflects Indian tradition, its rich culture and values, and it requires caterers who can understand the cultural significance of the food and the practical demands of a large event. We take care of everything to provide authentic flavours and the ability to handle diverse dietary needs. Our restaurant is one of the most trusted because we provide you with a diverse menu in which all dishes are prepared with Indian Ingredients and spices to make your dining memorable, and this is the reason people love to choose us.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-d6741b8 elementor-align-left elementor-widget__width-initial elementor-widget elementor-widget-button\" data-id=\"d6741b8\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://durable-springgreen-hummingbird-38.hostingersite.com/our-menu/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\">View Diverse Menu</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-65df6a2 e-con-full e-flex e-con e-child\" data-id=\"65df6a2\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-847d53e elementor-widget elementor-widget-image\" data-id=\"847d53e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-81\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9324-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-4813f32 e-flex e-con-boxed e-con e-parent\" data-id=\"4813f32\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-9985235 e-con-full e-flex e-con e-child\" data-id=\"9985235\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-e93b998 elementor-widget elementor-widget-heading\" data-id=\"e93b998\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Takeaway At Home</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-e4d68a0 elementor-widget elementor-widget-heading\" data-id=\"e4d68a0\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">You Can Take Away That Is Packed With Love At BluGinger Indian Cuisine</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-bde7ecf elementor-widget elementor-widget-text-editor\" data-id=\"bde7ecf\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>We offer takeaway service that carries a similar level of care and attention for those who love to enjoy our food at home. We are also praised for our quick takeaway restaurant in Canberra service for being just as generous and delicious as in our restaurant. Moreover, each container provides an equal measure of comfort and rich Indian flavor, which is presented amazingly. To prepare food, our chefs use only fresh ingredients and our own house-blended spices, which helps to retain rich Indian Culture.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-eda01b7 elementor-align-left elementor-widget__width-initial elementor-widget elementor-widget-button\" data-id=\"eda01b7\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"button.default\">\n\t\t\t\t\t\t\t\t\t\t<a class=\"elementor-button elementor-button-link elementor-size-sm\" href=\"https://blu-ginger-indian-restaurant.nextorder.com/\">\n\t\t\t\t\t\t<span class=\"elementor-button-content-wrapper\">\n\t\t\t\t\t\t\t\t\t<span class=\"elementor-button-text\"> Order Takeaway Online (10% OFF)</span>\n\t\t\t\t\t</span>\n\t\t\t\t\t</a>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-d8693a1 e-con-full e-flex e-con e-child\" data-id=\"d8693a1\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-911664d elementor-widget elementor-widget-image\" data-id=\"911664d\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"image.default\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-82\" height=\"1705\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-scaled.webp\" srcset=\"https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-scaled.webp 2560w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-300x200.webp 300w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1024x682.webp 1024w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-768x511.webp 768w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-1536x1023.webp 1536w, https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/IMG_9320-2048x1364.webp 2048w\" width=\"2560\">\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-38ba9b5 e-flex e-con-boxed e-con e-parent\" data-id=\"38ba9b5\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-b7c4fcc elementor-widget elementor-widget-heading\" data-id=\"b7c4fcc\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Got Questions?</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-0eb1913 elementor-widget elementor-widget-heading\" data-id=\"0eb1913\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Frequently Asked Questions</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-79d529e elementor-widget elementor-widget-text-editor\" data-id=\"79d529e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<section class=\"faq-section section-kt\">\n<div class=\"auto-container\">\n<div class=\"title-box centered mb-5\">\n<div>Helpful information about dining, takeaway parking, halal meat, and seating at Blu Ginger Canberra.</div></div>\n</div>\n</section>\n<section>\n<div class=\"auto-container text-center\">&nbsp;</div>\n</section>\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-f68992a e-con-full e-flex e-con e-child\" data-id=\"f68992a\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-db0c031 elementor-widget elementor-widget-n-accordion\" data-id=\"db0c031\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;default_state&quot;:&quot;all_collapsed&quot;,&quot;max_items_expended&quot;:&quot;one&quot;,&quot;n_accordion_animation_duration&quot;:{&quot;unit&quot;:&quot;ms&quot;,&quot;size&quot;:400,&quot;sizes&quot;:[]}}\" data-widget_type=\"nested-accordion.default\">\n\t\t\t\t\t\t\t<div class=\"e-n-accordion\" aria-label=\"Accordion. Open links with Enter or Space, close with Escape, and navigate with Arrow Keys\">\n\t\t\t\t\t\t<details id=\"e-n-accordion-item-2290\" class=\"e-n-accordion-item\" >\n\t\t\t\t<summary class=\"e-n-accordion-item-title\" data-accordion-index=\"1\" tabindex=\"0\" aria-expanded=\"false\" aria-controls=\"e-n-accordion-item-2290\" >\n\t\t\t\t\t<span class='e-n-accordion-item-title-header'><div class=\"e-n-accordion-item-title-text\">  Is there parking available when I pick up my order? </div></span>\n\t\t\t\t\t\t\t<span class='e-n-accordion-item-title-icon'>\n\t\t\t<span class='e-opened' ><svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t<span class='e-closed'><svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t</span>\n\n\t\t\t\t\t\t</summary>\n\t\t\t\t<div role=\"region\" aria-labelledby=\"e-n-accordion-item-2290\" class=\"elementor-element elementor-element-bd2a3e4 e-con-full e-flex e-con e-child\" data-id=\"bd2a3e4\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-e8d85e6 elementor-widget elementor-widget-text-editor\" data-id=\"e8d85e6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<section class=\"faq-section section-kt\"><div class=\"auto-container\"><div class=\"title-box centered mb-5\">Yes, fifteen minutes of pickup parking is available for our customers in front of the restaurant, and we make sure to pack your order with love within fifteen minutes.</div></div></section><section><div class=\"auto-container text-center\"> </div></section>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</details>\n\t\t\t\t\t\t<details id=\"e-n-accordion-item-2291\" class=\"e-n-accordion-item\" >\n\t\t\t\t<summary class=\"e-n-accordion-item-title\" data-accordion-index=\"2\" tabindex=\"-1\" aria-expanded=\"false\" aria-controls=\"e-n-accordion-item-2291\" >\n\t\t\t\t\t<span class='e-n-accordion-item-title-header'><div class=\"e-n-accordion-item-title-text\">  Is halal non-veg food provided by your restaurant? </div></span>\n\t\t\t\t\t\t\t<span class='e-n-accordion-item-title-icon'>\n\t\t\t<span class='e-opened' ><svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t<span class='e-closed'><svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t</span>\n\n\t\t\t\t\t\t</summary>\n\t\t\t\t<div role=\"region\" aria-labelledby=\"e-n-accordion-item-2291\" class=\"elementor-element elementor-element-31d71bb e-con-full e-flex e-con e-child\" data-id=\"31d71bb\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-d45952c elementor-widget elementor-widget-text-editor\" data-id=\"d45952c\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<section class=\"faq-section section-kt\"><div class=\"auto-container\"><div class=\"title-box centered mb-5\">Yes, all our non-veg food, including Mughlai dishes, is prepared using halal meat, and please feel free to ask our professional staff if you have any special dietary needs.</div></div></section>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</details>\n\t\t\t\t\t\t<details id=\"e-n-accordion-item-2292\" class=\"e-n-accordion-item\" >\n\t\t\t\t<summary class=\"e-n-accordion-item-title\" data-accordion-index=\"3\" tabindex=\"-1\" aria-expanded=\"false\" aria-controls=\"e-n-accordion-item-2292\" >\n\t\t\t\t\t<span class='e-n-accordion-item-title-header'><div class=\"e-n-accordion-item-title-text\">  Do I need to make a reservation before visiting BluGinger Indian Cuisine? </div></span>\n\t\t\t\t\t\t\t<span class='e-n-accordion-item-title-icon'>\n\t\t\t<span class='e-opened' ><svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t<span class='e-closed'><svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t</span>\n\n\t\t\t\t\t\t</summary>\n\t\t\t\t<div role=\"region\" aria-labelledby=\"e-n-accordion-item-2292\" class=\"elementor-element elementor-element-dcff2de e-con-full e-flex e-con e-child\" data-id=\"dcff2de\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-10a9331 elementor-widget elementor-widget-text-editor\" data-id=\"10a9331\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<section class=\"faq-section section-kt\"><div class=\"auto-container\"><div class=\"title-box centered mb-5\">We always welcome you when our tables are available, but it is recommended to book a table, especially on weekends.</div></div></section>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</details>\n\t\t\t\t\t\t<details id=\"e-n-accordion-item-2293\" class=\"e-n-accordion-item\" >\n\t\t\t\t<summary class=\"e-n-accordion-item-title\" data-accordion-index=\"4\" tabindex=\"-1\" aria-expanded=\"false\" aria-controls=\"e-n-accordion-item-2293\" >\n\t\t\t\t\t<span class='e-n-accordion-item-title-header'><div class=\"e-n-accordion-item-title-text\">  Do your restaurants have indoor and outdoor seating available? </div></span>\n\t\t\t\t\t\t\t<span class='e-n-accordion-item-title-icon'>\n\t\t\t<span class='e-opened' ><svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-minus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t\t<span class='e-closed'><svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-plus\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z\"></path></svg></span>\n\t\t</span>\n\n\t\t\t\t\t\t</summary>\n\t\t\t\t<div role=\"region\" aria-labelledby=\"e-n-accordion-item-2293\" class=\"elementor-element elementor-element-5f9d9f5 e-con-full e-flex e-con e-child\" data-id=\"5f9d9f5\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-67873cc elementor-widget elementor-widget-text-editor\" data-id=\"67873cc\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<section class=\"faq-section section-kt\"><div class=\"auto-container\"><div class=\"title-box centered mb-5\">Yes, we provide a spacious hall with separate seating options as well as outdoor seating options, and our team will offer you the best accommodation.</div></div></section>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</details>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div> <!-- ast-container -->\n\t</div>"
+}

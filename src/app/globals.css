@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --font-dm-sans: "DM Sans", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+  --font-roboto-slab: "Roboto Slab", serif;
+  --bg-canvas: #000000;
+  --bg-surface: #111111;
+  --bg-elevated: #181818;
+  --brand-gold: #f6a704;
+  --brand-gold-light: #ffd36b;
+  --brand-crimson: #c43a31;
+  --text-primary: #ffffff;
+  --text-secondary: #dddada;
+  --text-muted: #b4b4b4;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: var(--font-dm-sans), var(--font-roboto), sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes smoothImageZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+
+.animate-smooth-zoom {
+  animation: smoothImageZoom 8s ease-in-out infinite alternate;
+}
+
+/* CKEditor 5 Light Theme Sizing for Admin Panel */
+.ck-light-wrapper .ck.ck-editor__main > .ck-editor__editable {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+  min-height: 240px;
+  max-height: 360px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.ck-light-wrapper .ck.ck-toolbar {
+  background: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+}

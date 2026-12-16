@@ -1,0 +1,283 @@
+{
+  "exportedAt": "2026-12-16T06:55:37.763Z",
+  "sourceOrigin": "https://durable-springgreen-hummingbird-38.hostingersite.com",
+  "siteName": "Best Indian Restaurant in Canberra | Blu Ginger Indian Restaurant",
+  "wpInfo": {
+    "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "timezone": "",
+    "namespaces": [
+      "oembed/1.0",
+      "yoast/v1",
+      "elementor-mcp-composer/v1.0.22",
+      "elementor-one/v1",
+      "elementor/v1",
+      "elementor-pro/v1",
+      "wp-mail-smtp/setup-wizard/v1",
+      "astra/v1",
+      "elementor/v1/documents",
+      "elementor-ai/v1",
+      "nps-survey/v1",
+      "mcp",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ]
+  },
+  "counts": {
+    "pages": 13,
+    "wpPages": 13,
+    "wpPosts": 0,
+    "wpMedia": 48,
+    "totalMediaAssets": 140,
+    "downloadedMediaAssets": 139,
+    "failedMediaAssets": 1
+  },
+  "redirects": [
+    {
+      "from": "/home",
+      "to": "/",
+      "fromUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/home/",
+      "toUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+    }
+  ],
+  "routes": [
+    {
+      "route": "/",
+      "slug": "home",
+      "wpId": 5,
+      "title": "Home",
+      "seoTitle": "Best Indian Restaurant in Canberra | Blu Ginger Indian Restaurant",
+      "hasDescription": true,
+      "imagesCount": 4,
+      "videosCount": 1,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/home/page.json",
+        "markdown": "pages/home/content.md",
+        "rawHtml": "raw-html/home.html"
+      }
+    },
+    {
+      "route": "/gifts-cards",
+      "slug": "gifts-cards",
+      "wpId": 56,
+      "title": "Gifts Cards",
+      "seoTitle": "Gifts Cards - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 0,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/gifts-cards/page.json",
+        "markdown": "pages/gifts-cards/content.md",
+        "rawHtml": "raw-html/gifts-cards.html"
+      }
+    },
+    {
+      "route": "/demo",
+      "slug": "demo",
+      "wpId": 551,
+      "title": "demo",
+      "seoTitle": "demo - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 0,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/demo/page.json",
+        "markdown": "pages/demo/content.md",
+        "rawHtml": "raw-html/demo.html"
+      }
+    },
+    {
+      "route": "/gallery",
+      "slug": "gallery",
+      "wpId": 653,
+      "title": "Gallery",
+      "seoTitle": "Gallery - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 11,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/gallery/page.json",
+        "markdown": "pages/gallery/content.md",
+        "rawHtml": "raw-html/gallery.html"
+      }
+    },
+    {
+      "route": "/sister-concerns",
+      "slug": "sister-concerns",
+      "wpId": 662,
+      "title": "Sister Concerns",
+      "seoTitle": "Sister Concerns - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 1,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/sister-concerns/page.json",
+        "markdown": "pages/sister-concerns/content.md",
+        "rawHtml": "raw-html/sister-concerns.html"
+      }
+    },
+    {
+      "route": "/about-us",
+      "slug": "about-us",
+      "wpId": 51,
+      "title": "About Us",
+      "seoTitle": "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+      "hasDescription": true,
+      "imagesCount": 7,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/about-us/page.json",
+        "markdown": "pages/about-us/content.md",
+        "rawHtml": "raw-html/about-us.html"
+      }
+    },
+    {
+      "route": "/contact-us",
+      "slug": "contact-us",
+      "wpId": 58,
+      "title": "Contact Us",
+      "seoTitle": "Contact Us | Blu Ginger Indian Restaurant",
+      "hasDescription": true,
+      "imagesCount": 2,
+      "videosCount": 0,
+      "formsCount": 1,
+      "iframesCount": 1,
+      "files": {
+        "json": "pages/contact-us/page.json",
+        "markdown": "pages/contact-us/content.md",
+        "rawHtml": "raw-html/contact-us.html"
+      }
+    },
+    {
+      "route": "/desserts-coffee",
+      "slug": "desserts-coffee",
+      "wpId": 533,
+      "title": "Desserts & Coffee",
+      "seoTitle": "Desserts & Coffee - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 0,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/desserts-coffee/page.json",
+        "markdown": "pages/desserts-coffee/content.md",
+        "rawHtml": "raw-html/desserts-coffee.html"
+      }
+    },
+    {
+      "route": "/our-menu",
+      "slug": "our-menu",
+      "wpId": 54,
+      "title": "Our Menu",
+      "seoTitle": "Indian Restaurant in Canberra CBD | Dine-In & Takeaway | Blu Ginger Indian Restaurant",
+      "hasDescription": true,
+      "imagesCount": 4,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/our-menu/page.json",
+        "markdown": "pages/our-menu/content.md",
+        "rawHtml": "raw-html/our-menu.html"
+      }
+    },
+    {
+      "route": "/wine-cocktails-drinks",
+      "slug": "wine-cocktails-drinks",
+      "wpId": 521,
+      "title": "Wine, Cocktails & Drinks",
+      "seoTitle": "Wine, Cocktails & Drinks - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 0,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/wine-cocktails-drinks/page.json",
+        "markdown": "pages/wine-cocktails-drinks/content.md",
+        "rawHtml": "raw-html/wine-cocktails-drinks.html"
+      }
+    },
+    {
+      "route": "/banquet-menu",
+      "slug": "banquet-menu",
+      "wpId": 796,
+      "title": "Banquet Menu",
+      "seoTitle": "Banquet Menu - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 1,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/banquet-menu/page.json",
+        "markdown": "pages/banquet-menu/content.md",
+        "rawHtml": "raw-html/banquet-menu.html"
+      }
+    },
+    {
+      "route": "/lunch-specials",
+      "slug": "lunch-specials",
+      "wpId": 512,
+      "title": "Lunch Specials",
+      "seoTitle": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 0,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/lunch-specials/page.json",
+        "markdown": "pages/lunch-specials/content.md",
+        "rawHtml": "raw-html/lunch-specials.html"
+      }
+    },
+    {
+      "route": "/dinner-a-la-carte",
+      "slug": "dinner-a-la-carte",
+      "wpId": 495,
+      "title": "Dinner À La Carte",
+      "seoTitle": "Dinner À La Carte - durable-springgreen-hummingbird-38.hostingersite.com",
+      "hasDescription": false,
+      "imagesCount": 2,
+      "videosCount": 0,
+      "formsCount": 0,
+      "iframesCount": 0,
+      "files": {
+        "json": "pages/dinner-a-la-carte/page.json",
+        "markdown": "pages/dinner-a-la-carte/content.md",
+        "rawHtml": "raw-html/dinner-a-la-carte.html"
+      }
+    }
+  ],
+  "global": {
+    "headerFooterJson": "global/header-footer.json",
+    "headerHtml": "global/header.html",
+    "footerHtml": "global/footer.html",
+    "stylesAndFonts": "global/styles-and-fonts.json"
+  },
+  "seo": {
+    "allJson": "seo/seo-all.json",
+    "summaryMd": "seo/seo-summary.md",
+    "robotsTxt": "seo/robots.txt",
+    "sitemapXml": "seo/sitemap.xml"
+  },
+  "media": {
+    "manifest": "media/media-manifest.json"
+  }
+}

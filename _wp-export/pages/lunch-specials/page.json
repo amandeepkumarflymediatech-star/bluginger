@@ -1,0 +1,277 @@
+{
+  "route": "/lunch-specials",
+  "slug": "lunch-specials",
+  "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+  "wpId": 512,
+  "wpType": "page",
+  "wpStatus": "publish",
+  "publishedAt": "2026-12-10T07:44:48",
+  "modifiedAt": "2026-12-15T11:56:30",
+  "wpTitle": "Lunch Specials",
+  "seo": {
+    "title": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+    "description": "",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "keywords": "",
+    "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+    "icons": [],
+    "openGraph": {
+      "og:locale": "en_US",
+      "og:type": "article",
+      "og:title": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og:description": "Our Menu Lunch Specials SIGNATURE RICE BOWLS Rajma Chawal $19.90 Homestyle red kidney bean curry served over fragrant saffron rice, […]",
+      "og:url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+      "og:site_name": "durable-springgreen-hummingbird-38.hostingersite.com"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:label1": "Est. reading time",
+      "twitter:data1": "2 minutes"
+    },
+    "article": {
+      "article:modified_time": "2026-12-15T11:56:30+00:00"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+            "name": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:44:48+00:00",
+            "dateModified": "2026-12-15T11:56:30+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Lunch Specials"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "yoastHeadJson": {
+      "title": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+      "og_locale": "en_US",
+      "og_type": "article",
+      "og_title": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+      "og_description": "Our Menu Lunch Specials SIGNATURE RICE BOWLS Rajma Chawal $19.90 Homestyle red kidney bean curry served over fragrant saffron rice, [&hellip;]",
+      "og_url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+      "og_site_name": "durable-springgreen-hummingbird-38.hostingersite.com",
+      "article_modified_time": "2026-12-15T11:56:30+00:00",
+      "twitter_card": "summary_large_image",
+      "twitter_misc": {
+        "Est. reading time": "2 minutes"
+      },
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/",
+            "name": "Lunch Specials - durable-springgreen-hummingbird-38.hostingersite.com",
+            "isPartOf": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website"
+            },
+            "datePublished": "2026-12-10T07:44:48+00:00",
+            "dateModified": "2026-12-15T11:56:30+00:00",
+            "breadcrumb": {
+              "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/lunch-specials/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://durable-springgreen-hummingbird-38.hostingersite.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Lunch Specials"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://durable-springgreen-hummingbird-38.hostingersite.com/#website",
+            "url": "https://durable-springgreen-hummingbird-38.hostingersite.com/",
+            "name": "durable-springgreen-hummingbird-38.hostingersite.com",
+            "description": "",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://durable-springgreen-hummingbird-38.hostingersite.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    }
+  },
+  "headings": [
+    {
+      "level": "h2",
+      "text": "Our Menu"
+    },
+    {
+      "level": "h1",
+      "text": "Lunch Specials"
+    },
+    {
+      "level": "h2",
+      "text": "SIGNATURE RICE BOWLS"
+    },
+    {
+      "level": "h2",
+      "text": "VALUE MEALS"
+    },
+    {
+      "level": "h2",
+      "text": "CHOICE OF ONE MAIN"
+    },
+    {
+      "level": "h2",
+      "text": "ACCOMPANIMENTS"
+    }
+  ],
+  "links": [],
+  "images": [],
+  "videos": [],
+  "mediaUrlsOnPage": [
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/16638110730.webp",
+      "localPath": "media/2026/12/16638110730.webp"
+    },
+    {
+      "originalUrl": "https://durable-springgreen-hummingbird-38.hostingersite.com/wp-content/uploads/2026/12/modern-diwali-party-with-hightech-lighting-wallpaper_1270829-80137.jpg",
+      "localPath": "media/2026/12/modern-diwali-party-with-hightech-lighting-wallpaper_1270829-80137.jpg"
+    }
+  ],
+  "iframes": [],
+  "forms": [],
+  "textLines": [
+    "## Our Menu",
+    "# Lunch Specials",
+    "## SIGNATURE RICE BOWLS",
+    "- Rajma Chawal $19.90 Homestyle red kidney bean curry served over fragrant saffron rice, with crisp garden salad and mint sauce.",
+    "- Punjabi Chole Chawal $19.90 Chickpeas simmered in aromatic Punjabi spices, served with saffron rice, fresh salad and mint sauce",
+    "- Grilled Chicken Tikka Bowl $19.90 Tender tandoor-grilled chicken tikka over saffron rice, finished with our signature curry sauce, crisp salad and mint sauce.",
+    "- Indo-Chinese Chilli Bowl $19.90 Wok-tossed chicken or paneer with capsicum, onions and tangy chilli-garlic sauce, served with saffron rice and crisp salad",
+    "## VALUE MEALS",
+    "- Naan Meal $21.90 Choose one curry, served with two naans: Butter Chicken, Lamb Rogan Josh, Beef Vindaloo, Vegetable Korma or Dal Makhani.",
+    "- Amritsari Aloo Kulcha $21.90 Tandoor-baked kulcha filled with spiced potato, served with Punjabi chole, raita and pickle.",
+    "- Tandoori Platter Meal $21.90 Chicken tikka, Amritsari fish and lamb seekh kebab with raita and garlic naan.",
+    "- Chicken Tikka Meal $21.90 Three pieces of chicken tikka with mint yoghurt sauce and garlic naan.",
+    "- EXPRESS LUNCH $21.90",
+    "## CHOICE OF ONE MAIN",
+    "Butter Chicken, Lamb Rogan Josh, Dal Makhani, Veg Korma, Aloo Matar Paneer or Seafood Curry (+$5 per person)",
+    "## ACCOMPANIMENTS",
+    "Saffron basmati rice, plain or garlic naan, and papadum.",
+    "- THE GREAT INDIAN THALI $29.90",
+    "Salad",
+    "Garden salad",
+    "Starter",
+    "Chef's choice of 2 entrées",
+    "Dal",
+    "Dal tadka",
+    "Bread",
+    "Tandoori roti or butter naan",
+    "Rice",
+    "Green peas pulao",
+    "Dessert",
+    "Gulab jamun",
+    "Condiments",
+    "Boondi raita, mixed pickle and papadums",
+    "Choice of One Main",
+    "Paneer Butter Masala",
+    "Palak Paneer",
+    "Smoked Butter Chicken",
+    "Awadhi Chicken Korma",
+    "Rogan Josh",
+    "Beef Vindaloo"
+  ],
+  "markdownBody": "## Our Menu\n\n# Lunch Specials\n\n## SIGNATURE RICE BOWLS\n\n- Rajma Chawal $19.90 Homestyle red kidney bean curry served over fragrant saffron rice, with crisp garden salad and mint sauce.\n- Punjabi Chole Chawal $19.90 Chickpeas simmered in aromatic Punjabi spices, served with saffron rice, fresh salad and mint sauce\n- Grilled Chicken Tikka Bowl $19.90 Tender tandoor-grilled chicken tikka over saffron rice, finished with our signature curry sauce, crisp salad and mint sauce.\n- Indo-Chinese Chilli Bowl $19.90 Wok-tossed chicken or paneer with capsicum, onions and tangy chilli-garlic sauce, served with saffron rice and crisp salad\n\n## VALUE MEALS\n\n- Naan Meal $21.90 Choose one curry, served with two naans: Butter Chicken, Lamb Rogan Josh, Beef Vindaloo, Vegetable Korma or Dal Makhani.\n- Amritsari Aloo Kulcha $21.90 Tandoor-baked kulcha filled with spiced potato, served with Punjabi chole, raita and pickle.\n- Tandoori Platter Meal $21.90 Chicken tikka, Amritsari fish and lamb seekh kebab with raita and garlic naan.\n- Chicken Tikka Meal $21.90 Three pieces of chicken tikka with mint yoghurt sauce and garlic naan.\n\n- EXPRESS LUNCH $21.90\n\n## CHOICE OF ONE MAIN\n\nButter Chicken, Lamb Rogan Josh, Dal Makhani, Veg Korma, Aloo Matar Paneer or Seafood Curry (+$5 per person)\n\n## ACCOMPANIMENTS\n\nSaffron basmati rice, plain or garlic naan, and papadum.\n\n- THE GREAT INDIAN THALI $29.90\n\nSalad\n\nGarden salad\n\nStarter\n\nChef's choice of 2 entrées\n\nDal\n\nDal tadka\n\nBread\n\nTandoori roti or butter naan\n\nRice\n\nGreen peas pulao\n\nDessert\n\nGulab jamun\n\nCondiments\n\nBoondi raita, mixed pickle and papadums\n\nChoice of One Main\n\nPaneer Butter Masala\n\nPalak Paneer\n\nSmoked Butter Chicken\n\nAwadhi Chicken Korma\n\nRogan Josh\n\nBeef Vindaloo",
+  "mainHtml": "<div id=\"content\" class=\"site-content\">\n\t\t<div class=\"ast-container\">\n\t\t\t\t<div data-elementor-type=\"wp-page\" data-elementor-id=\"512\" class=\"elementor elementor-512\" data-elementor-post-type=\"page\">\n\t\t\t\t<div class=\"elementor-element elementor-element-be3324f e-flex e-con-boxed e-con e-parent\" data-id=\"be3324f\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t\t\t<div class=\"elementor-element elementor-element-c8d71e7 elementor-widget elementor-widget-heading\" data-id=\"c8d71e7\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">Our Menu</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-7d30108 elementor-widget elementor-widget-heading\" data-id=\"7d30108\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h1 class=\"elementor-heading-title elementor-size-default\">Lunch Specials</h1>\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-bf22589 e-flex e-con-boxed e-con e-parent\" data-id=\"bf22589\" data-element_type=\"container\" data-e-type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n\t\t\t\t\t<div class=\"e-con-inner\">\n\t\t<div class=\"elementor-element elementor-element-7308e67 e-con-full e-flex e-con e-child\" data-id=\"7308e67\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-af5a158 e-con-full e-flex e-con e-child\" data-id=\"af5a158\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-81675c6 e-con-full e-flex e-con e-child\" data-id=\"81675c6\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-07f2791 elementor-widget__width-initial elementor-widget elementor-widget-heading\" data-id=\"07f2791\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">SIGNATURE RICE BOWLS</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-2208477 elementor-widget elementor-widget-price-list\" data-id=\"2208477\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tRajma Chawal\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$19.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tHomestyle red kidney bean curry served over fragrant saffron rice, with crisp\ngarden salad and mint sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tPunjabi Chole Chawal\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$19.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChickpeas simmered in aromatic Punjabi spices, served with saffron rice, fresh\nsalad and mint sauce\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tGrilled Chicken Tikka Bowl\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$19.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tTender tandoor-grilled chicken tikka over saffron rice, finished with our\nsignature curry sauce, crisp salad and mint sauce.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tIndo-Chinese Chilli Bowl\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$19.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tWok-tossed chicken or paneer with capsicum, onions and tangy chilli-garlic\nsauce, served with saffron rice and crisp salad\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-c773c78 e-con-full e-flex e-con e-child\" data-id=\"c773c78\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-fc8a830 e-con-full e-flex e-con e-child\" data-id=\"fc8a830\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-7558df2 elementor-widget__width-initial elementor-widget elementor-widget-heading\" data-id=\"7558df2\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">VALUE MEALS </h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-00b0099 elementor-widget elementor-widget-price-list\" data-id=\"00b0099\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tNaan Meal\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$21.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChoose one curry, served with two naans: Butter Chicken, Lamb Rogan Josh,\nBeef Vindaloo, Vegetable Korma or Dal Makhani.\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tAmritsari Aloo Kulcha\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$21.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tTandoor-baked kulcha filled with spiced potato, served with Punjabi chole, raita\nand pickle.\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tTandoori Platter Meal\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$21.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tChicken tikka, Amritsari fish and lamb seekh kebab with raita and garlic naan.\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tChicken Tikka Meal\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$21.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"elementor-price-list-description\">\n\t\t\t\t\t\t\tThree pieces of chicken tikka with mint yoghurt sauce and garlic naan.\n\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-a77548b e-con-full e-flex e-con e-child\" data-id=\"a77548b\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-c7d359e e-con-full e-flex e-con e-child\" data-id=\"c7d359e\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-6115240 elementor-widget elementor-widget-price-list\" data-id=\"6115240\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tEXPRESS LUNCH\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$21.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-f6423a7 elementor-widget elementor-widget-heading\" data-id=\"f6423a7\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">CHOICE OF ONE MAIN\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-6dbd18a elementor-widget elementor-widget-text-editor\" data-id=\"6dbd18a\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\tButter Chicken, Lamb Rogan Josh, Dal Makhani, Veg Korma, Aloo Matar Paneer or Seafood Curry (+$5 per person)\t\t\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-9ac87c0 elementor-widget elementor-widget-heading\" data-id=\"9ac87c0\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"heading.default\">\n\t\t\t\t\t<h2 class=\"elementor-heading-title elementor-size-default\">ACCOMPANIMENTS\n</h2>\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-6531658 elementor-widget elementor-widget-text-editor\" data-id=\"6531658\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"text-editor.default\">\n\t\t\t\t\t\t\t\t\t<p>Saffron basmati rice, plain or garlic naan, and papadum.</p>\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t<div class=\"elementor-element elementor-element-db31767 e-con-full e-flex e-con e-child\" data-id=\"db31767\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t<div class=\"elementor-element elementor-element-91ffcbe e-con-full e-flex e-con e-child\" data-id=\"91ffcbe\" data-element_type=\"container\" data-e-type=\"container\">\n\t\t\t\t<div class=\"elementor-element elementor-element-7a1cfd6 elementor-widget elementor-widget-price-list\" data-id=\"7a1cfd6\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"price-list.default\">\n\t\t\t\t\t\n\t\t<ul class=\"elementor-price-list\">\n\n\t\t\t\t\t\t\t\t\t<li class=\"elementor-price-list-item\">\t\t\t\t\n\t\t\t\t<div class=\"elementor-price-list-text\">\n\t\t\t\t\t\t\t\t\t<div class=\"elementor-price-list-header\">\n\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-title\">\n\t\t\t\t\t\t\tTHE GREAT INDIAN THALI\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-separator\"></span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"elementor-price-list-price\">$29.90</span>\n\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t</li>\t\t\t\t\t\n\t\t</ul>\n\n\t\t\t\t\t\t</div>\n\t\t\t\t<div class=\"elementor-element elementor-element-79d6f26 elementor-widget elementor-widget-html\" data-id=\"79d6f26\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"html.default\">\n\t\t\t\t\t\n<style>\n.menu-layout {\n    display: grid;\n    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);\n    gap: 15px;\n    width: 100%;\n    background: transparent;\n    color: #B4B4B4;\n    font-family: 'DM Sans', sans-serif;\n    font-size: 16px;\n    line-height: 1.8;\n    box-sizing: border-box;\n}\n\n.menu-layout * {\n    box-sizing: border-box;\n}\n\n/* Left Menu */\n.menu-left {\n    display: grid;\n    grid-template-columns: 38% minmax(0, 62%);\n    column-gap: 6px;\n    align-content: start;\n    min-width: 0;\n}\n\n.menu-category {\n    color: #F6A704;\n    text-transform: uppercase;\n    letter-spacing: 0.3px;\n    font-weight: 400;\n    white-space: nowrap;\n}\n\n.menu-item {\n    color: #B4B4B4;\n    font-weight: 400;\n    min-width: 0;\n    overflow-wrap: break-word;\n}\n\n/* Right Menu */\n.menu-right {\n    display: flex;\n    flex-direction: column;\n    min-width: 0;\n}\n\n.menu-heading {\n    color: #F6A704;\n    text-transform: uppercase;\n    letter-spacing: 0.3px;\n    font-weight: 600;\n    white-space: nowrap;\n}\n\n.menu-main-item {\n    color: #B4B4B4;\n    line-height: 1.8;\n    overflow-wrap: break-word;\n}\n\n/* Tablet */\n@media (max-width: 767px) {\n    .menu-layout {\n        grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);\n        gap: 10px;\n        font-size: 12px;\n        line-height: 1.8;\n    }\n\n    .menu-left {\n        grid-template-columns: 40% minmax(0, 60%);\n        column-gap: 5px;\n    }\n\n    .menu-category,\n    .menu-item,\n    .menu-main-item,\n    .menu-heading {\n        font-size: 11px;\n    }\n}\n\n/* Mobile */\n@media (max-width: 480px) {\n    .menu-layout {\n        grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);\n        gap: 8px;\n        font-size: 9px;\n        line-height: 1.9;\n    }\n\n    .menu-left {\n        grid-template-columns: 42% minmax(0, 58%);\n        column-gap: 5px;\n    }\n\n    .menu-category {\n        font-size: 8px;\n        letter-spacing: 0;\n        white-space: nowrap;\n    }\n\n    .menu-item {\n        font-size: 9px;\n        line-height: 1.9;\n    }\n\n    .menu-heading {\n        font-size: 9px;\n        letter-spacing: 0;\n        line-height: 1.9;\n    }\n\n    .menu-main-item {\n        font-size: 9px;\n        line-height: 1.9;\n    }\n}\n\n/* Very small mobile */\n@media (max-width: 350px) {\n    .menu-layout {\n        gap: 6px;\n    }\n\n    .menu-left {\n        grid-template-columns: 45% minmax(0, 55%);\n        column-gap: 3px;\n    }\n\n    .menu-category {\n        font-size: 7px;\n    }\n\n    .menu-item,\n    .menu-main-item,\n    .menu-heading {\n        font-size: 8px;\n    }\n}\n</style>\n\n<div class=\"menu-layout\">\n\n    <!-- Left Menu -->\n    <div class=\"menu-left\">\n\n        <div class=\"menu-category\">Salad</div>\n        <div class=\"menu-item\">Garden salad</div>\n\n        <div class=\"menu-category\">Starter</div>\n        <div class=\"menu-item\">Chef's choice of 2 entrées</div>\n\n        <div class=\"menu-category\">Dal</div>\n        <div class=\"menu-item\">Dal tadka</div>\n\n        <div class=\"menu-category\">Bread</div>\n        <div class=\"menu-item\">Tandoori roti or butter naan</div>\n\n        <div class=\"menu-category\">Rice</div>\n        <div class=\"menu-item\">Green peas pulao</div>\n\n        <div class=\"menu-category\">Dessert</div>\n        <div class=\"menu-item\">Gulab jamun</div>\n\n        <div class=\"menu-category\">Condiments</div>\n        <div class=\"menu-item\">\n            Boondi raita, mixed pickle and papadums\n        </div>\n\n    </div>\n\n    <!-- Right Menu -->\n    <div class=\"menu-right\">\n\n        <div class=\"menu-heading\">Choice of One Main</div>\n\n        <div class=\"menu-main-item\">Paneer Butter Masala</div>\n        <div class=\"menu-main-item\">Palak Paneer</div>\n        <div class=\"menu-main-item\">Smoked Butter Chicken</div>\n        <div class=\"menu-main-item\">Awadhi Chicken Korma</div>\n        <div class=\"menu-main-item\">Rogan Josh</div>\n        <div class=\"menu-main-item\">Beef Vindaloo</div>\n\n    </div>\n\n</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div> <!-- ast-container -->\n\t</div>"
+}
