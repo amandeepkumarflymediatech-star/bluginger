@@ -61,6 +61,115 @@ body {
   animation: smoothImageZoom 8s ease-in-out infinite alternate;
 }
 
+/* White Glass Shine Effect (from live homepage) */
+.image-glass {
+  position: relative;
+  overflow: hidden;
+  display: block;
+}
+
+.image-glass::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.1) 25%,
+    rgba(255, 255, 255, 0.65) 50%,
+    rgba(255, 255, 255, 0.1) 75%,
+    transparent 100%
+  );
+  transform: skewX(-25deg);
+  pointer-events: none;
+}
+
+.image-glass:hover::after {
+  animation: whiteGlassShine 0.8s ease-in-out;
+}
+
+@keyframes whiteGlassShine {
+  0% {
+    left: -150%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+/* Elementor Scroll Entrance Animations */
+@keyframes bgFadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 40px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bgSlideInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 60px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bgSlideInLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-60px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bgSlideInRight {
+  from {
+    opacity: 0;
+    transform: translate3d(60px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-bg-fadeInUp {
+  animation: bgFadeInUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-bg-slideInUp {
+  animation: bgSlideInUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-bg-slideInLeft {
+  animation: bgSlideInLeft 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-bg-slideInRight {
+  animation: bgSlideInRight 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (max-width: 767px) {
+  .animate-bg-slideInLeft,
+  .animate-bg-slideInRight {
+    animation: none;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 /* CKEditor 5 Light Theme Sizing for Admin Panel */
 .ck-light-wrapper .ck.ck-editor__main > .ck-editor__editable {
   background: #ffffff !important;
