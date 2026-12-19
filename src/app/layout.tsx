@@ -59,10 +59,14 @@ export default async function RootLayout({
   const hdrs = await headers();
   const pathname = hdrs.get("x-pathname") || "/";
   const isAdminRoute = pathname.startsWith("/admin");
+  const is404Route = pathname === "/404";
 
   const [{ headerScripts, footerScripts }, headSchemas] = isAdminRoute
     ? [{ headerScripts: "", footerScripts: "" }, []]
-    : await Promise.all([getGlobalScripts(), buildDynamicHeadSchemas(pathname)]);
+    : await Promise.all([
+        getGlobalScripts(),
+        is404Route ? Promise.resolve([]) : buildDynamicHeadSchemas(pathname),
+      ]);
 
   const parsedHead = parseHeadTags(headerScripts);
 
