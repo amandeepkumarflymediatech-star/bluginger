@@ -51,7 +51,12 @@ export default async function BookATablePage() {
               <div className="flex items-start gap-3">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#F6A704]" />
                 <div className="w-full space-y-1 text-xs">
-                  <div className="font-semibold text-white">Trading Hours (7 Days)</div>
+                  <div className="font-semibold text-white">
+                    Trading Hours (7 Days) ·{" "}
+                    <span className="text-[#F6A704]">
+                      Lunch 12 PM to 3 PM All Days
+                    </span>
+                  </div>
                   {OPENING_HOURS.map((row) => (
                     <div
                       key={row.day}

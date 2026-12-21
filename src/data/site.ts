@@ -60,13 +60,13 @@ export const SITE_INFO = {
     "/media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png",
   address: "2/5-21 Genge Street, Canberra City ACT 2600",
   hours:
-    "Mon–Thu: 12–3 PM, 5–10 PM | Fri–Sat: 12–10:30 PM | Sun: 12–10 PM",
+    "Lunch: 12 PM – 3 PM (All Days) | Mon–Thu: 12–3 PM, 5–10 PM | Fri–Sat: 12–10:30 PM | Sun: 12–10 PM",
   hoursShort:
-    "Mon–Thu: 12–3 PM, 5–10 PM · Fri–Sat: 12–10:30 PM · Sun: 12–10 PM",
+    "Lunch: 12 PM – 3 PM (All Days) · Mon–Thu: 12–3 PM, 5–10 PM · Fri–Sat: 12–10:30 PM · Sun: 12–10 PM",
   phone: "(02) 6247 2228",
   phoneHref: "tel:+61262472228",
-  email: "info@bluginger.com.au",
-  emailHref: "mailto:info@bluginger.com.au",
+  email: "contactus@bluginger.com.au",
+  emailHref: "mailto:contactus@bluginger.com.au",
   socials: [
     {
       name: "Facebook",

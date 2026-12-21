@@ -64,7 +64,12 @@ export default async function ContactUsPage() {
               <li className="flex items-start gap-3">
                 <Clock className="mt-1 h-[14px] w-[14px] shrink-0 text-[#F6A704]" />
                 <div className="w-full">
-                  <div className="mb-1.5">Trading Hours (7 Days):</div>
+                  <div className="mb-1.5">
+                    Trading Hours (7 Days):{" "}
+                    <span className="text-[#F6A704]">
+                      Lunch 12 PM to 3 PM (All Days)
+                    </span>
+                  </div>
                   <div className="space-y-1 text-[13.5px] font-normal text-neutral-200">
                     {OPENING_HOURS.map((row) => (
                       <div
