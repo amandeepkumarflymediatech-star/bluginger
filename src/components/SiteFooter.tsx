@@ -96,15 +96,6 @@ export function SiteFooter() {
             <Link href="/gallery" className="transition hover:text-[#F6A704]">
               Gallery
             </Link>
-            <Link
-              href="/sister-concerns"
-              className="transition hover:text-[#F6A704]"
-            >
-              Sister Concerns
-            </Link>
-            <Link href="/admin" className="transition hover:text-[#F6A704]">
-              Admin
-            </Link>
           </nav>
 
           {/* Copyright */}
