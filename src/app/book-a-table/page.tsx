@@ -1,7 +1,7 @@
 import { Clock, ExternalLink, MapPin, Phone } from "lucide-react";
 import { BookingForm } from "@/components/BookingForm";
 import { JsonLd } from "@/components/JsonLd";
-import { BOOKING_URL, SITE_INFO } from "@/data/site";
+import { BOOKING_URL, OPENING_HOURS, SITE_INFO } from "@/data/site";
 import { getTurnstileConfig } from "@/lib/cms";
 import { buildDynamicPageMetadata } from "@/lib/seo";
 
@@ -50,7 +50,32 @@ export default async function BookATablePage() {
               </div>
               <div className="flex items-start gap-3">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#F6A704]" />
-                <span>{SITE_INFO.hours}</span>
+                <div className="w-full space-y-1 text-xs">
+                  <div className="font-semibold text-white">Trading Hours (7 Days)</div>
+                  {OPENING_HOURS.map((row) => (
+                    <div
+                      key={row.day}
+                      className="flex flex-wrap items-baseline justify-between gap-2 text-neutral-300"
+                    >
+                      <span>
+                        {row.day}
+                        {row.holidayLabel && (
+                          <span className="ml-1 text-[#F6A704]">
+                            ({row.holidayLabel})
+                          </span>
+                        )}
+                      </span>
+                      <span className="text-right">
+                        {row.hours}
+                        {row.note && (
+                          <span className="ml-1 italic text-neutral-400">
+                            · {row.note}
+                          </span>
+                        )}
+                      </span>
+                    </div>
+                  ))}
+                </div>
               </div>
               <div className="flex items-start gap-3">
                 <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#F6A704]" />

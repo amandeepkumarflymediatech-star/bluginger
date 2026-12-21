@@ -11,6 +11,11 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       },
+      {
+        source: "/menu",
+        destination: "/our-menu",
+        permanent: true,
+      },
     ];
   },
 };

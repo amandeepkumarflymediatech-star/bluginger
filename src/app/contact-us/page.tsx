@@ -2,7 +2,7 @@ import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
 import { ContactForm } from "@/components/ContactForm";
 import { CONTACT_CONTENT } from "@/data/pages";
-import { GOOGLE_MAPS_EMBED_URL, SITE_INFO } from "@/data/site";
+import { GOOGLE_MAPS_EMBED_URL, OPENING_HOURS, SITE_INFO } from "@/data/site";
 import { getTurnstileConfig } from "@/lib/cms";
 import { buildDynamicPageMetadata } from "@/lib/seo";
 
@@ -61,15 +61,36 @@ export default async function ContactUsPage() {
                 </a>
               </li>
 
-              <li className="inline-flex items-start gap-3">
+              <li className="flex items-start gap-3">
                 <Clock className="mt-1 h-[14px] w-[14px] shrink-0 text-[#F6A704]" />
-                <span>
-                  Trading Hours (7 Days):
-                  <br />
-                  Lunch: 12:00 pm – 3:00 pm
-                  <br />
-                  Dinner: 5:00 pm – 10:00 pm
-                </span>
+                <div className="w-full">
+                  <div className="mb-1.5">Trading Hours (7 Days):</div>
+                  <div className="space-y-1 text-[13.5px] font-normal text-neutral-200">
+                    {OPENING_HOURS.map((row) => (
+                      <div
+                        key={row.day}
+                        className="flex flex-wrap items-baseline justify-between gap-x-4 border-b border-white/5 pb-1 last:border-b-0"
+                      >
+                        <span className="font-medium text-white">
+                          {row.day}
+                          {row.holidayLabel && (
+                            <span className="ml-1.5 text-xs text-[#F6A704]">
+                              ({row.holidayLabel})
+                            </span>
+                          )}
+                        </span>
+                        <span className="text-right">
+                          {row.hours}
+                          {row.note && (
+                            <span className="ml-1.5 text-[11px] italic text-neutral-400">
+                              · {row.note}
+                            </span>
+                          )}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
               </li>
 
               <li>

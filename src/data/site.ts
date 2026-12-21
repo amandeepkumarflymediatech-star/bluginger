@@ -20,6 +20,38 @@ export const GOOGLE_MAPS_URL =
 export const GOOGLE_MAPS_EMBED_URL =
   "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3257.164343631846!2d149.13197!3d-35.27704000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b164d666ef14d49%3A0x49b4c85840aef95!2sBlu%20Ginger%20Indian%20Restaurant!5e0!3m2!1sen!2sin!4v1796646463566!5m2!1sen!2sin";
 
+export interface OpeningHourEntry {
+  day: string;
+  hours: string;
+  holidayLabel?: string;
+  note?: string;
+}
+
+export const OPENING_HOURS: OpeningHourEntry[] = [
+  { day: "Monday", hours: "12–3 PM, 5–10 PM" },
+  { day: "Tuesday", hours: "12–3 PM, 5–10 PM" },
+  { day: "Wednesday", hours: "12–3 PM, 5–10 PM" },
+  {
+    day: "Thursday",
+    holidayLabel: "Christmas Eve",
+    hours: "12–3 PM, 5–10 PM",
+    note: "Hours might differ",
+  },
+  {
+    day: "Friday",
+    holidayLabel: "Christmas Day",
+    hours: "12–10:30 PM",
+    note: "Hours might differ",
+  },
+  {
+    day: "Saturday",
+    holidayLabel: "Boxing Day",
+    hours: "12–10:30 PM",
+    note: "Hours might differ",
+  },
+  { day: "Sunday", hours: "12–10 PM" },
+];
+
 export const SITE_INFO = {
   name: "Blu Ginger Indian Restaurant",
   shortName: "Blu Ginger",
@@ -27,8 +59,10 @@ export const SITE_INFO = {
   floatingOrderBadge:
     "/media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png",
   address: "2/5-21 Genge Street, Canberra City ACT 2600",
-  hours: "Lunch: 12:00pm - 3:00pm | Dinner: 5:00pm - 10:00pm (Open 7 Days)",
-  hoursShort: "Lunch: 12:00 pm – 3:00 pm · Dinner: 5:00 pm – 10:00 pm (Open 7 Days)",
+  hours:
+    "Mon–Thu: 12–3 PM, 5–10 PM | Fri–Sat: 12–10:30 PM | Sun: 12–10 PM",
+  hoursShort:
+    "Mon–Thu: 12–3 PM, 5–10 PM · Fri–Sat: 12–10:30 PM · Sun: 12–10 PM",
   phone: "(02) 6247 2228",
   phoneHref: "tel:+61262472228",
   email: "info@bluginger.com.au",

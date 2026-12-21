@@ -4,12 +4,13 @@ import { useCallback, useState, type FormEvent } from "react";
 import { CalendarCheck, CheckCircle2 } from "lucide-react";
 import { TurnstileWidget } from "@/components/TurnstileWidget";
 
-const TIME_SLOTS = [
+const MON_THU_SLOTS = [
   "12:00 PM",
   "12:30 PM",
   "1:00 PM",
   "1:30 PM",
   "2:00 PM",
+  "2:30 PM",
   "5:00 PM",
   "5:30 PM",
   "6:00 PM",
@@ -19,7 +20,41 @@ const TIME_SLOTS = [
   "8:00 PM",
   "8:30 PM",
   "9:00 PM",
+  "9:30 PM",
 ];
+
+const WEEKEND_CONTINUOUS_SLOTS = [
+  "12:00 PM",
+  "12:30 PM",
+  "1:00 PM",
+  "1:30 PM",
+  "2:00 PM",
+  "2:30 PM",
+  "3:00 PM",
+  "3:30 PM",
+  "4:00 PM",
+  "4:30 PM",
+  "5:00 PM",
+  "5:30 PM",
+  "6:00 PM",
+  "6:30 PM",
+  "7:00 PM",
+  "7:30 PM",
+  "8:00 PM",
+  "8:30 PM",
+  "9:00 PM",
+  "9:30 PM",
+  "10:00 PM",
+];
+
+function getTimeSlotsForDate(dateStr: string): string[] {
+  if (!dateStr) return WEEKEND_CONTINUOUS_SLOTS;
+  const parsed = new Date(`${dateStr}T00:00:00`);
+  const day = parsed.getDay(); // 0 = Sun, 5 = Fri, 6 = Sat
+  if (day === 5 || day === 6) return WEEKEND_CONTINUOUS_SLOTS;
+  if (day === 0) return WEEKEND_CONTINUOUS_SLOTS.filter((t) => t !== "10:00 PM");
+  return MON_THU_SLOTS;
+}
 
 export function BookingForm({
   turnstileSiteKey = "",
@@ -159,7 +194,14 @@ export function BookingForm({
             type="date"
             required
             value={bookingDate}
-            onChange={(e) => setBookingDate(e.target.value)}
+            onChange={(e) => {
+              const nextDate = e.target.value;
+              setBookingDate(nextDate);
+              const allowed = getTimeSlotsForDate(nextDate);
+              if (!allowed.includes(bookingTime)) {
+                setBookingTime(allowed.includes("7:00 PM") ? "7:00 PM" : allowed[0]);
+              }
+            }}
             className="w-full rounded-lg border border-white/15 bg-black px-4 py-3 text-sm text-white focus:border-[#F6A704] focus:outline-none"
           />
         </div>
@@ -177,7 +219,7 @@ export function BookingForm({
             onChange={(e) => setBookingTime(e.target.value)}
             className="w-full rounded-lg border border-white/15 bg-black px-4 py-3 text-sm text-white focus:border-[#F6A704] focus:outline-none"
           >
-            {TIME_SLOTS.map((t) => (
+            {getTimeSlotsForDate(bookingDate).map((t) => (
               <option key={t} value={t}>
                 {t}
               </option>

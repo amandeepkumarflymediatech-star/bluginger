@@ -167,14 +167,18 @@ export default async function HomePage() {
             animation="slideInRight"
             className="md:col-span-5"
           >
-            <div className="overflow-hidden rounded-[10px]">
+            <Link
+              href="/our-menu"
+              aria-label="Scan or click to view Blu Ginger Menu"
+              className="block overflow-hidden rounded-[10px]"
+            >
               <img
                 src={HOME_CONTENT.menuShowcase.image}
                 alt={HOME_CONTENT.menuShowcase.imageAlt}
                 loading="lazy"
-                className="h-[460px] w-full rounded-[10px] object-contain md:h-[750px] md:object-fill"
+                className="h-[460px] w-full rounded-[10px] object-contain transition-transform duration-300 hover:scale-[1.01] md:h-[750px] md:object-fill"
               />
-            </div>
+            </Link>
           </RevealOnScroll>
         </div>
       </section>
