@@ -1620,7 +1620,7 @@ export const DEMO_TABS: {
     categories: [
       {
         id: "demo-lunch",
-        title: "Available Lunch Only (Wed - Sun)",
+        title: "Available Lunch Only (All Days · 12:00 PM – 3:00 PM)",
         items: [
           {
             name: "Maharaja Thali (Veg or Non-Veg)",

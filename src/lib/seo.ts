@@ -370,7 +370,7 @@ export function buildJsonLd(route: string) {
               "Saturday",
               "Sunday",
             ],
-            opens: "11:30",
+            opens: "12:00",
             closes: "15:00",
           },
           {

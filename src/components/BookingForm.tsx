@@ -5,7 +5,6 @@ import { CalendarCheck, CheckCircle2 } from "lucide-react";
 import { TurnstileWidget } from "@/components/TurnstileWidget";
 
 const TIME_SLOTS = [
-  "11:30 AM",
   "12:00 PM",
   "12:30 PM",
   "1:00 PM",

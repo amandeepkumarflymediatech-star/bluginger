@@ -66,7 +66,7 @@ export default async function ContactUsPage() {
                 <span>
                   Trading Hours (7 Days):
                   <br />
-                  Lunch: 11:30 am – 3:00 pm
+                  Lunch: 12:00 pm – 3:00 pm
                   <br />
                   Dinner: 5:00 pm – 10:00 pm
                 </span>

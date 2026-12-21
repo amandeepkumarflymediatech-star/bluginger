@@ -27,8 +27,8 @@ export const SITE_INFO = {
   floatingOrderBadge:
     "/media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png",
   address: "2/5-21 Genge Street, Canberra City ACT 2600",
-  hours: "Lunch: 11:30am - 3:00pm | Dinner: 5:00pm - 10:00pm (Open 7 Days)",
-  hoursShort: "Lunch: 11:30 am – 3:00 pm · Dinner: 5:00 pm – 10:00 pm (Open 7 Days)",
+  hours: "Lunch: 12:00pm - 3:00pm | Dinner: 5:00pm - 10:00pm (Open 7 Days)",
+  hoursShort: "Lunch: 12:00 pm – 3:00 pm · Dinner: 5:00 pm – 10:00 pm (Open 7 Days)",
   phone: "(02) 6247 2228",
   phoneHref: "tel:+61262472228",
   email: "info@bluginger.com.au",
