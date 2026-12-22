@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "seed:blog": "node scripts/import-blog-json.mjs"
   },
   "dependencies": {
     "@ckeditor/ckeditor5-react": "^12.0.0",

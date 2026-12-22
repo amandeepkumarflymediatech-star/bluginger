@@ -1,5 +1,6 @@
 import mysql, { type Pool, type RowDataPacket } from "mysql2/promise";
 import { ABOUT_CONTENT, HOME_CONTENT } from "@/data/pages";
+import { getBlogsFromJson } from "@/lib/blog-json";
 
 declare global {
   var __bluGingerPool: Pool | undefined;
@@ -30,6 +31,7 @@ export function getPool(): Pool {
         user: process.env.MYSQL_USER || "root",
         password: process.env.MYSQL_PASSWORD || "",
         database: process.env.MYSQL_DATABASE || "blu_ginger",
+        allowPublicKeyRetrieval: true,
         waitForConnections: true,
         connectionLimit: 10,
         connectTimeout: 5000,
@@ -118,6 +120,30 @@ const SCHEMA_STATEMENTS = [
 
 export async function ensureSchema(): Promise<void> {
   if (global.__bluGingerSchemaReady) return;
+
+  if (!process.env.DATABASE_URL) {
+    const dbName = (process.env.MYSQL_DATABASE || "blu_ginger").replace(/`/g, "");
+    try {
+      const bootstrapConn = await mysql.createConnection({
+        host: process.env.MYSQL_HOST || "127.0.0.1",
+        port: Number(process.env.MYSQL_PORT || "3306"),
+        user: process.env.MYSQL_USER || "root",
+        password: process.env.MYSQL_PASSWORD || "",
+        allowPublicKeyRetrieval: true,
+        connectTimeout: 5000,
+      });
+      try {
+        await bootstrapConn.query(
+          `CREATE DATABASE IF NOT EXISTS \`${dbName}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`
+        );
+      } finally {
+        await bootstrapConn.end();
+      }
+    } catch {
+      // Ignore if the database already exists or the DB user lacks CREATE DATABASE privilege
+    }
+  }
+
   const pool = getPool();
   for (const sql of SCHEMA_STATEMENTS) {
     await pool.query(sql);
@@ -160,6 +186,38 @@ export async function ensureSchema(): Promise<void> {
       await pool.query(
         `INSERT INTO faqs (page_route, question, answer, sort_order, is_active) VALUES (?, ?, ?, ?, 1)`,
         row
+      );
+    }
+  }
+
+  // Seed default blog posts from blog.json once if blogs table is empty
+  const [blogCount] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS cnt FROM blogs`
+  );
+  if (Number(blogCount[0]?.cnt ?? 0) === 0) {
+    const seedBlogs = getBlogsFromJson();
+    for (const b of seedBlogs) {
+      await pool.query(
+        `INSERT IGNORE INTO blogs (
+           title, slug, excerpt, content, featured_image, author, status, view_count,
+           seo_title, seo_description, og_image, canonical_url, robots, published_at
+         ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        [
+          b.title,
+          b.slug,
+          b.excerpt,
+          b.content,
+          b.featured_image,
+          b.author,
+          b.status,
+          b.view_count,
+          b.seo_title,
+          b.seo_description,
+          b.og_image,
+          b.canonical_url,
+          b.robots,
+          b.published_at,
+        ]
       );
     }
   }

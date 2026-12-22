@@ -1,5 +1,6 @@
 import type { RowDataPacket, ResultSetHeader } from "mysql2/promise";
 import { ABOUT_CONTENT, HOME_CONTENT, type FaqItem } from "@/data/pages";
+import { getBlogsFromJson } from "@/lib/blog-json";
 import { ensureSchema, getPool, isMysqlConfigured, querySafe } from "@/lib/db";
 
 export interface BlogRow extends RowDataPacket {
@@ -79,11 +80,21 @@ export interface EnquiryRow extends RowDataPacket {
   created_at: string | Date;
 }
 
+function mapJsonBlogsFallback(): BlogRow[] {
+  return getBlogsFromJson()
+    .filter((b) => b.status === "published")
+    .map((b, index) => ({
+      ...b,
+      id: index + 1,
+    })) as unknown as BlogRow[];
+}
+
 export async function getPublishedBlogs(): Promise<BlogRow[]> {
   const rows = await querySafe<BlogRow[]>(
     `SELECT * FROM blogs WHERE status = 'published' ORDER BY COALESCE(published_at, created_at) DESC`
   );
-  return rows ?? [];
+  if (rows !== null) return rows;
+  return mapJsonBlogsFallback();
 }
 
 export async function getBlogBySlug(
@@ -94,7 +105,12 @@ export async function getBlogBySlug(
     ? `SELECT * FROM blogs WHERE slug = ? LIMIT 1`
     : `SELECT * FROM blogs WHERE slug = ? AND status = 'published' LIMIT 1`;
   const rows = await querySafe<BlogRow[]>(sql, [slug]);
-  return rows?.[0] ?? null;
+  if (rows !== null) return rows[0] ?? null;
+
+  const fallback = getBlogsFromJson().find(
+    (b) => b.slug === slug && (includeDraft || b.status === "published")
+  );
+  return fallback ? ({ ...fallback, id: 1 } as unknown as BlogRow) : null;
 }
 
 export async function incrementBlogViewCount(slug: string): Promise<number | null> {
