@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { HeroMedia } from "@/components/HeroMedia";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
 import { HOME_CONTENT } from "@/data/pages";
 import { SITE_INFO } from "@/data/site";
 import { getFaqsForRoute } from "@/lib/cms";
+import { getResponsiveImgProps } from "@/lib/images";
 import { buildDynamicPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -35,21 +37,13 @@ export default async function HomePage() {
     <>
       <JsonLd route="/" />
 
-      {/* 1. Hero Video Section */}
+      {/* 1. Hero Media Section (still poster on phones, lighter video on desktop) */}
       <section className="bg-black px-[10px] pt-[15px] md:pt-[30px]">
-        <div className="relative mx-auto min-h-[250px] max-w-[1350px] overflow-hidden rounded-[5px] md:min-h-[650px]">
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            poster={HOME_CONTENT.heroPoster}
-            className="absolute inset-0 h-full w-full object-cover"
-          >
-            <source src={HOME_CONTENT.heroVideo} type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-black/30" />
-        </div>
+        <HeroMedia
+          videoSrc={HOME_CONTENT.heroVideo}
+          posterSrc={HOME_CONTENT.heroPoster}
+          posterAlt="Blu Ginger Indian Restaurant in Canberra"
+        />
       </section>
 
       {/* 2. Scrolling Ticker */}
@@ -101,9 +95,13 @@ export default async function HomePage() {
           <RevealOnScroll animation="fadeInUp">
             <div className="image-glass rounded-[4px] bg-[#111]">
               <img
-                src={HOME_CONTENT.story.images[0].src}
+                {...getResponsiveImgProps(
+                  HOME_CONTENT.story.images[0].src,
+                  "(max-width: 768px) 100vw, 33vw"
+                )}
                 alt={HOME_CONTENT.story.images[0].alt}
                 loading="lazy"
+                decoding="async"
                 className="h-[240px] w-full object-cover object-center md:h-[435px]"
               />
             </div>
@@ -112,9 +110,13 @@ export default async function HomePage() {
           {/* Image 2: image-glass */}
           <div className="image-glass rounded-[4px] bg-[#111]">
             <img
-              src={HOME_CONTENT.story.images[1].src}
+              {...getResponsiveImgProps(
+                HOME_CONTENT.story.images[1].src,
+                "(max-width: 768px) 100vw, 33vw"
+              )}
               alt={HOME_CONTENT.story.images[1].alt}
               loading="lazy"
+              decoding="async"
               className="h-[345px] w-full object-cover object-top md:h-[435px]"
             />
           </div>
@@ -123,9 +125,13 @@ export default async function HomePage() {
           <RevealOnScroll animation="slideInUp">
             <div className="image-glass rounded-[4px] bg-[#111]">
               <img
-                src={HOME_CONTENT.story.images[2].src}
+                {...getResponsiveImgProps(
+                  HOME_CONTENT.story.images[2].src,
+                  "(max-width: 768px) 100vw, 33vw"
+                )}
                 alt={HOME_CONTENT.story.images[2].alt}
                 loading="lazy"
+                decoding="async"
                 className="h-[381px] w-full object-cover object-center md:h-[435px]"
               />
             </div>
@@ -173,9 +179,13 @@ export default async function HomePage() {
               className="block overflow-hidden rounded-[10px]"
             >
               <img
-                src={HOME_CONTENT.menuShowcase.image}
+                {...getResponsiveImgProps(
+                  HOME_CONTENT.menuShowcase.image,
+                  "(max-width: 768px) 100vw, 42vw"
+                )}
                 alt={HOME_CONTENT.menuShowcase.imageAlt}
                 loading="lazy"
+                decoding="async"
                 className="h-[460px] w-full rounded-[10px] object-contain transition-transform duration-300 hover:scale-[1.01] md:h-[750px] md:object-fill"
               />
             </Link>
@@ -185,11 +195,16 @@ export default async function HomePage() {
 
       {/* 6. Canberra Corporate & Event Catering */}
       <section className="relative overflow-hidden bg-black px-[10px] py-[50px]">
-        <div
-          className="absolute inset-0 bg-cover bg-center opacity-28"
-          style={{
-            backgroundImage: `url('${HOME_CONTENT.catering.backgroundImage}')`,
-          }}
+        <img
+          {...getResponsiveImgProps(
+            HOME_CONTENT.catering.backgroundImage,
+            "100vw"
+          )}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          decoding="async"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-28"
         />
         <div className="absolute inset-0 bg-[#020202]/72" />
 
@@ -215,7 +230,7 @@ export default async function HomePage() {
       </section>
 
       {/* 7. Frequently Asked Questions */}
-      <section className="bg-black px-[10px] pb-[30px] pt-[50px] md:pt-[80px]">
+      <section id="faqs" className="scroll-mt-24 bg-black px-[10px] pb-[30px] pt-[50px] md:pt-[80px]">
         <div className="mx-auto max-w-[1250px]">
           <div className="mb-8 text-center">
             <p className="text-[15px] font-semibold uppercase text-[#F6A704] md:text-[20px]">
@@ -234,14 +249,20 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 8. Bottom Feature Image Banner (IMG_9371-scaled.webp) */}
+      {/* 8. Bottom Feature Image Banner (lazy-loaded responsive WebP) */}
       <section className="bg-black px-[10px] pt-[30px]">
-        <div
-          className="mx-auto min-h-[250px] max-w-[1350px] rounded-[10px] bg-cover bg-top bg-no-repeat md:min-h-[650px]"
-          style={{
-            backgroundImage: "url('/media/2026/12/IMG_9371-scaled.webp')",
-          }}
-        />
+        <div className="mx-auto max-w-[1350px] overflow-hidden rounded-[10px]">
+          <img
+            {...getResponsiveImgProps(
+              "/media/2026/12/IMG_9371-scaled.webp",
+              "(max-width: 768px) 100vw, 1350px"
+            )}
+            alt="Blu Ginger Canberra Indian dishes"
+            loading="lazy"
+            decoding="async"
+            className="h-[250px] w-full object-cover object-top md:h-[650px]"
+          />
+        </div>
       </section>
     </>
   );

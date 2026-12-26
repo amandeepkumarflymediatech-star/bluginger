@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Phone, Clock } from "lucide-react";
+import { MapPin, Phone, Clock, ShoppingBag } from "lucide-react";
 import { FOOTER_NAV, ORDER_ONLINE_URL, SITE_INFO } from "@/data/site";
 
 function SocialIcon({ name }: { name: string }) {
@@ -114,21 +114,18 @@ export function SiteFooter() {
         </div>
       </footer>
 
-      {/* Floating Order Online Badge (from original footer) */}
+      {/* Floating Order Online Badge (code-rendered for 0 KB asset weight, hidden on phones to prevent text overlap) */}
       <a
         href={ORDER_ONLINE_URL}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Order Online from Blu Ginger"
-        className="fixed bottom-4 right-4 z-40 block w-36 drop-shadow-2xl transition-transform hover:scale-105 sm:w-44"
+        className="fixed bottom-5 right-5 z-40 hidden items-center gap-2.5 rounded-full border border-[#ffd36b] bg-[#F6A704] py-2 pl-2.5 pr-4 text-xs font-bold uppercase tracking-wider text-black shadow-[0_8px_24px_rgba(0,0,0,0.6)] transition hover:scale-105 hover:bg-[#ffd36b] md:inline-flex"
       >
-        <img
-          src={SITE_INFO.floatingOrderBadge}
-          alt="Order Online"
-          width={1600}
-          height={555}
-          className="h-auto w-full object-contain"
-        />
+        <span className="flex h-7 w-7 items-center justify-center rounded-full bg-black text-[#F6A704]">
+          <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
+        </span>
+        <span>Order Online</span>
       </a>
     </>
   );

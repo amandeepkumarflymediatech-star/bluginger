@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Download, Search } from "lucide-react";
 import type { MenuCategory, MenuItem } from "@/data/menus";
 import { ORDER_ONLINE_URL } from "@/data/site";
+import { getResponsiveImgProps } from "@/lib/images";
 
 export function MenuPageHero({
   eyebrow = "Our Menu",
@@ -23,9 +24,14 @@ export function MenuPageHero({
 }) {
   return (
     <section className="relative overflow-hidden border-b border-white/10 bg-black">
-      <div
-        className="absolute inset-0 bg-cover bg-center opacity-30"
-        style={{ backgroundImage: `url('${backgroundImage}')` }}
+      <img
+        {...getResponsiveImgProps(backgroundImage, "100vw")}
+        alt=""
+        aria-hidden="true"
+        loading="eager"
+        decoding="sync"
+        fetchPriority="high"
+        className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-30"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black" />
       <div className="relative mx-auto max-w-[1140px] px-4 py-16 text-center md:py-24">
@@ -75,7 +81,7 @@ export function MenuPageHero({
           )}
           <Link
             href="/book-a-table"
-            className="rounded-[3px] border border-[#F6A704] bg-[#F6A704] px-4 py-2 text-xs font-medium text-white transition hover:bg-[#ffd36b] hover:text-black"
+            className="rounded-[3px] border border-[#F6A704] bg-[#F6A704] px-4 py-2 text-xs font-semibold text-black transition hover:bg-[#ffd36b]"
           >
             Book a Table
           </Link>

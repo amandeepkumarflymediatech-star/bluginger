@@ -3,6 +3,7 @@ import { BookingForm } from "@/components/BookingForm";
 import { JsonLd } from "@/components/JsonLd";
 import { BOOKING_URL, OPENING_HOURS, SITE_INFO } from "@/data/site";
 import { getTurnstileConfig } from "@/lib/cms";
+import { getResponsiveImgProps } from "@/lib/images";
 import { buildDynamicPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -26,8 +27,9 @@ export default async function BookATablePage() {
             Book a Table
           </h1>
           <p className="mt-4 text-sm text-neutral-300 md:text-base">
-            Reserve your indoor or patio table in Canberra City. Instant email
-            confirmation sent on every request.
+            Request an indoor or patio table in Canberra City. Our team confirms
+            requests by email and phone, or use Now Book It below for instant
+            live seating confirmation.
           </p>
         </div>
       </section>
@@ -37,8 +39,12 @@ export default async function BookATablePage() {
           <div className="space-y-6 lg:col-span-5">
             <div className="overflow-hidden rounded-2xl border border-white/10">
               <img
-                src="/media/2026/12/IMG_9273-scaled-e1796641640140.webp"
+                {...getResponsiveImgProps(
+                  "/media/2026/12/IMG_9273-scaled-e1796641640140.webp",
+                  "(max-width: 1024px) 100vw, 42vw"
+                )}
                 alt="Blu Ginger Canberra dining table"
+                decoding="async"
                 className="aspect-[16/10] w-full object-cover"
               />
             </div>
@@ -108,11 +114,11 @@ export default async function BookATablePage() {
 
           <div className="rounded-2xl border border-white/10 bg-[#111] p-6 md:p-8 lg:col-span-7">
             <h2 className="text-2xl font-semibold text-white">
-              Reservation Details
+              Reservation Request Details
             </h2>
             <p className="mt-2 text-sm text-neutral-400">
-              Fill out your details below and we will email your booking
-              confirmation right away.
+              Submit your booking request below — we will email an acknowledgement
+              right away and confirm table availability with you shortly.
             </p>
             <div className="mt-6">
               <BookingForm

@@ -23,7 +23,7 @@ export default function GiftsCardsPage() {
             {SITE_INFO.name}
           </p>
           <h1 className="mt-3 text-[28px] font-semibold text-white md:text-[34px]">
-            Gifts Cards
+            Gift Cards
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-neutral-300 md:text-base">
             Share the warmth of authentic Indian dining in Canberra City. Blu

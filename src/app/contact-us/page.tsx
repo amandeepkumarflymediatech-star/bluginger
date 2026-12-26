@@ -4,6 +4,7 @@ import { ContactForm } from "@/components/ContactForm";
 import { CONTACT_CONTENT } from "@/data/pages";
 import { GOOGLE_MAPS_EMBED_URL, OPENING_HOURS, SITE_INFO } from "@/data/site";
 import { getTurnstileConfig } from "@/lib/cms";
+import { getResponsiveImgProps } from "@/lib/images";
 import { buildDynamicPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -23,8 +24,10 @@ export default async function ContactUsPage() {
         <div className="mx-auto max-w-[1350px]">
           <div className="overflow-hidden rounded-[10px]">
             <img
-              src={CONTACT_CONTENT.images[0].src}
+              {...getResponsiveImgProps(CONTACT_CONTENT.images[0].src, "100vw")}
               alt={CONTACT_CONTENT.images[0].alt}
+              fetchPriority="high"
+              decoding="async"
               className="animate-smooth-zoom h-[225px] w-full object-cover md:h-[800px]"
             />
           </div>
@@ -38,15 +41,20 @@ export default async function ContactUsPage() {
           <div className="flex flex-col">
             <div className="mb-6 w-full overflow-hidden rounded-[5px] md:w-[90.038%]">
               <img
-                src={CONTACT_CONTENT.images[1].src}
+                {...getResponsiveImgProps(
+                  CONTACT_CONTENT.images[1].src,
+                  "(max-width: 768px) 100vw, 45vw"
+                )}
                 alt={CONTACT_CONTENT.images[1].alt}
+                loading="lazy"
+                decoding="async"
                 className="h-[150px] w-full object-cover object-center md:h-[220px]"
               />
             </div>
 
-            <h2 className="mb-4 text-left font-[family-name:var(--font-dm-sans)] text-[20px] font-semibold uppercase text-[#F6A704]">
-              {CONTACT_CONTENT.eyebrow}
-            </h2>
+            <h1 className="mb-4 text-left font-[family-name:var(--font-dm-sans)] text-[24px] font-semibold text-white md:text-[28px]">
+              Contact Blu Ginger Indian Restaurant Canberra
+            </h1>
 
             <ul className="space-y-3 text-[15px] font-medium text-[#F3F3F3]">
               <li>
@@ -122,12 +130,12 @@ export default async function ContactUsPage() {
 
           {/* Right Column: Enquiry Form */}
           <div className="flex flex-col justify-center">
-            <h2 className="font-[family-name:var(--font-dm-sans)] text-[15px] font-semibold uppercase text-[#F6A704] md:text-[17px]">
+            <p className="font-[family-name:var(--font-dm-sans)] text-[15px] font-semibold uppercase text-[#F6A704] md:text-[17px]">
               {CONTACT_CONTENT.formEyebrow}
-            </h2>
-            <h1 className="mt-1 font-[family-name:var(--font-dm-sans)] text-[20px] font-semibold text-white">
+            </p>
+            <h2 className="mt-1 font-[family-name:var(--font-dm-sans)] text-[20px] font-semibold text-white">
               {CONTACT_CONTENT.formHeading}
-            </h1>
+            </h2>
             <p className="mt-2 mb-6 font-[family-name:var(--font-dm-sans)] text-[16px] font-normal text-white">
               {CONTACT_CONTENT.formSubtitle}
             </p>

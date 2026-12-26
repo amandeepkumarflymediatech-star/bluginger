@@ -16,8 +16,6 @@ export default function LunchSpecialsPage() {
       <MenuPageHero
         title="Lunch Specials"
         subtitle="Lunch 12 PM to 3 PM All Days · Signature Rice Bowls, Value Meals, Express Lunch, and The Great Indian Thali served fresh in Canberra City."
-        pdfHref="/media/2026/12/lunch-19-1.pdf"
-        pdfLabel="Download Lunch Menu PDF"
         backgroundImage="/media/2026/12/modern-diwali-party-with-hightech-lighting-wallpaper_1270829-80137.jpg"
       />
 

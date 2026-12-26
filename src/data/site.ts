@@ -58,7 +58,7 @@ export const SITE_INFO = {
   logo: "/media/2026/12/logo.webp",
   floatingOrderBadge:
     "/media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png",
-  address: "2/5-21 Genge Street, Canberra City ACT 2600",
+  address: "2/5-21 Genge Street, Canberra City ACT 2601",
   hours:
     "Lunch: 12 PM – 3 PM (All Days) | Mon–Thu: 12–3 PM, 5–10 PM | Fri–Sat: 12–10:30 PM | Sun: 12–10 PM",
   hoursShort:
@@ -109,7 +109,7 @@ export const HEADER_NAV: NavItem[] = [
     ],
   },
   { label: "Blog", href: "/blog" },
-  { label: "Gifts Cards", href: GIFT_CARDS_URL, external: true },
+  { label: "Gift Cards", href: GIFT_CARDS_URL, external: true },
   { label: "Contact Us", href: "/contact-us" },
 ];
 
@@ -123,25 +123,4 @@ export const FOOTER_NAV = [
   { label: "Contact Us", href: "/contact-us" },
 ];
 
-export const PDF_MENUS = [
-  {
-    title: "Dinner À La Carte PDF",
-    href: "/media/2026/12/a-la-carte-12.pdf",
-    route: "/dinner-a-la-carte",
-  },
-  {
-    title: "Lunch Specials PDF",
-    href: "/media/2026/12/lunch-19-1.pdf",
-    route: "/lunch-specials",
-  },
-  {
-    title: "Wine & Drinks List PDF",
-    href: "/media/2026/12/wine-list-20-1.pdf",
-    route: "/wine-cocktails-drinks",
-  },
-  {
-    title: "Desserts & Coffee PDF",
-    href: "/media/2026/12/dessert-21-1.pdf",
-    route: "/desserts-coffee",
-  },
-];
+export const PDF_MENUS: { title: string; href: string; route: string }[] = [];

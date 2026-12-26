@@ -23,7 +23,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
     seenRoutes.add(page.route);
     entries.push({
-      url: page.route === "/" ? `${SITE_URL}/` : `${SITE_URL}${page.route}/`,
+      url: page.route === "/" ? `${SITE_URL}/` : `${SITE_URL}${page.route}`,
       lastModified: ov?.updated_at
         ? new Date(ov.updated_at)
         : page.dateModified
@@ -35,18 +35,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           ? 1.0
           : page.route === "/our-menu" || page.route === "/dinner-a-la-carte"
             ? 0.9
-            : page.route === "/demo"
-              ? 0.3
-              : 0.8,
+            : 0.8,
     });
   }
 
   // Include any custom dynamic SEO routes created in Admin
   for (const ov of seoOverrides) {
-    if (seenRoutes.has(ov.route)) continue;
+    if (seenRoutes.has(ov.route) || ov.route === "/demo") continue;
     if (ov.robots?.toLowerCase().includes("noindex")) continue;
     entries.push({
-      url: ov.route === "/" ? `${SITE_URL}/` : `${SITE_URL}${ov.route}/`,
+      url: ov.route === "/" ? `${SITE_URL}/` : `${SITE_URL}${ov.route}`,
       lastModified: new Date(ov.updated_at),
       changeFrequency: "weekly",
       priority: 0.7,
@@ -57,7 +55,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const b of blogs) {
     if (b.robots?.toLowerCase().includes("noindex")) continue;
     entries.push({
-      url: `${SITE_URL}/blog/${b.slug}/`,
+      url: `${SITE_URL}/blog/${b.slug}`,
       lastModified: new Date(b.updated_at || b.created_at),
       changeFrequency: "weekly",
       priority: 0.7,

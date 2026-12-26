@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { ResultSetHeader } from "mysql2/promise";
 import { getAdminSession } from "@/lib/auth";
-import { getAllBlogsAdmin } from "@/lib/cms";
+import { getAllBlogsAdmin, invalidateCmsCache } from "@/lib/cms";
 import { ensureSchema, getPool, isMysqlConfigured } from "@/lib/db";
 
 function slugify(input: string): string {
@@ -98,6 +98,7 @@ export async function POST(request: Request) {
       ]
     );
 
+    invalidateCmsCache("blog");
     return NextResponse.json({ ok: true, id: res.insertId, slug });
   } catch (err) {
     return NextResponse.json(

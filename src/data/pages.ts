@@ -4,7 +4,7 @@ export interface FaqItem {
 }
 
 export const HOME_CONTENT = {
-  heroVideo: "/media/2026/12/blue-ginger-v2.mp4",
+  heroVideo: "/media/2026/12/WhatsApp-Video-2026-12-11-at-9.48.17-AM.mp4",
   heroPoster: "/media/2026/12/IMG_9322-scaled.webp",
   story: {
     eyebrow: "Our Story",
@@ -90,24 +90,24 @@ export const HOME_CONTENT = {
 export const ABOUT_CONTENT = {
   hero: {
     eyebrow: "Blu Ginger Canberra",
-    heading: "Bluginer’s Journey Begins With Simple Dreams And Humble Beginnings",
+    heading: "Blu Ginger’s Journey Begins With Simple Dreams And Humble Beginnings",
     subtitle:
       "An Authentic Indian Legacy Serving the ACT Since 2000 - Taste, Tradition & Fine Hospitality.",
   },
   heritage: {
     eyebrow: "Our Heritage",
-    heading: "Bluginer’s Journey Begins With Simple Dreams And Humble Beginnings.",
+    heading: "Blu Ginger’s Journey Begins With Simple Dreams And Humble Beginnings.",
     description:
-      "We heartily welcome you to BluGinger, an Indian restaurant where you can get authentic Indian cuisine with a wide variety. You can enjoy our delicious food prepared by our experienced chefs, reflecting Indian tradition. Our primary aim is to offer Indian cuisine in Canberra, but what makes us different from others is the purity of the variety in our food. In the whole region, we are widely known as one of the best Indian food outlets, not just a local gem in the city.",
+      "We heartily welcome you to Blu Ginger, an Indian restaurant where you can get authentic Indian cuisine with a wide variety. You can enjoy our delicious food prepared by our experienced chefs, reflecting Indian tradition. Our primary aim is to offer Indian cuisine in Canberra, but what makes us different from others is the purity of the variety in our food. In the whole region, we are widely known as one of the best Indian food outlets, not just a local gem in the city.",
     highlights: [
       {
-        icon: "/media/2026/12/bibimbap.png",
+        icon: "/media/2026/12/bibimbap-150x150.png",
         title: "Master Culinary Heritage",
         description:
           "28+ years of authentic tandoor & curry craft under Chef Hari Prasad Sharma.",
       },
       {
-        icon: "/media/2026/12/ramen.png",
+        icon: "/media/2026/12/ramen-150x150.png",
         title: "Fresh ACT Produce",
         description:
           "Prime Australian meats & fresh regional vegetables paired with whole roasted spices.",
@@ -130,9 +130,9 @@ export const ABOUT_CONTENT = {
   },
   tradition: {
     eyebrow: "Tradition & Elegance",
-    heading: "A Taste Of Real Tradition And Elegance At BluGinger Restaurant",
+    heading: "A Taste Of Real Tradition And Elegance At Blu Ginger Restaurant",
     description:
-      "Look no further than BluGinger Restaurant for the finest Indian food and endless options; here, we proudly serve every kind of Indian food in our restaurant, prepared with balanced ingredients. If you are arranging an event, whether a small birthday party or a large gathering, our food will meet your guests’ requirements. To make any event unique and memorable, we offer traditional Indian cuisine along with Mughlai and Tandoori and other food from different regions of India, whether North or South Indian. You can feel warmth and uniqueness in every dish. The rich flavour and beautiful presentation of Indian food in Canberra offer something truly special. Modern Indian catering is refined and elegant, perfectly suited for sophisticated events, as Indian food creates an atmosphere of warmth and celebration.",
+      "Look no further than Blu Ginger Restaurant for the finest Indian food and endless options; here, we proudly serve every kind of Indian food in our restaurant, prepared with balanced ingredients. If you are arranging an event, whether a small birthday party or a large gathering, our food will meet your guests’ requirements. To make any event unique and memorable, we offer traditional Indian cuisine along with Mughlai and Tandoori and other food from different regions of India, whether North or South Indian. You can feel warmth and uniqueness in every dish. The rich flavour and beautiful presentation of Indian food in Canberra offer something truly special. Modern Indian catering is refined and elegant, perfectly suited for sophisticated events, as Indian food creates an atmosphere of warmth and celebration.",
   },
   stats: [
     {
@@ -162,7 +162,7 @@ export const ABOUT_CONTENT = {
   ],
   special: {
     eyebrow: "Tradition & Elegance",
-    heading: "What makes BluGinger Indian Cuisine Special?",
+    heading: "What makes Blu Ginger Indian Cuisine Special?",
     description:
       "Indian food reflects Indian tradition, its rich culture and values, and it requires caterers who can understand the cultural significance of the food and the practical demands of a large event. We take care of everything to provide authentic flavours and the ability to handle diverse dietary needs. Our restaurant is one of the most trusted because we provide you with a diverse menu in which all dishes are prepared with Indian Ingredients and spices to make your dining memorable, and this is the reason people love to choose us.",
     image: "/media/2026/12/IMG_9324-scaled.webp",
@@ -170,7 +170,7 @@ export const ABOUT_CONTENT = {
   },
   takeaway: {
     eyebrow: "Takeaway At Home",
-    heading: "You Can Take Away That Is Packed With Love At BluGinger Indian Cuisine",
+    heading: "You Can Take Away That Is Packed With Love At Blu Ginger Indian Cuisine",
     description:
       "We offer takeaway service that carries a similar level of care and attention for those who love to enjoy our food at home. We are also praised for our quick takeaway restaurant in Canberra service for being just as generous and delicious as in our restaurant. Moreover, each container provides an equal measure of comfort and rich Indian flavor, which is presented amazingly. To prepare food, our chefs use only fresh ingredients and our own house-blended spices, which helps to retain rich Indian Culture.",
     ctaLabel: "Order Takeaway Online (10% OFF)",
@@ -196,7 +196,7 @@ export const ABOUT_CONTENT = {
     },
     {
       question:
-        "Do I need to make a reservation before visiting BluGinger Indian Cuisine?",
+        "Do I need to make a reservation before visiting Blu Ginger Indian Cuisine?",
       answer:
         "We always welcome you when our tables are available, but it is recommended to book a table, especially on weekends.",
     },

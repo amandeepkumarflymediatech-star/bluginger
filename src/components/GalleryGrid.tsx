@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { getResponsiveImgProps } from "@/lib/images";
 
 export interface GalleryImageItem {
   src: string;
@@ -39,9 +40,13 @@ export function GalleryGrid({ images }: { images: GalleryImageItem[] }) {
           >
             <div className="aspect-[3/2] overflow-hidden">
               <img
-                src={img.src}
+                {...getResponsiveImgProps(
+                  img.src,
+                  "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                )}
                 alt={img.alt}
                 loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
             </div>

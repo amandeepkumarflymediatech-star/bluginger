@@ -16,8 +16,6 @@ export default function DinnerALaCartePage() {
       <MenuPageHero
         title="Dinner À La Carte"
         subtitle="Street food chaat, flame-grilled tandoori dishes, Desi Chinese, chef's special curries, biryanis, fresh tandoor breads, and traditional Indian desserts."
-        pdfHref="/media/2026/12/a-la-carte-12.pdf"
-        pdfLabel="Download Dinner Menu PDF"
       />
       <MenuSectionsBrowser
         sections={DINNER_MENU_SECTIONS}

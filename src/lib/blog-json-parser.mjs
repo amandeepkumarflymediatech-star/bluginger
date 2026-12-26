@@ -67,6 +67,22 @@ function extractArticleBodyHtml(sections) {
   return "";
 }
 
+const BROKEN_LEGACY_LINK_REWRITES = new Map([
+  [
+    "/blog/best-indian-restaurant-in-canberra-why-canberra-locals-love-blu-ginger",
+    "/about-us",
+  ],
+  ["/blog/delve-into-the-irresistible-world-of-biryani", "/dinner-a-la-carte#rice-biryani"],
+  [
+    "/blog/irresistible-delight-of-butter-chicken-at-blu-ginger-indian-restaurant",
+    "/dinner-a-la-carte#chefs-specials",
+  ],
+  [
+    "/blog/exploring-the-irresistible-delight-of-chicken-tikka-masala-a-culinary-journey-through-spice-and-flavor",
+    "/dinner-a-la-carte#chefs-specials",
+  ],
+]);
+
 function formatArticleHtml(rawHtml) {
   let html = String(rawHtml || "").trim();
   if (!html) return "";
@@ -74,6 +90,10 @@ function formatArticleHtml(rawHtml) {
   // Normalize relative paths from legacy PHP export so links resolve at site root
   html = html.replace(/href="\.\.\/([^"]+)"/gi, 'href="/$1"');
   html = html.replace(/href="(?!https?:\/\/|mailto:|tel:|\/|#)([^"]+)"/gi, 'href="/$1"');
+  for (const [deadHref, replacementHref] of BROKEN_LEGACY_LINK_REWRITES.entries()) {
+    html = html.split(`href="${deadHref}"`).join(`href="${replacementHref}"`);
+  }
+  html = html.replace(/\bBluGinger\b/g, "Blu Ginger");
 
   // Promote plain short heading paragraphs into semantic h2/h3 tags matching blog detail styles
   html = html.replace(/<p\b[^>]*>([\s\S]*?)<\/p>/gi, (full, inner) => {

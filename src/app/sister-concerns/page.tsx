@@ -3,6 +3,7 @@ import { ExternalLink } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
 import { SISTER_CONCERNS_CONTENT } from "@/data/pages";
 import { ORDER_ONLINE_URL } from "@/data/site";
+import { getResponsiveImgProps } from "@/lib/images";
 import { buildDynamicPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -18,9 +19,14 @@ export default function SisterConcernsPage() {
 
       {/* Hero */}
       <section className="relative overflow-hidden border-b border-white/10 bg-black px-4 py-16 text-center md:py-24">
-        <div
-          className="absolute inset-0 bg-cover bg-center opacity-25"
-          style={{ backgroundImage: "url('/media/2026/12/16638110730.webp')" }}
+        <img
+          {...getResponsiveImgProps("/media/2026/12/16638110730.webp", "100vw")}
+          alt=""
+          aria-hidden="true"
+          loading="eager"
+          decoding="sync"
+          fetchPriority="high"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-25"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/80 to-black" />
         <div className="relative mx-auto max-w-[920px]">
@@ -52,9 +58,13 @@ export default function SisterConcernsPage() {
                 }`}
               >
                 <img
-                  src={c.image}
+                  {...getResponsiveImgProps(
+                    c.image,
+                    "(max-width: 768px) 100vw, 42vw"
+                  )}
                   alt={c.title}
                   loading="lazy"
+                  decoding="async"
                   className="aspect-square h-full w-full object-cover"
                 />
               </div>

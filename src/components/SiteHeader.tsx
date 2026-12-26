@@ -30,6 +30,8 @@ export function SiteHeader() {
             alt={SITE_INFO.name}
             width={262}
             height={43}
+            decoding="sync"
+            fetchPriority="high"
             className="h-9 w-auto object-contain sm:h-10"
           />
         </Link>
@@ -112,7 +114,7 @@ export function SiteHeader() {
             href={ORDER_ONLINE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg border border-transparent bg-[#F6A704] px-6 py-3 text-[15px] font-semibold text-white shadow-md transition hover:border-[#ffd36b] hover:shadow-[0_6px_25px_rgba(246,167,4,0.5)]"
+            className="rounded-lg border border-transparent bg-[#F6A704] px-6 py-3 text-[15px] font-semibold text-black shadow-md transition hover:border-[#ffd36b] hover:shadow-[0_6px_25px_rgba(246,167,4,0.5)]"
           >
             Order Online
           </a>
@@ -224,7 +226,7 @@ export function SiteHeader() {
               href={ORDER_ONLINE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-lg bg-[#F6A704] px-3 py-2.5 text-center text-sm font-semibold text-white"
+              className="rounded-lg bg-[#F6A704] px-3 py-2.5 text-center text-sm font-semibold text-black"
             >
               Order Online
             </a>

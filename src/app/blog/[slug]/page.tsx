@@ -4,9 +4,20 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, Calendar, User } from "lucide-react";
 import { BlogViewTracker } from "@/components/BlogViewTracker";
 import { getBlogBySlug } from "@/lib/cms";
+import { getResponsiveImgProps } from "@/lib/images";
 import { SITE_INFO, SITE_URL } from "@/data/site";
 
 export const dynamic = "force-dynamic";
+
+function buildFallbackDescription(content: string): string {
+  const plain = content
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (plain.length <= 155) return plain;
+  return `${plain.slice(0, 152).replace(/\s+\S*$/, "")}...`;
+}
 
 export async function generateMetadata({
   params,
@@ -20,8 +31,11 @@ export async function generateMetadata({
   }
 
   const title = post.seo_title || `${post.title} | ${SITE_INFO.name}`;
-  const description = post.seo_description || post.excerpt || "";
-  const canonical = post.canonical_url || `${SITE_URL}/blog/${post.slug}/`;
+  const description =
+    post.seo_description?.trim() ||
+    post.excerpt?.trim() ||
+    buildFallbackDescription(post.content);
+  const canonical = post.canonical_url || `${SITE_URL}/blog/${post.slug}`;
   const rawImg = post.og_image || post.featured_image;
   const ogImg = rawImg
     ? rawImg.startsWith("http")
@@ -78,12 +92,15 @@ export default async function BlogDetailPage({
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: post.title,
-    description: post.seo_description || post.excerpt || "",
+    description:
+      post.seo_description?.trim() ||
+      post.excerpt?.trim() ||
+      buildFallbackDescription(post.content),
     author: { "@type": "Person", name: post.author },
     publisher: { "@type": "Organization", name: SITE_INFO.name },
     datePublished: dateIso,
     dateModified: new Date(post.updated_at).toISOString(),
-    mainEntityOfPage: `${SITE_URL}/blog/${post.slug}/`,
+    mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
     image: post.featured_image || undefined,
   };
 
@@ -128,8 +145,12 @@ export default async function BlogDetailPage({
           {post.featured_image && (
             <div className="mt-8 overflow-hidden rounded-2xl border border-white/10">
               <img
-                src={post.featured_image}
+                {...getResponsiveImgProps(
+                  post.featured_image,
+                  "(max-width: 820px) 100vw, 820px"
+                )}
                 alt={post.title}
+                decoding="async"
                 className="max-h-[460px] w-full object-cover"
               />
             </div>

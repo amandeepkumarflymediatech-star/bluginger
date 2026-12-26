@@ -12,6 +12,35 @@ const TRAILING_QUESTION_RE =
 const BAD_QUERY_CHARS_RE =
   /^\/(?!_next\/|api\/|media\/|uploads\/|assets\/|css\/|js\/|\.well-known\/)[^?]*\?.*([\x22\x27\x7b\x7d\[\]<>()*!$^|;:\x5c\x60?@#]|%22|%27|%7B|%7D|%3C|%3E|%28|%29|%2A|%21|%24|%5E|%7C|%3B|%3A|%5C|%60|%3F|%40|%23|%5B|%5D)/i;
 
+// Permanent 301 redirects for legacy WordPress/PHP URLs, outdated PDFs, and retired /demo test page
+const LEGACY_301_REDIRECTS: Record<string, string> = {
+  "/contact": "/contact-us",
+  "/about": "/about-us",
+  "/home": "/",
+  "/menu": "/our-menu",
+  "/demo": "/our-menu",
+  "/faq-blu-ginger-indian-restaurant-canberra": "/#faqs",
+  "/media/2026/12/a-la-carte-12.pdf": "/dinner-a-la-carte",
+  "/media/2026/12/lunch-19-1.pdf": "/lunch-specials",
+  "/media/2026/12/wine-list-20-1.pdf": "/wine-cocktails-drinks",
+  "/media/2026/12/dessert-21-1.pdf": "/desserts-coffee",
+  "/blog/best-authentic-indian-dine-in-experience-in-canberra-cbd-for-families-and-professionals":
+    "/blog",
+  "/blog/delve-into-the-irresistible-world-of-biryani": "/blog",
+  "/blog/best-indian-restaurant-in-canberra-why-canberra-locals-love-blu-ginger":
+    "/blog",
+  "/blog/irresistible-delight-of-butter-chicken-at-blu-ginger-indian-restaurant":
+    "/blog",
+  "/blog/exploring-the-irresistible-delight-of-chicken-tikka-masala-a-culinary-journey-through-spice-and-flavor":
+    "/blog",
+  "/best-indian-restaurant-in-canberra-why-canberra-locals-love-blu-ginger/blog/ref":
+    "/blog",
+  "/irresistible-delight-of-butter-chicken-at-blu-ginger-indian-restaurant/blog/ref":
+    "/blog",
+  "/public/irresistible-delight-of-butter-chicken-at-blu-ginger-indian-restaurant/blog/ref":
+    "/blog",
+};
+
 function getRawRequestUri(request: NextRequest): string {
   const match = request.url.match(/^https?:\/\/[^/]+(.*)$/);
   if (match) {
@@ -56,6 +85,33 @@ export function proxy(request: NextRequest) {
   const forwardedProto = request.headers.get("x-forwarded-proto")?.split(",")[0]?.trim().toLowerCase();
   if (forwardedProto === "http" && host && !isLocalHost(host)) {
     return NextResponse.redirect(`https://${host}${rawUri}`, {
+      status: 301,
+    });
+  }
+
+  // Handle permanent 301 redirects for legacy URLs, outdated PDFs, and retired /demo page
+  const pathname = request.nextUrl.pathname;
+  const normalizedPath =
+    pathname.length > 1 ? pathname.replace(/\/+$/, "").toLowerCase() : pathname;
+  const redirectTarget = LEGACY_301_REDIRECTS[normalizedPath];
+  if (redirectTarget) {
+    const base = host ? `${proto}://${host}` : request.nextUrl.origin;
+    return NextResponse.redirect(`${base}${redirectTarget}`, {
+      status: 301,
+    });
+  }
+
+  // Canonical single-hop 301 removal of trailing slashes on non-root page URLs
+  if (
+    pathname.length > 1 &&
+    pathname.endsWith("/") &&
+    !pathname.startsWith("/_next/") &&
+    !pathname.startsWith("/api/")
+  ) {
+    const base = host ? `${proto}://${host}` : request.nextUrl.origin;
+    const trimmed = pathname.replace(/\/+$/, "");
+    const search = request.nextUrl.search || "";
+    return NextResponse.redirect(`${base}${trimmed}${search}`, {
       status: 301,
     });
   }

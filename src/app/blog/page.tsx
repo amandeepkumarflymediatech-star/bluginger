@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Calendar, Eye, User } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
 import { getPublishedBlogs } from "@/lib/cms";
+import { getResponsiveImgProps } from "@/lib/images";
 import { buildDynamicPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -67,11 +68,14 @@ export default async function BlogIndexPage() {
                       className="block aspect-[16/10] overflow-hidden bg-black"
                     >
                       <img
-                        src={
+                        {...getResponsiveImgProps(
                           post.featured_image ||
-                          "/media/2026/12/IMG_9322-scaled.webp"
-                        }
+                            "/media/2026/12/IMG_9322-scaled.webp",
+                          "(max-width: 768px) 100vw, 33vw"
+                        )}
                         alt={post.title}
+                        loading="lazy"
+                        decoding="async"
                         className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                     </Link>

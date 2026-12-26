@@ -14,27 +14,30 @@ export interface MenuCategory {
   items: MenuItem[];
 }
 
-export const OUR_MENU_CARDS = [
+export const OUR_MENU_CARDS: {
+  title: string;
+  subtitle: string;
+  href: string;
+  image: string;
+  pdfHref?: string;
+}[] = [
   {
     title: "Dinner À La Carte",
     subtitle: "Street Food, Tandoori Grills, Curries, Biryani & Breads",
     href: "/dinner-a-la-carte",
     image: "/media/2026/12/IMG_9379-scaled.webp",
-    pdfHref: "/media/2026/12/a-la-carte-12.pdf",
   },
   {
     title: "Lunch Specials",
     subtitle: "Rice Bowls, Value Meals, Express Lunch & Great Indian Thali",
     href: "/lunch-specials",
     image: "/media/2026/12/noodles-scaled.webp",
-    pdfHref: "/media/2026/12/lunch-19-1.pdf",
   },
   {
     title: "Wine, Cocktails & Drinks",
     subtitle: "Cellar Wines, Maharaja Red List, Beers, Desi Cocktails & Mocktails",
     href: "/wine-cocktails-drinks",
     image: "/media/2026/12/IMG_9387-scaled.webp",
-    pdfHref: "/media/2026/12/wine-list-20-1.pdf",
   },
   {
     title: "Banquet Menu",
@@ -47,7 +50,6 @@ export const OUR_MENU_CARDS = [
     subtitle: "Gulab Jamun, Rasmalai, Kulfi, Gajjar Halwa & Masala Chai",
     href: "/desserts-coffee",
     image: "/media/2026/12/Blu-Ginger-33-1-scaled.webp",
-    pdfHref: "/media/2026/12/dessert-21-1.pdf",
   },
 ];
 
@@ -84,6 +86,7 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
       },
       {
         name: "Dahi Puri",
+        tags: ["V"],
         price: "$14.90",
         description:
           "Crisp hollow shells filled with sweet yoghurt and chutneys.",
@@ -103,7 +106,7 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
     items: [
       {
         name: "Kurkuri Bhindi",
-        tags: ["GF"],
+        tags: ["GF", "V"],
         price: "$19.90",
         description: "Crispy okra served with curry leaf mayonnaise.",
       },
@@ -120,13 +123,13 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
       },
       {
         name: "Dahi Ke Kebab",
-        tags: ["GF"],
+        tags: ["GF", "V"],
         price: "$17.90",
         description: "Hung-yoghurt kebabs served with mint chutney.",
       },
       {
         name: "Papad Platter",
-        tags: ["GF"],
+        tags: ["GF", "V"],
         price: "$12.90",
         description: "A selection of assorted papadums served with chutneys",
       },
@@ -149,6 +152,7 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
       },
       {
         name: "Malai Chaap",
+        tags: ["V"],
         price: "$19.90",
         description:
           "Rich North Indian soya pieces tossed with capsicum, onion and fresh cream.",
@@ -161,7 +165,7 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
     items: [
       {
         name: "Thecha Paneer Tikka",
-        tags: ["GF"],
+        tags: ["GF", "V"],
         price: "$21.90",
         description:
           "Indian cottage cheese marinated with garlic and peanuts.",
@@ -335,7 +339,7 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
         tags: ["Medium–Hot", "GF"],
         price: "$27.90",
         description:
-          "Aged basmati rice cooked with garden fresh vegetables and saffron.",
+          "Your choice of lamb, beef or chicken slow-cooked in a richly spiced South Indian Madras curry with curry leaves, mustard seeds, coconut and tamarind.",
       },
       {
         name: "Saagwala — Lamb / Beef / Chicken",
@@ -366,7 +370,7 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
     items: [
       {
         name: "Paneer Lababdar",
-        tags: ["Mild–Medium", "GF"],
+        tags: ["Mild–Medium", "GF", "V"],
         price: "$26.90",
         description:
           "Chunks of cottage cheese simmered in a sweet and spicy tomato curry.",
@@ -418,20 +422,20 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
       },
       {
         name: "Paneer Butter Masala",
-        tags: ["Medium", "GF"],
+        tags: ["Medium", "GF", "V"],
         price: "$26.90",
         description: "Indian cottage cheese in a masala sauce.",
       },
       {
         name: "Paneer Kadhai",
-        tags: ["Medium", "GF"],
+        tags: ["Medium", "GF", "V"],
         price: "$26.90",
         description:
           "Cottage cheese tossed in a kadhai with bell peppers and onions.",
       },
       {
         name: "Amritsari Paneer Methi Chaman",
-        tags: ["GF"],
+        tags: ["GF", "V"],
         price: "$27.90",
         description:
           "Crumbled Indian cottage cheese prepared bhurji-style with fenugreek.",
@@ -451,7 +455,7 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
       },
       {
         name: "Dal Makhani",
-        tags: ["Mild", "GF"],
+        tags: ["Mild", "GF", "V"],
         price: "$24.90",
         description: "Slow-cooked lentils in a rich, creamy sauce.",
       },
@@ -608,7 +612,7 @@ export const DINNER_MENU_SECTIONS: MenuCategory[] = [
         name: "Mango Rasmalai",
         price: "$9.00",
         description:
-          "Soft cottage cheese dumplings in saffron and cardamominfused milk.",
+          "Soft cottage cheese dumplings in saffron and cardamom-infused milk.",
       },
       {
         name: "Moong Dal Halwa",
@@ -772,7 +776,7 @@ export const DRINKS_MENU_SECTIONS: MenuCategory[] = [
       {
         name: "Long Rail Gully Pinot Gris",
         price: "$10 / 48",
-        description: "Murrumbatman, NSW | peach | pear | stone fruit",
+        description: "Murrumbateman, NSW | peach | pear | stone fruit",
       },
       {
         name: "Wynns Coonawarra Estate Riesling",
@@ -910,7 +914,7 @@ export const DRINKS_MENU_SECTIONS: MenuCategory[] = [
       {
         name: "Glenfiddich 15Y",
         price: "$19",
-        description: "Single Malt | 12 years",
+        description: "Single Malt | 15 years",
       },
       {
         name: "Glenfiddich 18Y",
@@ -1088,12 +1092,12 @@ export const DRINKS_MENU_SECTIONS: MenuCategory[] = [
 
 export const BANQUET_FEASTS = [
   {
-    name: "The Bluginger Feast",
+    name: "The Blu Ginger Feast",
     price: "$55 pp",
     minimum: "Minimum 2 Guests",
     subtitle: "Classic Indian sharing banquet",
     starters: ["Angara Chicken Tikka", "Lamb Seekh Kebab", "Kurkuri Bhindi"],
-    mains: ["Steamed Butter Chicken", "Lamb Rogan Josh", "Dal Makhani"],
+    mains: ["Smoked Butter Chicken", "Lamb Rogan Josh", "Dal Makhani"],
     sides: "Basmati Rice · Assorted Naan · Boondi Raita",
     dessert: "Gulab Jamun",
   },
@@ -1112,7 +1116,7 @@ export const BANQUET_FEASTS = [
       "Zaffrani Malai Kofta",
       "Smoky Butter Chicken",
       "Awadhi Chicken Korma",
-      "Langan Ka Jheenga",
+      "Lagan Ka Jheenga",
     ],
     sides: "Green Peas Pulao · Assorted Naan · Boondi Raita",
     dessert: "Mango Kesar Kulfi",
@@ -1158,7 +1162,7 @@ export const GREAT_INDIAN_BANQUET = {
       title: "Grills",
       description:
         "Non-vegetarian: Chicken Tikka / Seekh Kebab / Amritsari Fish · Vegetarian: Paneer Tikka Shashlik / Chilli Paneer / Malai Soya Chaap",
-      pairing: "Pinot Noir, Marrumbateman, NSW",
+      pairing: "Pinot Noir, Murrumbateman, NSW",
     },
     {
       course: "Course 4",

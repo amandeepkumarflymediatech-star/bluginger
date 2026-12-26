@@ -72,6 +72,7 @@ export function ContactForm({
             id="contact-name"
             name="name"
             type="text"
+            autoComplete="name"
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Name"
@@ -86,6 +87,7 @@ export function ContactForm({
             id="contact-phone"
             name="phone"
             type="tel"
+            autoComplete="tel"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="Phone Number"
@@ -103,6 +105,7 @@ export function ContactForm({
           name="email"
           type="email"
           required
+          autoComplete="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="Email"
@@ -137,7 +140,7 @@ export function ContactForm({
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="w-full cursor-pointer bg-[#F6A704] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-white hover:text-[#030303] disabled:opacity-60 sm:w-1/3"
+          className="w-full cursor-pointer bg-[#F6A704] px-6 py-3 text-sm font-semibold text-black transition-colors hover:bg-white hover:text-[#030303] disabled:opacity-60 sm:w-1/3"
         >
           {status === "submitting" ? "Sending..." : "Send"}
         </button>

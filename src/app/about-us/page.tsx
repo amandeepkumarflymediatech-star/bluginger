@@ -4,6 +4,7 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { ABOUT_CONTENT } from "@/data/pages";
 import { TAKEAWAY_NEXTORDER_URL } from "@/data/site";
 import { getFaqsForRoute } from "@/lib/cms";
+import { getResponsiveImgProps } from "@/lib/images";
 import { buildDynamicPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -90,9 +91,15 @@ export default async function AboutUsPage() {
                   }`}
                 >
                   <img
-                    src={img.src}
+                    {...getResponsiveImgProps(
+                      img.src,
+                      i === 0
+                        ? "(max-width: 768px) 100vw, 50vw"
+                        : "(max-width: 768px) 100vw, 25vw"
+                    )}
                     alt={img.alt}
                     loading="lazy"
+                    decoding="async"
                     className="aspect-[16/10] h-full w-full object-cover"
                   />
                 </div>
@@ -138,14 +145,18 @@ export default async function AboutUsPage() {
         </div>
       </section>
 
-      {/* What Makes BluGinger Special */}
+      {/* What Makes Blu Ginger Special */}
       <section className="bg-black px-4 py-16 md:py-20">
         <div className="mx-auto grid max-w-[1140px] items-center gap-10 md:grid-cols-2">
           <div className="overflow-hidden rounded-2xl border border-white/10">
             <img
-              src={ABOUT_CONTENT.special.image}
+              {...getResponsiveImgProps(
+                ABOUT_CONTENT.special.image,
+                "(max-width: 768px) 100vw, 50vw"
+              )}
               alt={ABOUT_CONTENT.special.imageAlt}
               loading="lazy"
+              decoding="async"
               className="aspect-[4/3] h-full w-full object-cover"
             />
           </div>
@@ -197,9 +208,13 @@ export default async function AboutUsPage() {
           </div>
           <div className="overflow-hidden rounded-2xl border border-white/10">
             <img
-              src={ABOUT_CONTENT.takeaway.image}
+              {...getResponsiveImgProps(
+                ABOUT_CONTENT.takeaway.image,
+                "(max-width: 768px) 100vw, 50vw"
+              )}
               alt={ABOUT_CONTENT.takeaway.imageAlt}
               loading="lazy"
+              decoding="async"
               className="aspect-[4/3] h-full w-full object-cover"
             />
           </div>
@@ -207,7 +222,7 @@ export default async function AboutUsPage() {
       </section>
 
       {/* FAQs */}
-      <section className="border-t border-white/10 bg-black px-4 py-16 md:py-20">
+      <section id="faqs" className="scroll-mt-24 border-t border-white/10 bg-black px-4 py-16 md:py-20">
         <div className="mx-auto max-w-[880px]">
           <div className="mb-10 text-center">
             <p className="text-[15px] font-semibold uppercase text-[#F6A704] md:text-[20px]">

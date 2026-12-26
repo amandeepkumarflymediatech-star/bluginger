@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getAdminSession } from "@/lib/auth";
-import { getAllSeoOverrides } from "@/lib/cms";
+import { getAllSeoOverrides, invalidateCmsCache } from "@/lib/cms";
 import { ensureSchema, getPool, isMysqlConfigured } from "@/lib/db";
 import { SEO_BY_ROUTE } from "@/lib/seo";
 import { SITE_URL } from "@/data/site";
@@ -25,7 +25,7 @@ export async function GET() {
       og_image: db?.og_image ?? def.ogImage ?? "",
       canonical_url:
         db?.canonical_url ??
-        (def.route === "/" ? `${SITE_URL}/` : `${SITE_URL}${def.route}/`),
+        (def.route === "/" ? `${SITE_URL}/` : `${SITE_URL}${def.route}`),
       robots: db?.robots ?? "index, follow",
       json_ld: db?.json_ld ?? "",
       customized: Boolean(db),
@@ -76,6 +76,7 @@ export async function DELETE(request: Request) {
       return NextResponse.json({ error: "Route query param is required." }, { status: 400 });
     }
     await getPool().query(`DELETE FROM seo_metadata WHERE route = ?`, [route]);
+    invalidateCmsCache("seo:");
     return NextResponse.json({ ok: true });
   } catch (err) {
     return NextResponse.json(
@@ -154,6 +155,7 @@ export async function PUT(request: Request) {
       ]
     );
 
+    invalidateCmsCache("seo:");
     return NextResponse.json({ ok: true });
   } catch (err) {
     return NextResponse.json(

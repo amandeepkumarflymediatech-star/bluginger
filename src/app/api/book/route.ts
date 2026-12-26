@@ -54,6 +54,40 @@ export async function POST(request: Request) {
         { status: 400 }
       );
     }
+
+    const parsedDate = new Date(`${bookingDate}T00:00:00`);
+    if (Number.isNaN(parsedDate.getTime())) {
+      return NextResponse.json(
+        { error: "Please enter a valid booking date." },
+        { status: 400 }
+      );
+    }
+    const todayStart = new Date();
+    todayStart.setHours(0, 0, 0, 0);
+    if (parsedDate < todayStart) {
+      return NextResponse.json(
+        { error: "Booking date cannot be in the past." },
+        { status: 400 }
+      );
+    }
+
+    const dayOfWeek = parsedDate.getDay();
+    const monThuClosed = new Set([
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "10:00 PM",
+    ]);
+    if (
+      (dayOfWeek >= 1 && dayOfWeek <= 4 && monThuClosed.has(bookingTime)) ||
+      (dayOfWeek === 0 && bookingTime === "10:00 PM")
+    ) {
+      return NextResponse.json(
+        { error: "Selected time falls outside trading hours for that day." },
+        { status: 400 }
+      );
+    }
     if (!Number.isFinite(guests) || guests < 1 || guests > 50) {
       return NextResponse.json(
         { error: "Number of guests must be between 1 and 50." },
@@ -90,7 +124,7 @@ export async function POST(request: Request) {
       bookingId,
       emailSent: mailResult.sent,
       message:
-        "Thank you! Your table booking request has been received and a confirmation email has been sent.",
+        "Thank you! Your table booking request has been received and an acknowledgement email has been sent.",
     });
   } catch {
     return NextResponse.json(

@@ -64,7 +64,7 @@ export async function GET() {
   ];
 
   for (const [route, meta] of allRoutes.entries()) {
-    const fullUrl = route === "/" ? `${SITE_URL}/` : `${SITE_URL}${route}/`;
+    const fullUrl = route === "/" ? `${SITE_URL}/` : `${SITE_URL}${route}`;
     lines.push(`- [${meta.title}](${fullUrl}): ${meta.description}`);
   }
 
@@ -72,7 +72,7 @@ export async function GET() {
     lines.push("", `## Published Blog Articles`);
     for (const b of blogs) {
       lines.push(
-        `- [${b.title}](${SITE_URL}/blog/${b.slug}/): ${b.excerpt || b.seo_description || ""}`
+        `- [${b.title}](${SITE_URL}/blog/${b.slug}): ${b.excerpt || b.seo_description || ""}`
       );
     }
   }

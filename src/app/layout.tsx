@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import localFont from "next/font/local";
 import { headers } from "next/headers";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -7,6 +8,20 @@ import { GlobalScriptsRunner } from "@/components/GlobalScriptsRunner";
 import { getGlobalScripts } from "@/lib/cms";
 import { buildDynamicHeadSchemas } from "@/lib/seo";
 import { SITE_INFO, SITE_URL } from "@/data/site";
+
+const dmSans = localFont({
+  src: "../fonts/dm-sans-latin.woff2",
+  weight: "400 700",
+  display: "swap",
+  variable: "--font-dm-sans",
+});
+
+const robotoSlab = localFont({
+  src: "../fonts/roboto-slab-latin.woff2",
+  weight: "400 700",
+  display: "swap",
+  variable: "--font-roboto-slab",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -71,18 +86,8 @@ export default async function RootLayout({
   const parsedHead = parseHeadTags(headerScripts);
 
   return (
-    <html lang="en-US">
+    <html lang="en-US" className={`${dmSans.variable} ${robotoSlab.variable}`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@400;600;700&display=swap"
-        />
         {!isAdminRoute &&
           headSchemas.map((schema, idx) => (
             <script
@@ -129,7 +134,9 @@ export default async function RootLayout({
             <SiteHeader />
             <main>{children}</main>
             <SiteFooter />
-            <GlobalScriptsRunner html={footerScripts} slot="footer" />
+            {footerScripts.trim() ? (
+              <GlobalScriptsRunner html={footerScripts} slot="footer" />
+            ) : null}
           </>
         )}
       </body>

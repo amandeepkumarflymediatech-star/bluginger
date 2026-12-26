@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getAdminSession } from "@/lib/auth";
+import { invalidateCmsCache } from "@/lib/cms";
 import { ensureSchema, getPool, isMysqlConfigured } from "@/lib/db";
 
 export async function PUT(
@@ -73,6 +74,7 @@ export async function PUT(
       ]
     );
 
+    invalidateCmsCache("blog");
     return NextResponse.json({ ok: true });
   } catch (err) {
     return NextResponse.json(
@@ -102,6 +104,7 @@ export async function DELETE(
       return NextResponse.json({ error: "Invalid blog ID" }, { status: 400 });
     }
     await getPool().query(`DELETE FROM blogs WHERE id = ?`, [blogId]);
+    invalidateCmsCache("blog");
     return NextResponse.json({ ok: true });
   } catch (err) {
     return NextResponse.json(

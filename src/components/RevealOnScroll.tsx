@@ -54,7 +54,7 @@ export function RevealOnScroll({
       ref={ref}
       style={visible && delayMs > 0 ? { animationDelay: `${delayMs}ms` } : undefined}
       className={`${className} ${
-        visible ? ANIMATION_CLASS[animation] : "opacity-0"
+        visible ? ANIMATION_CLASS[animation] : "md:opacity-0"
       }`.trim()}
     >
       {children}

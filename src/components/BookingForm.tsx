@@ -47,8 +47,16 @@ const WEEKEND_CONTINUOUS_SLOTS = [
   "10:00 PM",
 ];
 
+function getTodayLocalIso(): string {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, "0");
+  const d = String(now.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
 function getTimeSlotsForDate(dateStr: string): string[] {
-  if (!dateStr) return WEEKEND_CONTINUOUS_SLOTS;
+  if (!dateStr) return MON_THU_SLOTS;
   const parsed = new Date(`${dateStr}T00:00:00`);
   const day = parsed.getDay(); // 0 = Sun, 5 = Fri, 6 = Sat
   if (day === 5 || day === 6) return WEEKEND_CONTINUOUS_SLOTS;
@@ -61,10 +69,11 @@ export function BookingForm({
 }: {
   turnstileSiteKey?: string;
 }) {
+  const minDate = getTodayLocalIso();
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
-  const [bookingDate, setBookingDate] = useState("");
+  const [bookingDate, setBookingDate] = useState(minDate);
   const [bookingTime, setBookingTime] = useState("7:00 PM");
   const [guests, setGuests] = useState(2);
   const [seating, setSeating] = useState("Indoor");
@@ -112,7 +121,7 @@ export function BookingForm({
       setName("");
       setPhone("");
       setEmail("");
-      setBookingDate("");
+      setBookingDate(minDate);
       setSpecialRequests("");
       setTurnstileToken("");
       setResetSignal((n) => n + 1);
@@ -136,8 +145,10 @@ export function BookingForm({
           </label>
           <input
             id="book-name"
+            name="name"
             type="text"
             required
+            autoComplete="name"
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Your Name"
@@ -153,8 +164,10 @@ export function BookingForm({
           </label>
           <input
             id="book-phone"
+            name="tel"
             type="tel"
             required
+            autoComplete="tel"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="(02) 6247 2228"
@@ -172,8 +185,10 @@ export function BookingForm({
         </label>
         <input
           id="book-email"
+          name="email"
           type="email"
           required
+          autoComplete="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@example.com"
@@ -191,8 +206,10 @@ export function BookingForm({
           </label>
           <input
             id="book-date"
+            name="bookingDate"
             type="date"
             required
+            min={minDate}
             value={bookingDate}
             onChange={(e) => {
               const nextDate = e.target.value;
@@ -215,6 +232,7 @@ export function BookingForm({
           </label>
           <select
             id="book-time"
+            name="bookingTime"
             value={bookingTime}
             onChange={(e) => setBookingTime(e.target.value)}
             className="w-full rounded-lg border border-white/15 bg-black px-4 py-3 text-sm text-white focus:border-[#F6A704] focus:outline-none"

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { ResultSetHeader } from "mysql2/promise";
 import { getAdminSession } from "@/lib/auth";
-import { getAllFaqsAdmin } from "@/lib/cms";
+import { getAllFaqsAdmin, invalidateCmsCache } from "@/lib/cms";
 import { ensureSchema, getPool, isMysqlConfigured } from "@/lib/db";
 
 export async function GET() {
@@ -52,6 +52,7 @@ export async function POST(request: Request) {
       `INSERT INTO faqs (page_route, question, answer, sort_order, is_active) VALUES (?, ?, ?, ?, ?)`,
       [pageRoute, question, answer, Number.isFinite(sortOrder) ? sortOrder : 0, isActive]
     );
+    invalidateCmsCache("faqs:");
     return NextResponse.json({ ok: true, id: res.insertId });
   } catch (err) {
     return NextResponse.json(
@@ -91,6 +92,7 @@ export async function PUT(request: Request) {
       `UPDATE faqs SET page_route = ?, question = ?, answer = ?, sort_order = ?, is_active = ? WHERE id = ?`,
       [pageRoute, question, answer, Number.isFinite(sortOrder) ? sortOrder : 0, isActive, id]
     );
+    invalidateCmsCache("faqs:");
     return NextResponse.json({ ok: true });
   } catch (err) {
     return NextResponse.json(
@@ -117,6 +119,7 @@ export async function DELETE(request: Request) {
       return NextResponse.json({ error: "Valid FAQ id query param is required." }, { status: 400 });
     }
     await getPool().query(`DELETE FROM faqs WHERE id = ?`, [id]);
+    invalidateCmsCache("faqs:");
     return NextResponse.json({ ok: true });
   } catch (err) {
     return NextResponse.json(

@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
-import { SITE_URL, SITE_INFO } from "@/data/site";
+import { BOOKING_URL, GOOGLE_MAPS_URL, SITE_URL, SITE_INFO } from "@/data/site";
 import { getBlogBySlug, getFaqsForRoute, getSeoOverride } from "@/lib/cms";
+
+function canonicalForRoute(route: string): string {
+  const normalized = route === "/" ? "/" : "/" + route.replace(/^\/+|\/+$/g, "");
+  return normalized === "/" ? `${SITE_URL}/` : `${SITE_URL}${normalized}`;
+}
 
 export interface PageSeoConfig {
   route: string;
@@ -31,13 +36,12 @@ export const SEO_BY_ROUTE: Record<string, PageSeoConfig> = {
   },
   "/about-us": {
     route: "/about-us",
-    title:
-      "About the Best Indian Restaurant Near Me in Canberra | Blu Ginger Indian Restaurant",
+    title: "About Us | Authentic Indian Cuisine Since 2000 | Blu Ginger Canberra",
     description:
-      "Ready to order Indian food near me? Enjoy classic curries, fresh naan, and veg options. Order online today!",
-    ogImage: "/media/2026/12/bibimbap.png",
-    ogImageWidth: 512,
-    ogImageHeight: 512,
+      "Learn about Blu Ginger Indian Restaurant's culinary heritage in Canberra City since 2000. Halal-certified meats, clay-tandoor cooking, and warm hospitality.",
+    ogImage: "/media/2026/12/awadi-korma-scaled.webp",
+    ogImageWidth: 2560,
+    ogImageHeight: 1705,
     datePublished: "2026-12-07T09:24:25+00:00",
     dateModified: "2026-12-10T10:30:47+00:00",
     breadcrumbs: [
@@ -107,7 +111,7 @@ export const SEO_BY_ROUTE: Record<string, PageSeoConfig> = {
     route: "/banquet-menu",
     title: "Banquet Menu | Blu Ginger Indian Restaurant",
     description:
-      "Share authentic Indian feasts in Canberra with The Bluginger Feast ($55 pp), Signature Feast ($69 pp), Vegetarian Feast ($69 pp), and The Great Indian Banquet ($99.90 pp).",
+      "Share authentic Indian feasts in Canberra with The Blu Ginger Feast ($55 pp), Signature Feast ($69 pp), Vegetarian Feast ($69 pp), and The Great Indian Banquet ($99.90 pp).",
     ogImage: "/media/2026/12/IMG_9387-scaled.webp",
     datePublished: "2026-12-11T08:48:32+00:00",
     dateModified: "2026-12-11T09:48:19+00:00",
@@ -178,7 +182,7 @@ export const SEO_BY_ROUTE: Record<string, PageSeoConfig> = {
   },
   "/gifts-cards": {
     route: "/gifts-cards",
-    title: "Gifts Cards | Blu Ginger Indian Restaurant",
+    title: "Gift Cards | Blu Ginger Indian Restaurant",
     description:
       "Give the gift of authentic Indian dining in Canberra with a Blu Ginger digital gift card.",
     ogImage: "/media/2026/12/IMG_9322-scaled.webp",
@@ -186,20 +190,7 @@ export const SEO_BY_ROUTE: Record<string, PageSeoConfig> = {
     dateModified: "2026-12-07T09:25:49+00:00",
     breadcrumbs: [
       { name: "Home", path: "/" },
-      { name: "Gifts Cards" },
-    ],
-  },
-  "/demo": {
-    route: "/demo",
-    title: "Menu Preview (Demo) | Blu Ginger Indian Restaurant",
-    description:
-      "All-in-one tabbed menu preview featuring Dinner À La Carte, Lunch Specials, Wine, Cocktails & Drinks, and Desserts & Coffee.",
-    ogImage: "/media/2026/12/IMG_9371-scaled.webp",
-    datePublished: "2026-12-10T07:45:00+00:00",
-    dateModified: "2026-12-10T07:55:38+00:00",
-    breadcrumbs: [
-      { name: "Home", path: "/" },
-      { name: "Menu Preview" },
+      { name: "Gift Cards" },
     ],
   },
   "/book-a-table": {
@@ -228,7 +219,7 @@ export const SEO_BY_ROUTE: Record<string, PageSeoConfig> = {
 
 export function buildPageMetadata(route: string): Metadata {
   const cfg = SEO_BY_ROUTE[route] ?? SEO_BY_ROUTE["/"];
-  const canonicalUrl = route === "/" ? `${SITE_URL}/` : `${SITE_URL}${route}/`;
+  const canonicalUrl = canonicalForRoute(route);
   const ogImageUrl = cfg.ogImage ? `${SITE_URL}${cfg.ogImage}` : undefined;
 
   return {
@@ -279,9 +270,7 @@ export async function buildDynamicPageMetadata(route: string): Promise<Metadata>
   const override = await getSeoOverride(route);
   if (!override) return base;
 
-  const canonicalUrl =
-    override.canonical_url ||
-    (route === "/" ? `${SITE_URL}/` : `${SITE_URL}${route}/`);
+  const canonicalUrl = override.canonical_url || canonicalForRoute(route);
   const rawOgImage = override.og_image || undefined;
   const resolvedOgImage = rawOgImage
     ? rawOgImage.startsWith("http")
@@ -335,7 +324,7 @@ export async function buildDynamicPageMetadata(route: string): Promise<Metadata>
 
 export function buildJsonLd(route: string) {
   const cfg = SEO_BY_ROUTE[route] ?? SEO_BY_ROUTE["/"];
-  const pageUrl = route === "/" ? `${SITE_URL}/` : `${SITE_URL}${route}/`;
+  const pageUrl = canonicalForRoute(route);
   const imageUrl = cfg.ogImage ? `${SITE_URL}${cfg.ogImage}` : undefined;
 
   return {
@@ -346,16 +335,41 @@ export function buildJsonLd(route: string) {
         "@id": `${SITE_URL}/#restaurant`,
         name: SITE_INFO.name,
         url: `${SITE_URL}/`,
+        image: [
+          `${SITE_URL}/media/2026/12/IMG_9322-scaled.webp`,
+          `${SITE_URL}${SITE_INFO.logo}`,
+        ],
+        logo: `${SITE_URL}${SITE_INFO.logo}`,
         telephone: "+61262472228",
         email: SITE_INFO.email,
         servesCuisine: "Indian",
         priceRange: "$$",
+        hasMenu: `${SITE_URL}/our-menu`,
+        hasMap: GOOGLE_MAPS_URL,
+        acceptsReservations: `${SITE_URL}/book-a-table`,
+        potentialAction: {
+          "@type": "ReserveAction",
+          target: {
+            "@type": "EntryPoint",
+            urlTemplate: `${SITE_URL}/book-a-table`,
+          },
+          result: {
+            "@type": "FoodEstablishmentReservation",
+            name: "Book a Table at Blu Ginger",
+            url: BOOKING_URL,
+          },
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: -35.27704,
+          longitude: 149.13197,
+        },
         address: {
           "@type": "PostalAddress",
           streetAddress: "2/5-21 Genge Street",
           addressLocality: "Canberra City",
           addressRegion: "ACT",
-          postalCode: "2600",
+          postalCode: "2601",
           addressCountry: "AU",
         },
         openingHoursSpecification: [
@@ -393,7 +407,9 @@ export function buildJsonLd(route: string) {
         name: cfg.title,
         description: cfg.description,
         isPartOf: { "@id": `${SITE_URL}/#website` },
-        primaryImageOfPage: imageUrl ? { "@id": `${pageUrl}#primaryimage` } : undefined,
+        primaryImageOfPage: imageUrl
+          ? { "@type": "ImageObject", url: imageUrl }
+          : undefined,
         datePublished: cfg.datePublished,
         dateModified: cfg.dateModified,
         inLanguage: "en-US",
@@ -406,7 +422,7 @@ export function buildJsonLd(route: string) {
           "@type": "ListItem",
           position: i + 1,
           name: b.name,
-          ...(b.path ? { item: b.path === "/" ? `${SITE_URL}/` : `${SITE_URL}${b.path}/` } : {}),
+          ...(b.path ? { item: canonicalForRoute(b.path) } : {}),
         })),
       },
       {
@@ -426,7 +442,8 @@ export async function buildDynamicHeadSchemas(pathname: string): Promise<unknown
 
   const schemas: unknown[] = [];
   const override = await getSeoOverride(normalized);
-  const faqs = await getFaqsForRoute(normalized);
+  const showsFaqSection = normalized === "/" || normalized === "/about-us";
+  const faqs = showsFaqSection ? await getFaqsForRoute(normalized) : [];
 
   // 1. Primary Page / Restaurant / Breadcrumb Graph (or Custom SEO JSON-LD)
   if (override?.json_ld) {
@@ -450,7 +467,7 @@ export async function buildDynamicHeadSchemas(pathname: string): Promise<unknown
         publisher: { "@type": "Organization", name: SITE_INFO.name },
         datePublished: new Date(post.published_at || post.created_at).toISOString(),
         dateModified: new Date(post.updated_at).toISOString(),
-        mainEntityOfPage: `${SITE_URL}/blog/${post.slug}/`,
+        mainEntityOfPage: canonicalForRoute(`/blog/${post.slug}`),
         image: post.featured_image || undefined,
       });
     } else {
@@ -470,12 +487,12 @@ export async function buildDynamicHeadSchemas(pathname: string): Promise<unknown
     schemas.push(base);
   }
 
-  // 2. Dynamic FAQPage JSON-LD schema rendered inside <head> on every page
-  if (faqs.length > 0) {
+  // 2. Dynamic FAQPage JSON-LD schema rendered inside <head> only on pages that visibly show FAQs
+  if (showsFaqSection && faqs.length > 0) {
     schemas.push({
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": `${normalized === "/" ? `${SITE_URL}/` : `${SITE_URL}${normalized}/`}#faq`,
+      "@id": `${canonicalForRoute(normalized)}#faq`,
       mainEntity: faqs.map((faq) => ({
         "@type": "Question",
         name: faq.question,

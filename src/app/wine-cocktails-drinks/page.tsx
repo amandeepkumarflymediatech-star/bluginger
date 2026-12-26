@@ -16,8 +16,6 @@ export default function WineCocktailsDrinksPage() {
       <MenuPageHero
         title="Wine, Cocktails & Drinks"
         subtitle="Sparkling, white, rosé, The Maharaja red list, cellar treasures, beers, single malts, classic & Desi cocktails, and zero-proof mocktails."
-        pdfHref="/media/2026/12/wine-list-20-1.pdf"
-        pdfLabel="Download Wine & Drinks PDF"
       />
       <MenuSectionsBrowser
         sections={DRINKS_MENU_SECTIONS}
