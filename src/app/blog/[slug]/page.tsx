@@ -158,7 +158,7 @@ export default async function BlogDetailPage({
 
           {looksLikeHtml ? (
             <div
-              className="mt-8 space-y-4 text-base leading-relaxed text-neutral-200 [&_a]:text-[#F6A704] [&_a]:underline [&_h2]:mt-8 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-white [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_h3]:text-[#F6A704] [&_li]:ml-5 [&_li]:list-disc [&_p]:leading-relaxed"
+              className="mt-8 space-y-4 text-base leading-relaxed text-neutral-200 [&_a]:text-[#F6A704] [&_a]:underline [&_figcaption]:mt-2 [&_figcaption]:text-center [&_figcaption]:text-xs [&_figcaption]:text-neutral-400 [&_h2]:mt-8 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-white [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_h3]:text-[#F6A704] [&_img]:my-6 [&_img]:max-w-full [&_img]:rounded-xl [&_img]:border [&_img]:border-white/10 [&_li]:ml-5 [&_li]:list-disc [&_p]:leading-relaxed"
               dangerouslySetInnerHTML={{ __html: post.content }}
             />
           ) : (

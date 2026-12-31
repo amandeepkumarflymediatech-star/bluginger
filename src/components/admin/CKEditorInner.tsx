@@ -14,6 +14,12 @@ import {
   BlockQuote,
   Table,
   TableToolbar,
+  Image,
+  ImageCaption,
+  ImageStyle,
+  ImageToolbar,
+  ImageUpload,
+  SimpleUploadAdapter,
   Undo,
 } from "ckeditor5";
 import "ckeditor5/ckeditor5.css";
@@ -44,6 +50,12 @@ export default function CKEditorInner({
             BlockQuote,
             Table,
             TableToolbar,
+            Image,
+            ImageCaption,
+            ImageStyle,
+            ImageToolbar,
+            ImageUpload,
+            SimpleUploadAdapter,
             Undo,
           ],
           toolbar: [
@@ -57,11 +69,26 @@ export default function CKEditorInner({
             "underline",
             "|",
             "link",
+            "uploadImage",
             "bulletedList",
             "numberedList",
             "blockQuote",
             "insertTable",
           ],
+          image: {
+            toolbar: [
+              "imageStyle:inline",
+              "imageStyle:block",
+              "imageStyle:side",
+              "|",
+              "toggleImageCaption",
+              "imageTextAlternative",
+            ],
+          },
+          simpleUpload: {
+            uploadUrl: "/api/admin/upload",
+            withCredentials: true,
+          },
           table: {
             contentToolbar: ["tableColumn", "tableRow", "mergeTableCells"],
           },
