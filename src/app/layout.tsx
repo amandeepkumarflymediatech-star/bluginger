@@ -32,6 +32,20 @@ export const metadata: Metadata = {
   description:
     "Discover the best Indian food in Canberra. Known for authentic flavors, great service, and a dining experience that feels like home. Book your table today!",
   applicationName: SITE_INFO.name,
+  icons: {
+    icon: [
+      { url: "/favicon.png", type: "image/png", sizes: "192x192" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    shortcut: ["/favicon.ico"],
+    apple: [
+      {
+        url: "/media/2026/12/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+  },
 };
 
 function parseHeadTags(rawHtml: string) {
