@@ -367,9 +367,9 @@ export function buildJsonLd(route: string) {
         address: {
           "@type": "PostalAddress",
           streetAddress: "2/5-21 Genge Street",
-          addressLocality: "Canberra City",
+          addressLocality: "Canberra",
           addressRegion: "ACT",
-          postalCode: "2601",
+          postalCode: "2600",
           addressCountry: "AU",
         },
         openingHoursSpecification: [

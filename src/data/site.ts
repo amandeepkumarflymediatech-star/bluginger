@@ -58,7 +58,7 @@ export const SITE_INFO = {
   logo: "/media/2026/12/logo.webp",
   floatingOrderBadge:
     "/media/2026/12/Gemini_Generated_Image_uasue3uasue3uasu-Photoroom.png",
-  address: "2/5-21 Genge Street, Canberra City ACT 2601",
+  address: "2/5-21 Genge Street, Canberra ACT 2600",
   hours:
     "Lunch: 12 PM – 3 PM (All Days) | Mon–Thu: 12–3 PM, 5–10 PM | Fri–Sat: 12–10:30 PM | Sun: 12–10 PM",
   hoursShort:
